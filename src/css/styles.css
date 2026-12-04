@@ -465,6 +465,58 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
   }
 }
 
+/* ********** Tables ********** */
+.page-content {
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--font-base);
+    font-size: var(--font-15);
+    line-height: 1.5;
+  }
+
+  th {
+    padding: var(--space-m) var(--space-m);
+    text-align: left;
+    font-weight: 600;
+    /* color: var(--color-primary); */
+    background-color: transparent;
+    border-bottom: 2px solid var(--color-border);
+  }
+
+  td {
+    padding: var(--space-m) var(--space-m);
+    text-align: left;
+    color: var(--color-text);
+    background-color: transparent;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+
+  tr:nth-child(even) td {
+    background-color: var(--color-surface);
+  }
+
+  th,
+  td {
+    vertical-align: top;
+  }
+
+  th:first-child,
+  td:first-child {
+    padding-left: 0;
+  }
+
+  th:last-child,
+  td:last-child {
+    padding-right: 0;
+  }
+}
+
+/* ********** Footer ********** */
 .site-footer {
   border-top: 1px solid var(--color-border);
   background-color: var(--color-surface);
