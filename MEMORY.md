@@ -1,17 +1,13 @@
 # MEMORY
 
-Feature: ninguna | ninguna
-Etapa: - (-)
+Feature: 013-cerrar-acordeon-tema.md | ninguna
+Etapa: 13 de 13
 Próximo: -
-Última spec: specs/008-sidebar-minimalista.md
+Última spec: specs/013-cerrar-acordeon-tema.md
 
 ## Pendientes
-- [ ] Verificar `pnpm dev` y su rebuild automático en local (001)
+
 - [ ] Probar el deploy a GitHub Pages en un repositorio remoto (001)
-- [ ] Revisar en el navegador una página de área generada y su navegación (002)
-- [ ] Confirmar que los documentos reubicados conservan todo su contenido (003)
-- [ ] Revisar en el navegador el orden alfabético y las etiquetas tipo título (004)
-- [ ] Revisar en el navegador las tres columnas, el índice y la vista móvil (005)
-- [ ] Probar en el navegador la navegación del sidebar: acordeones, giro del chevron, activo en primary y apertura automática (006/008)
-- [ ] Revisar en el navegador la barra lateral sin bordes internos y con borde derecho (008)
-- [ ] Revisar en el navegador que no aparece la sección Temas ni la cabecera clave-valor (007)
+- [ ] Revisar visualmente el buscador y la navegación en móvil y escritorio: icono, «Filtrar», alineación y acordeones (010)
+- [ ] Revisar en el navegador que al cambiar de tema se cierren todos los acordeones salvo el del activo (013)
+- [ ] Revisar en el navegador que al navegar a otra sección el acordeón del documento activo se mantenga abierto (013)

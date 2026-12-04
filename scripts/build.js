@@ -1,7 +1,7 @@
 import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { Marked } from "marked";
+import { Marked, Renderer } from "marked";
 
 const SCRIPT_FILE = fileURLToPath(import.meta.url);
 const ROOT = path.resolve(path.dirname(SCRIPT_FILE), "..");
@@ -9,6 +9,10 @@ const CONTENT_DIR = path.join(ROOT, "content");
 const TEMPLATE_FILE = path.join(ROOT, "src/templates/page.html");
 const DIST_DIR = path.join(ROOT, "dist");
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === SCRIPT_FILE;
+
+const EXTERNAL_LINK_ICON = '<span class="icon-external" aria-hidden="true"></span>';
+const defaultRenderer = new Renderer();
+const isExternalHref = (href) => /^https?:\/\//i.test(href);
 
 const getOrder = (name) => Number(name.match(/^(\d+)-/)?.[1] ?? Infinity);
 
@@ -87,6 +91,14 @@ const renderMarkdown = (markdown) => {
 
         return `<h${depth} id="${id}">${body}</h${depth}>\n`;
       },
+      link(token) {
+        const html = defaultRenderer.link.call(this, token);
+        const hasImage = token.tokens?.some((child) => child.type === "image") ?? false;
+
+        if (!isExternalHref(token.href) || hasImage) return html;
+
+        return html.replace(/<\/a>$/, `${EXTERNAL_LINK_ICON}</a>`);
+      },
     },
   });
 
@@ -141,8 +153,9 @@ const renderNavLink = (page, base, isActive) => {
   const href = page.area
     ? `${base}${page.area}/${page.slug}.html`
     : `${base}${page.slug}.html`;
+  const url = page.area ? `${page.area}/${page.slug}.html` : `${page.slug}.html`;
   const activeAttr = isActive ? ' aria-current="page" class="is-active"' : "";
-  return `<li class="nav-item"><a href="${escapeHtml(href)}"${activeAttr} data-nav-link>${escapeHtml(page.title)}</a></li>`;
+  return `<li class="nav-item"><a href="${escapeHtml(href)}"${activeAttr} data-nav-link data-nav-url="${escapeHtml(url)}">${escapeHtml(page.title)}</a></li>`;
 };
 
 const renderNavTree = (tree, base, currentSlug, currentArea) => {
@@ -177,6 +190,13 @@ const renderNavTree = (tree, base, currentSlug, currentArea) => {
   ${items}
 </ul>`;
 };
+
+const buildSearchIndex = (pages) => pages.map((page) => ({
+  title: page.title,
+  area: page.area,
+  areaTitle: page.area ? formatArea(page.area) : "General",
+  url: page.area ? `${page.area}/${page.slug}.html` : `${page.slug}.html`,
+}));
 
 const collectPages = async () => {
   const entries = await readdir(CONTENT_DIR, { withFileTypes: true });
@@ -277,6 +297,11 @@ async function build() {
     assertUniqueOutputs(pages);
     await writePages(pages, template);
     await copyAssets();
+    await writeFile(
+      path.join(DIST_DIR, "search-index.json"),
+      JSON.stringify(buildSearchIndex(pages)),
+      "utf8",
+    );
     console.log(`Build completado: ${pages.length} página(s) en dist/.`);
   } catch (error) {
     console.error("build:", error);

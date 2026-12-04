@@ -4,6 +4,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{title}}</title>
+    <script>
+      // Fija el tema antes de aplicar el CSS para evitar el destello claro.
+      (() => {
+        const storedTheme = localStorage.getItem("theme");
+        const prefersDark = matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme = storedTheme ?? (prefersDark ? "dark" : "light");
+      })();
+    </script>
     <link rel="stylesheet" href="{{base}}css/styles.css">
     <script type="module" src="{{base}}js/main.js" defer></script>
   </head>
@@ -12,11 +20,35 @@
       <header class="site-header">
         <div class="site-header-inner">
           <a class="site-brand" href="{{base}}index.html">Documentación personal</a>
+          <button
+            class="site-theme-toggle"
+            type="button"
+            aria-label="Cambiar a tema oscuro"
+            aria-pressed="false"
+            data-theme-toggle
+          >
+            <span class="site-theme-icon" aria-hidden="true"></span>
+          </button>
         </div>
       </header>
       <div class="site-layout">
-        <aside class="site-sidebar">
-          <p class="site-sidebar-title">Navegación</p>
+        <aside class="site-sidebar" data-search>
+          <form class="site-search" role="search" data-search-form data-search-index="{{base}}search-index.json">
+            <div class="site-search-field">
+              <span class="site-search-icon" aria-hidden="true"></span>
+              <input
+                class="site-search-input"
+                type="search"
+                name="q"
+                placeholder="Filtrar"
+                aria-label="Filtrar documentos"
+                autocomplete="off"
+                spellcheck="false"
+                data-search-input
+              >
+            </div>
+          </form>
+          <p class="site-search-status" role="status" aria-live="polite" data-search-status hidden></p>
           <nav class="site-nav" aria-label="Navegación del sitio" data-nav>
             {{nav}}
           </nav>

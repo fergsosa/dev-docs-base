@@ -47,7 +47,8 @@ en GitHub Pages.
 │  └─ serve.js                   # Servidor estático de dist/
 ├─ .github/workflows/deploy.yml  # Build y deploy a GitHub Pages
 ├─ dist/                         # Generado; ignorado por Git
-│  └─ index.html                 # Portada en la raíz del sitio publicado
+│  ├─ index.html                 # Portada en la raíz del sitio publicado
+│  └─ search-index.json          # Índice de títulos para el buscador, generado por el build
 ├─ specs/                        # Especificaciones de etapas aprobadas
 │  ├─ 001-init-proyecto.md
 │  ├─ 002-generador-estatico.md
@@ -56,7 +57,9 @@ en GitHub Pages.
 │  ├─ 005-layout-visual.md
 │  ├─ 006-navegacion-jerarquica.md
 │  ├─ 007-limpieza-contenido-md.md
-│  └─ 008-sidebar-minimalista.md
+│  ├─ 008-sidebar-minimalista.md
+│  ├─ 009-iconos-lucide.md
+│  └─ 010-buscador-documentos.md
 ├─ MEMORY.md                     # Estado de la feature activa
 ├─ package.json
 ├─ pnpm-lock.yaml
@@ -69,7 +72,8 @@ en GitHub Pages.
 - `scripts/`: generación del sitio y servidor local; sin lógica de contenido.
 - `dist/`: salida efímera; nunca se edita ni se versiona. GitHub Actions publica
   esta carpeta como raíz del sitio, por lo que `dist/index.html` es el `index.html`
-  que exige GitHub Pages.
+  que exige GitHub Pages. También contiene `search-index.json`, el índice que consume
+  el buscador del sidebar.
 - No crees archivos o carpetas sin una responsabilidad concreta.
 
 ## Convenciones
@@ -88,13 +92,19 @@ en GitHub Pages.
 - Navegación: se genera desde las carpetas de `content/`; las categorías se ordenan
   alfabéticamente y se muestran como acordeones expandibles en el sidebar. El documento
   activo se resalta y su categoría se abre automáticamente. No se mantiene un índice manual.
+- Buscador: se coloca encima de la navegación, en lugar de su título. El build genera
+  `dist/search-index.json` con `title`, `area`, `areaTitle` y `url` de cada documento;
+  el cliente lo descarga una vez al buscar. Filtra los enlaces de la navegación por nombre
+  (título), sin distinguir mayúsculas ni acentos. Con el campo vacío se muestra la navegación
+  completa; las categorías sin coincidencias se ocultan y las coincidentes se abren.
 - Subcategorías: no soportadas todavía; las carpetas anidadas quedan para la etapa 07.
 - Enlaces y assets: siempre relativos a la página, para funcionar bajo `/<repo>/` en GitHub Pages.
-- Layout: header, sidebar con acordeones, contenido e índice; tres columnas por encima de
-  `64rem` y apilado por debajo.
+- Layout: header, sidebar con buscador y navegación, contenido e índice; tres columnas por
+  encima de `64rem` y apilado por debajo.
 - Índice derecho: se genera con los `h2` y `h3` del documento y se oculta si no hay. Los ids
   de los encabezados salen del texto, sin acentos y con sufijo numérico si se repiten.
-- JavaScript solo para interactividad (menú móvil, tema, enlace activo); el contenido no se carga con `fetch`.
+- JavaScript solo para interactividad (buscador, índice de la página, tema); el contenido se
+  renderiza en el build y solo `search-index.json` se descarga con `fetch`.
 - CSS: seguir la skill `my-css` y leer `references/reglas.md` antes de escribir estilos.
 - JavaScript: seguir la skill `my-js-v2`; aplicar la sección **7. DOM** de
   `references/reglas.md` a toda interacción:
@@ -102,8 +112,8 @@ en GitHub Pages.
   - Un listener por contenedor y `closest()` para menús y listas.
   - Controles semánticos (`<button>`, `<a>`); nunca `click` sobre un `<div>`.
   - Estado visual con `classList` (`is-open`, `is-active`), sin estilos inline.
-  - Ganchos HTML ↔ JS con `data-*` y `dataset` (`data-nav-toggle`, `data-nav`,
-    `data-theme-toggle`).
+  - Ganchos HTML ↔ JS con `data-*` y `dataset` (`data-search`, `data-search-input`,
+    `data-toc-link`).
   - Texto con `textContent`; `innerHTML` solo con HTML propio.
   - Listas repetidas con `<template>` + `cloneNode(true)` o `DocumentFragment`;
     nunca `innerHTML +=` en bucles. Lista vacía → mensaje de estado vacío.
