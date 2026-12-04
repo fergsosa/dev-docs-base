@@ -1,0 +1,19 @@
+{
+  "name": "documentacion-personal",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sitio estático de documentación personal generado desde Markdown.",
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@12.16.1",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/dev.js",
+    "serve": "node scripts/serve.js"
+  },
+  "dependencies": {
+    "marked": "^18.4.0"
+  }
+}

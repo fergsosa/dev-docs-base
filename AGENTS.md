@@ -1,0 +1,135 @@
+# Documentación personal
+
+Sitio estático de documentación personal para organizar conocimientos de programación,
+tecnologías y herramientas. El contenido se escribe en Markdown y se publica como HTML
+en GitHub Pages.
+
+## Stack
+
+- Lenguaje: JavaScript con módulos ES; Node.js 20+ para el generador.
+- Framework / runtime: Node.js + Marked (Markdown → HTML); HTML5, CSS3 y JavaScript vanilla en la salida.
+- Base de datos: No aplica; el contenido vive en archivos Markdown.
+- API externa: No aplica.
+- Tests: Sin tests automatizados por ahora.
+
+## Comandos
+
+- `pnpm install` — Instala `marked` y genera `pnpm-lock.yaml`.
+- `pnpm build` — Genera el sitio completo en `dist/`.
+- `pnpm dev` — Reconstruye al cambiar el contenido y sirve `dist/` en local.
+- `pnpm serve` — Sirve `dist/` sin reconstruir.
+
+## Estructura del proyecto
+
+```text
+.
+├─ content/                      # Fuente Markdown (única fuente de contenido)
+│  ├─ index.md                   # Portada → dist/index.html
+│  ├─ ideas-proyectos.md         # Documento transversal → dist/ideas-proyectos.html
+│  ├─ lenguajes-y-sintaxis/
+│  ├─ frontend-y-frameworks/
+│  ├─ backend-y-servidores/
+│  ├─ bases-de-datos/
+│  └─ herramientas-de-desarrollo/
+├─ src/                          # Assets que se copian tal cual a dist/
+│  ├─ css/
+│  │  ├─ base-styles.css         # Tokens, reset y estilos globales
+│  │  └─ styles.css              # Layout, navegación, contenido e índice
+│  ├─ img/                       # Iconos y portadas que se copian a dist/img/
+│  ├─ js/
+│  │  ├─ main.js                 # Punto de entrada
+│  │  └─ modules/                # Interactividad reutilizable
+│  └─ templates/
+│     └─ page.html               # Layout compartido de las páginas
+├─ scripts/
+│  ├─ build.js                   # content/ + plantilla → dist/
+│  ├─ dev.js                     # Rebuild + servidor local
+│  └─ serve.js                   # Servidor estático de dist/
+├─ .github/workflows/deploy.yml  # Build y deploy a GitHub Pages
+├─ dist/                         # Generado; ignorado por Git
+│  └─ index.html                 # Portada en la raíz del sitio publicado
+├─ specs/                        # Especificaciones de etapas aprobadas
+│  ├─ 001-init-proyecto.md
+│  ├─ 002-generador-estatico.md
+│  ├─ 003-organizacion-contenido.md
+│  ├─ 004-categorias-automaticas.md
+│  ├─ 005-layout-visual.md
+│  ├─ 006-navegacion-jerarquica.md
+│  ├─ 007-limpieza-contenido-md.md
+│  └─ 008-sidebar-minimalista.md
+├─ MEMORY.md                     # Estado de la feature activa
+├─ package.json
+├─ pnpm-lock.yaml
+├─ .gitignore
+└─ README.md
+```
+
+- `content/`: una carpeta por categoría; los documentos de la raíz se publican en la raíz.
+- `src/`: estilos, scripts, imágenes y plantilla; el build los copia sin transformarlos.
+- `scripts/`: generación del sitio y servidor local; sin lógica de contenido.
+- `dist/`: salida efímera; nunca se edita ni se versiona. GitHub Actions publica
+  esta carpeta como raíz del sitio, por lo que `dist/index.html` es el `index.html`
+  que exige GitHub Pages.
+- No crees archivos o carpetas sin una responsabilidad concreta.
+
+## Convenciones
+
+- Categorías: una carpeta de `content/` por categoría, con el nombre en kebab-case. Crear la
+  carpeta y agregar sus `.md` basta; no hay que registrar la categoría. El nombre visible se
+  deriva de la carpeta con mayúsculas tipo título.
+- Archivo: `NN-slug.md`, en kebab-case y sin acentos ni espacios; el prefijo numérico define
+  el orden.
+- Título de página: primer `# H1` del Markdown.
+- Descripción: primer párrafo del documento.
+- Sin frontmatter: los metadatos salen del nombre del archivo, el `# H1` y el primer párrafo.
+- Orden: prefijo numérico (`01-intro.md`); los archivos sin prefijo van después, en orden alfabético.
+- URL: `dist/<área>/<slug>.html`, donde el slug es el nombre sin prefijo, en minúsculas y con guiones.
+  `content/index.md` se renderiza como `dist/index.html`.
+- Navegación: se genera desde las carpetas de `content/`; las categorías se ordenan
+  alfabéticamente y se muestran como acordeones expandibles en el sidebar. El documento
+  activo se resalta y su categoría se abre automáticamente. No se mantiene un índice manual.
+- Subcategorías: no soportadas todavía; las carpetas anidadas quedan para la etapa 07.
+- Enlaces y assets: siempre relativos a la página, para funcionar bajo `/<repo>/` en GitHub Pages.
+- Layout: header, sidebar con acordeones, contenido e índice; tres columnas por encima de
+  `64rem` y apilado por debajo.
+- Índice derecho: se genera con los `h2` y `h3` del documento y se oculta si no hay. Los ids
+  de los encabezados salen del texto, sin acentos y con sufijo numérico si se repiten.
+- JavaScript solo para interactividad (menú móvil, tema, enlace activo); el contenido no se carga con `fetch`.
+- CSS: seguir la skill `my-css` y leer `references/reglas.md` antes de escribir estilos.
+- JavaScript: seguir la skill `my-js-v2`; aplicar la sección **7. DOM** de
+  `references/reglas.md` a toda interacción:
+  - Nodos del DOM guardados una vez al inicio de cada función, con prefijo `$`.
+  - Un listener por contenedor y `closest()` para menús y listas.
+  - Controles semánticos (`<button>`, `<a>`); nunca `click` sobre un `<div>`.
+  - Estado visual con `classList` (`is-open`, `is-active`), sin estilos inline.
+  - Ganchos HTML ↔ JS con `data-*` y `dataset` (`data-nav-toggle`, `data-nav`,
+    `data-theme-toggle`).
+  - Texto con `textContent`; `innerHTML` solo con HTML propio.
+  - Listas repetidas con `<template>` + `cloneNode(true)` o `DocumentFragment`;
+    nunca `innerHTML +=` en bucles. Lista vacía → mensaje de estado vacío.
+- Gestor de paquetes: pnpm exclusivamente; versionar `pnpm-lock.yaml`.
+- Skills aplicables: `my-css`, `my-js-v2`.
+
+## No hagas
+
+- No agregues dependencias fuera del Stack sin consultar.
+- No subas secretos ni archivos `.env` con credenciales.
+- No versionar `dist/` ni `node_modules/`.
+- No usar npm ni yarn; no crear `package-lock.json` ni `yarn.lock`.
+- No introducir frameworks (React, Vue) ni bundlers para el sitio.
+- No editar a mano el HTML de `dist/`; es salida generada.
+- No usar rutas absolutas (`/css/...`) en enlaces o assets.
+- No manipular el DOM con `innerHTML` a partir de datos externos ni con estilos inline.
+
+## Flujo de trabajo
+
+- Antes de tareas no triviales, propone un plan y espera aprobación.
+- Inspecciona y reutiliza lo existente antes de crear archivos o código.
+- Implementa una tarea a la vez, sin cambios fuera de su alcance.
+- Pregunta solo ante ambigüedades importantes; asume detalles secundarios razonables.
+- Al finalizar, verifica y resume los cambios, separando lo comprobado de lo pendiente.
+
+## Documentación
+
+- `README.md`: cómo agregar contenido, comandos disponibles y publicación.
+- `content/`: cada archivo es documentación; no duplicar la misma información en otros archivos.

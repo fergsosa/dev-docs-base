@@ -1,0 +1,91 @@
+/* Ejemplo: import de la base en la primera línea. */
+@import "./base-styles.css";
+
+/* Ejemplo: utility con clase base, variante hermana y estado junto a su clase. */
+/* ********** Utilities ********** */
+.btn {
+  padding: var(--space-s) var(--space-m);
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary);
+  transition: background-color var(--transition-s);
+
+  &:hover {
+    background-color: var(--color-primary-hover);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-primary);
+  }
+}
+
+.btn-outline {
+  border: 1px solid var(--color-primary);
+  background-color: transparent;
+}
+
+/* Ejemplo: optimización aplicada a un caso concreto, con un comentario por línea. */
+/* ********** Optimizer ********** */
+.render-later {
+  content-visibility: auto; /* Renderiza solo si es visible */
+  contain-intrinsic-size: auto 40rem; /* Reserva espacio */
+}
+
+/* Ejemplo: componente con variables locales, hijos anidados, estado is- y media local al final. */
+/* ********** Components UI ********** */
+.card {
+  --card-width: 100%;
+
+  display: grid;
+  gap: var(--space-m);
+  width: var(--card-width);
+  border-radius: var(--radius-m);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-s);
+
+  .card-title {
+    font-size: var(--font-16);
+  }
+
+  p {
+    color: var(--color-text-muted);
+  }
+
+  &:hover {
+    box-shadow: 0 4px 12px #0000001f;
+  }
+
+  @media (width > 48rem) {
+    --card-width: 50%;
+  }
+}
+
+.card.is-active {
+  border: 1px solid var(--color-primary);
+}
+
+/* Ejemplo: media query compartida, fuera de las raíces, porque afecta a dos componentes. */
+@media (width > 64rem) {
+  .card,
+  .panel {
+    max-width: var(--max-width);
+  }
+}
+
+/* Ejemplo: animación reutilizable con prefijo a-, parámetros por defecto y movimiento reducido. */
+/* ********** Animations ********** */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+}
+
+.a-fade-in {
+  animation: fade-in var(--duration, 0.5s) ease var(--delay, 0s) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .a-fade-in {
+    animation: none;
+  }
+}

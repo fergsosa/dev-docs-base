@@ -1,0 +1,122 @@
+/* Ejemplo: fuente local con solo los pesos usados. */
+/* ********** Font ********** */
+@font-face {
+  font-family: "Fuente";
+  src: url("../fonts/fuente.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+/* Ejemplo: tokens semánticos con nombre fijo; cambian los valores, no los nombres. */
+/* ********** Custom Properties ********** */
+:root {
+  color-scheme: light;
+
+  /*? Colores de Marca */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-success: #16a34a;
+  --color-error: #dc2626;
+
+  /*? Tema Claro */
+  --color-background: #fff;
+  --color-surface: #f8fafc;
+  --color-border: #e2e8f0;
+  --color-text: #1e293b;
+  --color-text-muted: #64748b;
+
+  --font-base: Arial, Helvetica, sans-serif;
+
+  --radius-m: 0.5rem;
+  --radius-full: 9999px;
+
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+
+  --shadow-s: 0 1px 3px #0000001a;
+
+  --max-width: 75rem;
+
+  --transition-s: 0.2s ease;
+}
+
+/* Ejemplo (solo si se pide tema oscuro): redefine los mismos tokens, con respaldo del sistema. */
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-background: #0f172a;
+  --color-text: #f8fafc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme])) {
+    color-scheme: dark;
+
+    --color-background: #0f172a;
+    --color-text: #f8fafc;
+  }
+}
+
+/* Ejemplo: escala tipográfica con el px en el nombre; clamp en los tamaños grandes. */
+:root {
+  --font-36: clamp(2.125rem, 2.0625rem + 0.3125vw, 2.25rem);
+  --font-16: 1rem;
+  --font-15: 0.9375rem;
+}
+
+/* Ejemplo: reset con controles, medios, enlaces y movimiento reducido. */
+/* ********** Reset CSS ********** */
+*,
+*::after,
+*::before {
+  box-sizing: inherit;
+}
+
+html {
+  box-sizing: border-box;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-base);
+  font-size: var(--font-15);
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+a {
+  text-decoration: none;
+
+  &:hover {
+    opacity: 0.75;
+  }
+}
+
+h1 {
+  margin: 0;
+  font-size: var(--font-36);
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{title}}</title>
+    <link rel="stylesheet" href="{{base}}css/styles.css">
+    <script type="module" src="{{base}}js/main.js" defer></script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="site-header-inner">
+          <a class="site-brand" href="{{base}}index.html">Documentación personal</a>
+        </div>
+      </header>
+      <div class="site-layout">
+        <aside class="site-sidebar">
+          <p class="site-sidebar-title">Navegación</p>
+          <nav class="site-nav" aria-label="Navegación del sitio" data-nav>
+            {{nav}}
+          </nav>
+        </aside>
+        <main class="site-main" id="contenido">
+          <article class="page-content">
+            {{content}}
+          </article>
+        </main>
+        <aside class="site-toc">{{toc}}</aside>
+      </div>
+    </div>
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <p>Documentación personal</p>
+      </div>
+    </footer>
+  </body>
+</html>
