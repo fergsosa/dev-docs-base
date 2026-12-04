@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: Lógica de programación
-img: ../../src/img/portada/logica-de-programacion.avif
-description: Base del razonamiento algorítmico estructurado.
-tags: ["blog", "herramientas"]
-date: "2020-12-11"
---- -->
-
 # Lógica de programación
 
 ![Lógica de programación](../../src/img/portada/logica-de-programacion.avif)
@@ -21,15 +12,15 @@ La **lógica de programación** es la base sobre la cual se construye cualquier 
 
 ---
 
-### 1. ¿Para qué se usa?
+## 1. ¿Para qué se usa?
 
-#### Se utiliza para:
+**Se utiliza para:**
 
 - **Resolver problemas** de forma sistemática.
 - **Diseñar algoritmos** que luego serán traducidos a código real.
 - **Aprender a pensar como programador**, sin depender aún de un lenguaje.
 
-#### Se aplica mejor en:
+**Se aplica mejor en:**
 
 - La **formación inicial** de estudiantes de programación.
 - El diseño previo a la implementación de software.
@@ -37,7 +28,7 @@ La **lógica de programación** es la base sobre la cual se construye cualquier 
 
 ---
 
-### 2. ¿Qué puedo construir con Lógica de programación?
+## 2. ¿Qué puedo construir con Lógica de programación?
 
 - Algoritmos de todo tipo: búsqueda, ordenamiento, cálculos matemáticos.
 - Simulaciones de procesos o flujos de trabajo.
@@ -48,7 +39,7 @@ La **lógica de programación** es la base sobre la cual se construye cualquier 
 
 ---
 
-### 3. ¿Cuándo es más conveniente usarlo?
+## 3. ¿Cuándo es más conveniente usarlo?
 
 - Cuando estás **aprendiendo a programar** y aún no dominas un lenguaje.
 - Cuando necesitas **estructurar un problema complejo** antes de escribir código real.
@@ -79,31 +70,31 @@ Fin
 
 ## Resumen rápido
 
-#### ✅ Fortalezas principales:
+**✅ Fortalezas principales:**
 
 - Base fundamental para cualquier lenguaje de programación.
 - Facilita la resolución de problemas de forma estructurada.
 - Independencia de la sintaxis.
 
-#### ⚠️ Debilidades principales:
+**⚠️ Debilidades principales:**
 
 - No produce aplicaciones finales por sí sola.
 - Requiere práctica constante para internalizar los conceptos.
 
-#### 🛠️ Cuándo usarlo:
+**🛠️ Cuándo usarlo:**
 
 - Al aprender a programar desde cero.
 - En la planificación de algoritmos y estructuras de software.
 - En la resolución de problemas matemáticos y lógicos.
 
-#### 🚫 Cuándo evitarlo:
+**🚫 Cuándo evitarlo:**
 
 - Cuando ya se necesita implementar directamente en un lenguaje específico.
 - Si se requiere desarrollar un sistema real y funcional, más allá de la teoría.
 
 ---
 
-# Conceptos Fundamentales
+## Conceptos Fundamentales
 
 ## Programación y Programador
 
@@ -294,7 +285,7 @@ comunicación de procesos complejos.
 
 ---
 
-# Herramientas recomendadas
+## Herramientas recomendadas
 
 Aunque la lógica puede practicarse con papel y lápiz, existen herramientas que facilitan su aprendizaje y práctica:
 
@@ -332,10 +323,9 @@ Aunque la lógica puede practicarse con papel y lápiz, existen herramientas que
 - **Diagramas UML básicos**\
   representar estructuras y flujos de manera clara.
 
-
 ---
 
-# Snippets rápidos
+## Snippets rápidos
 
 ### Entrada y salida
 
@@ -388,10 +378,9 @@ Funcion Sumar(x, y)
 FinFuncion
 ```
 
-
 ---
 
-# Comandos
+## Comandos
 
 ### Leer
 
@@ -460,81 +449,79 @@ Procedimiento Saludar()
 FinProcedimiento
 ```
 
-
 ---
 
-# Conceptos Claves
+## Conceptos Claves
 
-## 🟢 Básico
+### 🟢 Básico
 
-### 1. ¿Qué es un algoritmo?
+**1. ¿Qué es un algoritmo?**
 
 Un algoritmo es un conjunto de pasos ordenados y finitos que permiten resolver un problema o realizar una tarea específica.
 
-### 2. ¿Qué diferencia hay entre pseudocódigo y un lenguaje de programación?
+**2. ¿Qué diferencia hay entre pseudocódigo y un lenguaje de programación?**
 
 El pseudocódigo es una forma informal y legible de expresar un algoritmo, sin reglas estrictas de sintaxis, mientras que un lenguaje de programación tiene una sintaxis formal que la computadora entiende.
 
-### 3. ¿Qué son las estructuras de control?
+**3. ¿Qué son las estructuras de control?**
 
 Son instrucciones que permiten alterar el flujo normal de ejecución de un programa. Los principales tipos son: **secuencia**, **decisión (if/else)** y **repetición (for, while)**.
 
-### 4. ¿Qué diferencia hay entre una variable y una constante?
+**4. ¿Qué diferencia hay entre una variable y una constante?**
 
 Una **variable** almacena valores que pueden cambiar durante la ejecución, mientras que una **constante** mantiene el mismo valor durante todo el programa.
 
-### 5. ¿Qué es un diagrama de flujo y para qué sirve?
+**5. ¿Qué es un diagrama de flujo y para qué sirve?**
 
 Es una representación gráfica de un algoritmo, usando símbolos estandarizados para mostrar procesos, decisiones y flujos de información.
 
 ---
 
-## 🟡 Intermedio
+### 🟡 Intermedio
 
-### 6. ¿Qué significa el patrón Entrada → Proceso → Salida (E-P-S)?
+**6. ¿Qué significa el patrón Entrada → Proceso → Salida (E-P-S)?**
 
 Es la forma más simple de estructurar un algoritmo: **Entrada** (datos recibidos), **Proceso** (operaciones realizadas con esos datos), y **Salida** (resultado final).
 
-### 7. ¿Cuál es la diferencia entre un bucle `for` y un bucle `while`?
+**7. ¿Cuál es la diferencia entre un bucle `for` y un bucle `while`?**
 
 Un `for` se usa cuando se conoce el número exacto de repeticiones, mientras que un `while` se usa cuando no se sabe cuántas veces se repetirá y depende de una condición lógica.
 
-### 8. ¿Qué son los operadores lógicos y cuál es su utilidad?
+**8. ¿Qué son los operadores lógicos y cuál es su utilidad?**
 
 Son operadores que permiten evaluar expresiones booleanas: **AND (y)**, **OR (o)** y **NOT (no)**. Se usan en condiciones para tomar decisiones más complejas.
 
-### 9. ¿Qué es un procedimiento y en qué se diferencia de una función?
+**9. ¿Qué es un procedimiento y en qué se diferencia de una función?**
 
 Ambos son bloques de código reutilizables. La diferencia es que la **función devuelve un valor**, mientras que el **procedimiento solo ejecuta instrucciones** sin retornar nada.
 
-### 10. ¿Qué es la recursividad en lógica de programación?
+**10. ¿Qué es la recursividad en lógica de programación?**
 
 Es una técnica en la que una función se llama a sí misma para resolver un problema dividiéndolo en subproblemas más pequeños, hasta alcanzar un caso base.
 
 ---
 
-## 🔴 Avanzado
+### 🔴 Avanzado
 
-### 11. ¿Cómo detectarías y corregirías un bucle infinito en un algoritmo?
+**11. ¿Cómo detectarías y corregirías un bucle infinito en un algoritmo?**
 
 Revisando que la condición de salida del bucle se cumpla correctamente. Para corregirlo, se debe asegurar que **las variables que afectan la condición se modifiquen dentro del bucle**.
 
-### 12. ¿Qué importancia tiene la complejidad algorítmica en la lógica de programación?
+**12. ¿Qué importancia tiene la complejidad algorítmica en la lógica de programación?**
 
 La complejidad determina el **tiempo y memoria** que consume un algoritmo. Un algoritmo con mala eficiencia puede ser impráctico en problemas grandes.
 
-### 13. ¿Cómo aplicarías la técnica “Divide y vencerás” en lógica de programación?
+**13. ¿Cómo aplicarías la técnica “Divide y vencerás” en lógica de programación?**
 
 Dividiendo un problema grande en partes más pequeñas y fáciles de resolver, solucionando cada una por separado y luego combinando los resultados. Ejemplo: el algoritmo de ordenamiento **Merge Sort**.
 
-### 14. ¿Cuál es la diferencia entre validación y verificación en la lógica de programación?
+**14. ¿Cuál es la diferencia entre validación y verificación en la lógica de programación?**
 
 - **Verificación:**\
   comprobar si el programa cumple con los pasos diseñados.
 - **Validación:**\
   comprobar si el programa resuelve correctamente el problema planteado.
 
-### 15. Si un programa funciona pero es difícil de leer, ¿qué problemas puede causar a futuro?
+**15. Si un programa funciona pero es difícil de leer, ¿qué problemas puede causar a futuro?**
 
 Puede generar **dificultad en el mantenimiento**, mayor probabilidad de errores, duplicación de código y falta de colaboración en equipos. Por eso se recomienda escribir **código limpio y bien documentado**.
-

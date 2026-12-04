@@ -55,7 +55,7 @@ Algunas ventajas clave de Markdown:
 
 ---
 
-# Sintaxis Básica
+## Sintaxis Básica
 
 ## Énfasis texto
 
@@ -87,7 +87,6 @@ Cuantos más `#`, menor nivel de encabezado _(de 1 a 6)_.<br/><br/>
 |  5  |    ##### | Ejemplo del apartado     |
 |  6  |   ###### | Sub-Apartado del Ejemplo |
 
-
 ## Párrafos y saltos de línea
 
 Para generar un nuevo **párrafo** en Markdown simplemente separa el texto mediante una línea en blanco.\
@@ -112,7 +111,6 @@ Para anidar citas, se agrega otro `>>` adicional.
 > > \>\> [!IMPORTANT] _Información clave que los usuarios deben conocer._\
 > > \>\> [!WARNING] _Información urgente que requiere la atención del usuario._\
 > > \>\> [!PRECAUCIÓN] _Advierte sobre los riesgos._
-
 
 ## Listas
 
@@ -156,7 +154,6 @@ Se crean con tres o más `* `,` -` o` _` en una línea para separar secciones de
 | `***` | `---` | `___` |
 
 ---
-
 
 ## links
 
@@ -203,7 +200,6 @@ Para bloques de código más extensos, utiliza tres backticks y opcionalmente es
 </pre>
 ```
 
-
 ## Imagines
 
 La sintaxis es similar a los enlaces, pero con un `!` al inicio y Imagen con título
@@ -244,4 +240,3 @@ Markdown estándar no incluye formularios nativos, pero puedes usar HTML dentro 
 <input type="search" name="q" id="q">
 
 </form>
-

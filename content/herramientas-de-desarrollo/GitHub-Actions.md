@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: GitHub Actions
-img: ../../src/img/portada/github-actions.avif
-description: Una automatización de flujo de trabajo continua e integrada.
-tags: ["blog", "herramientas"]
-date: "2020-12-11"
---- -->
-
 # GitHub Actions
 
 ![GitHub Actions](../../src/img/portada/github-actions.avif)
@@ -17,7 +8,7 @@ date: "2020-12-11"
 
 **A diferencia de otras herramientas** de CI/CD como Jenkins, GitLab CI o CircleCI, GitHub Actions está completamente integrada con el ecosistema de GitHub, eliminando la necesidad de configuraciones externas y ofreciendo un entorno inmediato para ejecutar procesos directamente sobre el código fuente.
 
-### 1. ¿Para qué se usa?
+## 1. ¿Para qué se usa?
 
 Se usa principalmente para **automatizar procesos de desarrollo**:
 
@@ -30,7 +21,7 @@ Se usa principalmente para **automatizar procesos de desarrollo**:
 
 > Funciona mejor en **repositorios alojados en GitHub** donde se busca **automatizar tareas repetitivas** sin depender de infraestructura externa.
 
-### 2. ¿Qué puedo construir con GitHub Actions?
+## 2. ¿Qué puedo construir con GitHub Actions?
 
 Con GitHub Actions puedes crear:
 
@@ -45,7 +36,7 @@ Con GitHub Actions puedes crear:
 
 > Los flujos se definen en archivos `.yml` dentro de `.github/workflows/`, lo que permite versionarlos junto al código.
 
-### 3. ¿Cuándo es más conveniente usarlo?
+## 3. ¿Cuándo es más conveniente usarlo?
 
 Usar GitHub Actions es más conveniente cuando:
 
@@ -77,26 +68,26 @@ Usar GitHub Actions es más conveniente cuando:
 
 ## Resumen rápido
 
-#### ✅ Fortalezas principales:
+**✅ Fortalezas principales:**
 
 - Integración nativa con GitHub.
 - Fácil configuración y despliegue.
 - Amplio ecosistema de acciones reutilizables.
 - Escalabilidad y soporte multiplataforma.
 
-#### ⚠️ Debilidades principales:
+**⚠️ Debilidades principales:**
 
 - Menor control sobre la infraestructura.
 - Límites de uso en planes gratuitos.
 - Menor flexibilidad para entornos complejos.
 
-#### 🛠️ Cuándo usarlo:
+**🛠️ Cuándo usarlo:**
 
 - En proyectos alojados en GitHub.
 - Cuando se busca automatizar CI/CD de forma rápida.
 - Para mantener tareas repetitivas automatizadas.
 
-#### 🚫 Cuándo evitarlo:
+**🚫 Cuándo evitarlo:**
 
 - Si se requiere infraestructura dedicada o privada.
 - Cuando el código no está en GitHub.
@@ -104,7 +95,7 @@ Usar GitHub Actions es más conveniente cuando:
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 Antes de trabajar con GitHub Actions, es importante conocer algunos **conceptos clave** que ayudan a entender su funcionamiento y aprovechar todo su potencial:
 
@@ -152,10 +143,9 @@ archivos generados por un workflow que pueden almacenarse o compartirse entre jo
 
 técnica que permite ejecutar el mismo job en múltiples combinaciones de versiones o entornos (por ejemplo, distintas versiones de Node.js).
 
-
 ---
 
-# Herramientas recomendadas
+## Herramientas recomendadas
 
 Estas herramientas y servicios complementan o mejoran el desarrollo, depuración y mantenimiento de workflows:
 
@@ -201,10 +191,9 @@ Permiten gestionar despliegues controlados por entorno (staging, producción, et
 
 > Esta referencia técnica te proporciona los fundamentos y herramientas esenciales para **entender, crear y mantener** flujos de trabajo eficientes en GitHub Actions.
 
-
 ---
 
-# Variables más utilizadas
+## Variables más utilizadas
 
 ### Top 10 en la práctica
 
@@ -284,10 +273,9 @@ Permiten gestionar despliegues controlados por entorno (staging, producción, et
 | `PATH`   | Variable PATH estándar del sistema.               |
 | `PWD`    | Directorio actual de trabajo.                     |
 
-
 ---
 
-# Estructura básica
+## Estructura básica
 
 Estructura básica de un archivo de GitHub Action (`.yml`)
 
@@ -330,7 +318,7 @@ jobs:       # "Define los trabajos"
           path: dist/             # Guarda resultados
 ```
 
-#### 🧩 Resumen rápido:
+**🧩 Resumen rápido:**
 
 | Elemento  | Ejemplo                   | Función (3 palabras)   |
 | --------- | ------------------------- | ---------------------- |
@@ -344,10 +332,9 @@ jobs:       # "Define los trabajos"
 | `with`    | parámetros opcionales     | Define configuraciones |
 | `env`     | variables globales        | Configura entorno      |
 
-
 ---
 
-# Comandos
+## Comandos
 
 A continuación se muestran **fragmentos de código cortos y directos** para las operaciones más comunes:
 
@@ -468,30 +455,29 @@ jobs:
 
 > Estos snippets proporcionan una **referencia rápida y práctica** para la mayoría de tareas comunes en GitHub Actions, desde la ejecución básica hasta la automatización avanzada.
 
-
 ---
 
-# Conceptos Claves
+## Conceptos Claves
 
-## 🟢 Básico
+### 🟢 Básico
 
-### 1. ¿Qué es GitHub Actions y cuál es su propósito principal?
+**1. ¿Qué es GitHub Actions y cuál es su propósito principal?**
 
 GitHub Actions es una plataforma de automatización integrada en GitHub que permite ejecutar flujos de trabajo (workflows) automáticamente ante eventos del repositorio, como _push_ o _pull request_. Su objetivo es facilitar CI/CD y tareas repetitivas sin infraestructura externa.
 
-### 2. ¿Dónde se definen los workflows de GitHub Actions?
+**2. ¿Dónde se definen los workflows de GitHub Actions?**
 
 En archivos YAML ubicados dentro del directorio `.github/workflows/` del repositorio.
 
-### 3. ¿Qué es un job dentro de un workflow?
+**3. ¿Qué es un job dentro de un workflow?**
 
 Un **job** es un conjunto de pasos que se ejecutan en un mismo entorno (runner). Cada job puede ejecutarse en paralelo o depender de otros jobs.
 
-### 4. ¿Qué hace la instrucción `uses:` en un step?
+**4. ¿Qué hace la instrucción `uses:` en un step?**
 
 `uses:` indica que se está utilizando una **acción predefinida** (propia o del marketplace), en lugar de ejecutar un comando directo con `run:`.
 
-### 5. ¿Qué diferencia hay entre `run:` y `uses:`?
+**5. ¿Qué diferencia hay entre `run:` y `uses:`?**
 
 - **`run:`**\
   ejecuta comandos de shell directamente.
@@ -500,9 +486,9 @@ Un **job** es un conjunto de pasos que se ejecutan en un mismo entorno (runner).
 
 ---
 
-## 🟡 Intermedio
+### 🟡 Intermedio
 
-### 6. ¿Qué es un runner y qué tipos existen?
+**6. ¿Qué es un runner y qué tipos existen?**
 
 Un **runner** es la máquina donde se ejecuta el workflow.\
 Tipos:
@@ -512,20 +498,20 @@ Tipos:
 - **Self-hosted runners:**\
   configurados por el usuario, permiten mayor control sobre el entorno.
 
-### 7. ¿Qué es un evento (event) en GitHub Actions?
+**7. ¿Qué es un evento (event) en GitHub Actions?**
 
 Es el **disparador** que inicia un workflow, como `push`, `pull_request`, `release`, `workflow_dispatch`, o `schedule`.
 
-### 8. ¿Cómo se accede a un secreto dentro de un workflow?
+**8. ¿Cómo se accede a un secreto dentro de un workflow?**
 
 A través de la sintaxis `${{ secrets.NOMBRE_DEL_SECRETO }}` dentro de un `env:` o `run:`.
 
-### 9. ¿Qué es un contexto (`context`) en GitHub Actions?
+**9. ¿Qué es un contexto (`context`) en GitHub Actions?**
 
 Un contexto es un objeto que almacena información sobre el workflow, el evento o el repositorio. Ejemplos: `github`, `env`, `job`, `runner`.
 Ejemplo: `${{ github.ref }}` devuelve la rama que activó el workflow.
 
-### 10. ¿Cómo se pueden compartir artefactos entre jobs?
+**10. ¿Cómo se pueden compartir artefactos entre jobs?**
 
 Usando las acciones `upload-artifact` y `download-artifact`.
 Ejemplo:
@@ -539,9 +525,9 @@ Ejemplo:
 
 ---
 
-## 🔴 Avanzado
+### 🔴 Avanzado
 
-### 11. ¿Qué es una estrategia de matriz (`matrix strategy`) y para qué sirve?
+**11. ¿Qué es una estrategia de matriz (`matrix strategy`) y para qué sirve?**
 
 Permite ejecutar un mismo job en múltiples combinaciones de entornos (por ejemplo, distintas versiones de Node.js o sistemas operativos).
 Ejemplo:
@@ -552,15 +538,15 @@ strategy:
     node: [18, 20]
 ```
 
-### 12. ¿Cómo se puede ejecutar un workflow de manera manual?
+**12. ¿Cómo se puede ejecutar un workflow de manera manual?**
 
 Definiendo el evento `workflow_dispatch`, que habilita un botón “Run workflow” en GitHub.
 
-### 13. ¿Qué son las acciones compuestas (`composite actions`)?
+**13. ¿Qué son las acciones compuestas (`composite actions`)?**
 
 Son acciones personalizadas que agrupan varios pasos (`steps`) y pueden reutilizarse en distintos workflows. Se definen en el repositorio bajo `.github/actions/`.
 
-### 14. ¿Cómo puedes condicionar la ejecución de un step o job?
+**14. ¿Cómo puedes condicionar la ejecución de un step o job?**
 
 Usando la propiedad `if:`.
 Ejemplo:
@@ -571,7 +557,7 @@ if: github.ref == 'refs/heads/main'
 
 Esto hace que el paso se ejecute solo si la rama activa es `main`.
 
-### 15. ¿Qué buenas prácticas se deben seguir al escribir workflows en GitHuActions?
+**15. ¿Qué buenas prácticas se deben seguir al escribir workflows en GitHuActions?**
 
 - Mantener los workflows modulares y claros.
 - Usar secretos para credenciales.
@@ -581,4 +567,3 @@ Esto hace que el paso se ejecute solo si la rama activa es `main`.
 - Fijar versiones (`@v3`) para evitar fallos por actualizaciones automáticas.
 
 > Estas preguntas cubren la comprensión general, el uso técnico y las buenas prácticas necesarias para desenvolverse con soltura en **GitHub Actions**, tanto en entornos de desarrollo como de despliegue automatizado.
-

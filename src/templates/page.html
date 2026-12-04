@@ -1,25 +1,28 @@
 <!doctype html>
 <html lang="es">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{{title}}</title>
     <script>
       // Fija el tema antes de aplicar el CSS para evitar el destello claro.
       (() => {
         const storedTheme = localStorage.getItem("theme");
         const prefersDark = matchMedia("(prefers-color-scheme: dark)").matches;
-        document.documentElement.dataset.theme = storedTheme ?? (prefersDark ? "dark" : "light");
+        document.documentElement.dataset.theme =
+          storedTheme ?? (prefersDark ? "dark" : "light");
       })();
     </script>
-    <link rel="stylesheet" href="{{base}}css/styles.css">
+    <link rel="stylesheet" href="{{base}}css/styles.css" />
     <script type="module" src="{{base}}js/main.js" defer></script>
   </head>
   <body>
     <div class="site-shell">
       <header class="site-header">
         <div class="site-header-inner">
-          <a class="site-brand" href="{{base}}index.html">Documentación personal</a>
+          <a class="site-brand" href="{{base}}index.html"
+            >Documentación personal</a
+          >
           <button
             class="site-theme-toggle"
             type="button"
@@ -33,7 +36,12 @@
       </header>
       <div class="site-layout">
         <aside class="site-sidebar" data-search>
-          <form class="site-search" role="search" data-search-form data-search-index="{{base}}search-index.json">
+          <form
+            class="site-search"
+            role="search"
+            data-search-form
+            data-search-index="{{base}}search-index.json"
+          >
             <div class="site-search-field">
               <span class="site-search-icon" aria-hidden="true"></span>
               <input
@@ -45,25 +53,29 @@
                 autocomplete="off"
                 spellcheck="false"
                 data-search-input
-              >
+              />
             </div>
           </form>
-          <p class="site-search-status" role="status" aria-live="polite" data-search-status hidden></p>
+          <p
+            class="site-search-status"
+            role="status"
+            aria-live="polite"
+            data-search-status
+            hidden
+          ></p>
           <nav class="site-nav" aria-label="Navegación del sitio" data-nav>
             {{nav}}
           </nav>
         </aside>
         <main class="site-main" id="contenido">
-          <article class="page-content">
-            {{content}}
-          </article>
+          <article class="page-content">{{content}}</article>
         </main>
         <aside class="site-toc">{{toc}}</aside>
       </div>
     </div>
     <footer class="site-footer">
       <div class="site-footer-inner">
-        <p>Documentación personal</p>
+        <p>Diseño hecho ©2026 Fernando Sosa</p>
       </div>
     </footer>
   </body>

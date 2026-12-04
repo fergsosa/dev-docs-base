@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: CI-DC
-img: ../../src/img/portada/ci-dc.avif
-description: Automatiza integración y despliegue continuo.
-tags: ["blog", "herramientas"]
-date: "2020-12-11"
---- -->
-
 # CI-DC
 
 ![CI-DC](../../src/img/portada/ci-dc.avif)
@@ -73,31 +64,31 @@ Al usar CI-DC se recomienda:
 
 ## Resumen rápido
 
-#### ✅ Fortalezas principales:
+**✅ Fortalezas principales:**
 
 - Interacción inmediata
 - Colaboración en tiempo real
 - Ideal para enseñanza y prototipado
 
-#### ⚠️ Debilidades principales:
+**⚠️ Debilidades principales:**
 
 - Menos adecuado para proyectos grandes
 - Puede carecer de herramientas avanzadas de producción
 
-#### 🛠️ Cuándo usarlo:
+**🛠️ Cuándo usarlo:**
 
 - Aprendizaje y enseñanza
 - Investigación y pruebas rápidas
 - Prototipos colaborativos
 
-#### 🚫 Cuándo evitarlo:
+**🚫 Cuándo evitarlo:**
 
 - Desarrollo de software empresarial a gran escala
 - Cuando se necesita control estricto de infraestructura y rendimiento
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 Antes o junto al uso de CI-DC es importante conocer algunos conceptos clave:
 
@@ -125,10 +116,9 @@ combinar explicaciones con código ejecutable dentro del mismo documento.
 
 aplicar buenas prácticas como separación de responsabilidades o modularidad.
 
-
 ---
 
-# Herramientas recomendadas
+## Herramientas recomendadas
 
 ### 1. Jupyter Notebook / JupyterLab
 
@@ -140,10 +130,9 @@ aplicar buenas prácticas como separación de responsabilidades o modularidad.
 - Entorno gratuito y en la nube para ejecutar código colaborativo.
 - Permite compartir, comentar y trabajar en proyectos de forma remota.
 
-
 ---
 
-# Snippets rápidos
+## Snippets rápidos
 
 Fragmentos de código comunes en CI-DC:
 
@@ -177,10 +166,7 @@ for n in numeros:
 
 ---
 
-
----
-
-# Comandos
+## Comandos
 
 ### Impresión de salida:
 
@@ -239,12 +225,11 @@ const cuadrado = (n) => n * n;
 cuadrado = lambda n: n * n
 ```
 
-
 ---
 
-# Conceptos Claves
+## Conceptos Claves
 
-## 🟢 Básico
+### 🟢 Básico
 
 ### 1. ¿Qué significa CI-DC en programación?
 
@@ -281,7 +266,7 @@ Permite a estudiantes y docentes ejecutar código de forma inmediata, visualizar
 
 ---
 
-## 🟡 Intermedio
+### 🟡 Intermedio
 
 ### 6. ¿Cómo maneja CI-DC el versionado de código?
 
@@ -315,7 +300,7 @@ Se selecciona la celda o fragmento de código y se ejecuta con un comando direct
 
 ---
 
-## 🔴 Avanzado
+### 🔴 Avanzado
 
 ### 10. ¿Cómo CI-DC facilita la colaboración remota?
 
@@ -366,4 +351,3 @@ print("Hola CI-DC")
 - Dependencia de plataformas externas que puedan tener vulnerabilidades.
 
 > **Mitigación:** ejecutar en entornos aislados, revisar dependencias y limitar accesos.
-

@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: JavaScript
-img: ../../src/img/portada/javascript.avif
-description: Lenguaje para lógica en aplicaciones web.
-tags: ["blog", "lenguajes"]
-date: "2023-06-01"
---- -->
-
 # JavaScript
 
 ![JavaScript](../../src/img/portada/javascript.avif)
@@ -19,7 +10,7 @@ JavaScript es uno de los lenguajes de programación más populares y fundamental
 
 JavaScript (JS) es un **lenguaje de programación interpretado**, **orientado a objetos** y **basado en eventos**, diseñado inicialmente para dotar de interactividad a las páginas web.
 
-#### Diferencias clave frente a otros lenguajes:
+**Diferencias clave frente a otros lenguajes:**
 
 - **Interpretado en el navegador:**\
   No requiere compilación previa como C++ o Java.
@@ -85,7 +76,7 @@ JavaScript es la mejor elección en los siguientes escenarios:
 - **Evita la repetición (DRY):** _Don't Repeat Yourself_.
 - **Validación constante:** Prueba y depura tu código con herramientas como ESLint.
 
-#### **Patrones de diseño recomendados:**
+\***\*Patrones de diseño recomendados:\*\***
 
 - **Módulos:**\
   Para encapsular y organizar el código.
@@ -102,27 +93,27 @@ JavaScript es la mejor elección en los siguientes escenarios:
 
 ## Resumen rápido
 
-#### ✅ Fortalezas principales:
+**✅ Fortalezas principales:**
 
 - Versatilidad: frontend, backend, móvil y escritorio.
 - Amplio ecosistema y comunidad activa.
 - Integración nativa con HTML y CSS.
 - Gran cantidad de librerías y frameworks maduros.
 
-#### ⚠️ Debilidades principales:
+**⚠️ Debilidades principales:**
 
 - Menor rendimiento frente a lenguajes compilados como C++ o Rust.
 - Código propenso a errores si no se sigue una buena estructura.
 - Fragmentación en frameworks y herramientas.
 - Dificultad en proyectos muy grandes sin buenas prácticas.
 
-#### 🛠️ Cuándo usarlo:
+**🛠️ Cuándo usarlo:**
 
 - Desarrollo web y aplicaciones interactivas.
 - Prototipos rápidos y MVPs.
 - Proyectos donde se busca rapidez y flexibilidad.
 
-#### 🚫 Cuándo evitarlo:
+**🚫 Cuándo evitarlo:**
 
 - Aplicaciones que requieren cálculos complejos y alto rendimiento.
 - Sistemas embebidos o de bajo nivel.
@@ -130,7 +121,7 @@ JavaScript es la mejor elección en los siguientes escenarios:
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 Antes de aprender JavaScript o mientras lo estudias, es importante entender estos conceptos fundamentales:
 
@@ -212,10 +203,9 @@ JavaScript es **_single-threaded_** pero puede manejar tareas asíncronas.
 - **Clean Code:**\
   Código limpio, legible y mantenible.
 
-
 ---
 
-# Herramientas recomendadas
+## Herramientas recomendadas
 
 Estas herramientas te ayudarán a **desarrollar, depurar y optimizar** proyectos en JavaScript de manera profesional.
 
@@ -251,13 +241,13 @@ Estas herramientas te ayudarán a **desarrollar, depurar y optimizar** proyectos
 
 ### 4. Depuración y pruebas
 
-#### Herramientas del navegador:
+**Herramientas del navegador:**
 
 - Consola (`console.log()`) para depurar.
 - Pestaña _Network_ para analizar solicitudes HTTP.
 - _Performance_ para medir tiempos de carga.
 
-#### Frameworks de testing:
+**Frameworks de testing:**
 
 - **Jest:**\
   Pruebas unitarias.
@@ -287,10 +277,9 @@ Estas herramientas te ayudarán a **desarrollar, depurar y optimizar** proyectos
 - **Docker:**\
   Contenerizar aplicaciones y entornos.
 
-
 ---
 
-# Snippets rápidos
+## Snippets rápidos
 
 Fragmentos de código reutilizables que facilitan tareas comunes.
 
@@ -412,10 +401,9 @@ import { saludar } from "./archivo.js";
 console.log(saludar("Carlos"));
 ```
 
-
 ---
 
-# Comandos
+## Comandos
 
 Sintaxis y comandos básicos **cortos y directos** para uso diario.
 
@@ -538,24 +526,23 @@ console.error("Error crítico");
 console.table([{ nombre: "Ana" }, { nombre: "Luis" }]); // Tabla
 ```
 
-
 ---
 
-# Conceptos Claves
+## Conceptos Claves
 
-## 🟢 Básico
+### 🟢 Básico
 
-### 1. Tipos de datos primitivos en JavaScript
+**1. Tipos de datos primitivos en JavaScript**
 
-#### Primitivos:
+**Primitivos:**
 
 `string | number | bigint | boolean | undefined | null | symbol`
 
-#### Por referencia:
+**Por referencia:**
 
 - `object` (arrays, funciones, objetos literales, etc.)
 
-#### Diferencia:
+**Diferencia:**
 
 - Los **primitivos** se pasan por _valor_, es decir, se copia el valor original.
 - Los **por referencia** se pasan por _referencia_, apuntando al mismo espacio en memoria.
@@ -572,20 +559,20 @@ obj2.nombre = "Luis";
 console.log(obj1.nombre); // "Luis"
 ```
 
-### 2. Diferencia entre var, let y const
+**2. Diferencia entre var, let y const**
 
-#### `var`
+**`var`**
 
 - Ámbito de función.
 - Se eleva (hoisting).
 - Puede redeclararse.
 
-#### `let`
+**`let`**
 
 - Ámbito de bloque `{}`.
 - No se puede redeclarar en el mismo ámbito.
 
-#### `const`
+**`const`**
 
 - Igual que `let`, pero el valor no puede ser reasignado.
 
@@ -597,7 +584,7 @@ const z = 3;
 
 **Recomendación:** usar `let` y `const` siempre que sea posible.
 
-### 3. Hoisting (elevación)
+**3. Hoisting (elevación)**
 
 Es el comportamiento donde **declaraciones** se mueven al inicio del ámbito antes de ejecutar el código.
 
@@ -613,7 +600,7 @@ x = 5;
 
 Con `let` y `const` el hoisting ocurre pero no permite acceder a la variable antes de su declaración (temporal dead zone).
 
-### 4. Funciones flecha y `this`
+**4. Funciones flecha y `this`**
 
 - **Funciones tradicionales:** `this` depende de cómo se llama la función.
 - **Funciones flecha:** heredan el `this` del contexto donde fueron definidas.
@@ -644,7 +631,7 @@ obj.regular();
 obj.arrow();
 ```
 
-### 5. Closures (cierres)
+**5. Closures (cierres)**
 
 Un closure ocurre cuando una función **recuerda** variables de su contexto incluso después de que ese contexto haya terminado.
 
@@ -682,9 +669,9 @@ Solución: usar `let` o crear un scope adicional.
 
 ---
 
-## 🟡 Intermedio
+### 🟡 Intermedio
 
-### 6. Promesas y Promise.all / Promise.race
+**6. Promesas y Promise.all / Promise.race**
 
 - **Promesas** representan operaciones asincrónicas.
 
@@ -704,7 +691,7 @@ Promise.all([p1, p2]).then((resultados) => console.log(resultados));
 Promise.race([p1, p2]).then((primero) => console.log(primero));
 ```
 
-### 7. Ciclo de vida de un evento DOM
+**7. Ciclo de vida de un evento DOM**
 
 1. **Capturing:** evento baja desde el `window` hasta el elemento objetivo.
 2. **Target:** el evento llega al elemento específico.
@@ -721,7 +708,7 @@ element.addEventListener("click", handler, false); // Bubbling
 event.stopPropagation();
 ```
 
-### 8. Event loop, microtasks y macrotasks
+**8. Event loop, microtasks y macrotasks**
 
 El **event loop** gestiona la ejecución de tareas en JavaScript.
 
@@ -750,7 +737,7 @@ Microtask
 Macrotask
 ```
 
-### 9. Inmutabilidad en JavaScript
+**9. Inmutabilidad en JavaScript**
 
 La inmutabilidad significa que los datos **no se modifican directamente**, sino que se crea una **copia nueva**.
 
@@ -770,7 +757,7 @@ Métodos inmutables comunes en arrays:
 - `.filter()`
 - `.concat()`
 
-### 10. Destructuring con valores por defecto y renombramiento
+**10. Destructuring con valores por defecto y renombramiento**
 
 ```js
 // Objetos
@@ -786,9 +773,9 @@ console.log(primero, segundo);
 
 ---
 
-## 🔴 Avanzado
+### 🔴 Avanzado
 
-### 11. Iteradores y generadores
+**11. Iteradores y generadores**
 
 - **Iterador:** objeto con método `next()` que devuelve `{ value, done }`.
 - **Generador:** función que usa `function*` y `yield`.
@@ -806,7 +793,7 @@ console.log(it.next().value); // 1
 
 **Lazy evaluation:** valores se generan bajo demanda.
 
-### 12. Prototype y herencia prototípica
+**12. Prototype y herencia prototípica**
 
 Cada objeto tiene un prototipo que define propiedades y métodos compartidos.
 
@@ -824,7 +811,7 @@ console.log(ana.saludar());
 
 **Si modificas el prototipo después:** los objetos existentes también acceden a los nuevos métodos.
 
-### 13. Manejo de errores en código asíncrono
+**13. Manejo de errores en código asíncrono**
 
 Con **promesas**:
 
@@ -849,7 +836,7 @@ async function cargarDatos() {
 
 **Consejo:** siempre usar `try/catch` y `.catch()` para evitar errores silenciosos.
 
-### 14. Concepto de `this`
+**14. Concepto de `this`**
 
 - **Global:** `this` es `window` o `undefined` (modo estricto).
 - **Método de objeto:** `this` es el objeto que llama.
@@ -870,7 +857,7 @@ obj.regular(); // Ana
 obj.flecha(); // undefined
 ```
 
-### 15. Shadow DOM, Virtual DOM y Regular DOM
+**15. Shadow DOM, Virtual DOM y Regular DOM**
 
 - **Regular DOM:** estructura HTML tradicional del navegador.
 - **Shadow DOM:** encapsula estilos y estructura (Web Components).
@@ -880,4 +867,3 @@ obj.flecha(); // undefined
 
 - **Virtual DOM:** cuando necesitas actualizaciones eficientes y reactividad (React, Vue).
 - **Shadow DOM:** para crear componentes web encapsulados.
-

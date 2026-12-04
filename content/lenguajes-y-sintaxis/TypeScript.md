@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: TypeScript
-img: ../../src/img/portada/typescript.avif
-description: JavaScript con tipado estático opcional.
-tags: ["blog", "lenguajes"]
-date: "2023-06-02"
---- -->
-
 # TypeScript
 
 ![TypeScript](../../src/img/portada/typescript.avif)
@@ -16,25 +7,25 @@ date: "2023-06-02"
 TypeScript es un **superset de JavaScript** desarrollado por **Microsoft** que agrega **tipado estático** y **características avanzadas** al lenguaje.  
 Esto significa que todo código JavaScript válido también es válido en TypeScript, pero con la ventaja de **detectar errores antes de ejecutar el programa** gracias a su sistema de tipos.
 
-#### Diferencias clave respecto a JavaScript:
+**Diferencias clave respecto a JavaScript:**
 
 - **Tipado estático**: permite definir tipos para variables, parámetros y funciones.
 - **Compilación**: el código TypeScript debe compilarse a JavaScript para ser ejecutado.
 - **Mejor autocompletado** y **detección temprana de errores** en editores como VSCode.
 - Soporte para **características modernas** de ECMAScript antes de que estén disponibles en todos los navegadores.
 
-### 2. ¿Para qué se usa?
+## 2. ¿Para qué se usa?
 
 TypeScript se utiliza principalmente para **desarrollo a gran escala** donde la **mantenibilidad** y la **calidad del código** son esenciales.
 
-#### Contextos ideales:
+**Contextos ideales:**
 
 - Aplicaciones **web complejas** con frameworks como _React_, _Angular_, _Vue_.
 - Proyectos **backend** con _Node.js_.
 - Librerías o **SDKs** que serán usadas por otros desarrolladores.
 - Sistemas con **equipos grandes** que requieren un código estandarizado y predecible.
 
-### 3. ¿Qué puedo construir con TypeScript?
+## 3. ¿Qué puedo construir con TypeScript?
 
 Con TypeScript puedes desarrollar prácticamente **todo lo que se puede hacer con JavaScript**, pero con mayor robustez y escalabilidad:
 
@@ -44,7 +35,7 @@ Con TypeScript puedes desarrollar prácticamente **todo lo que se puede hacer co
 - **Librerías y herramientas** para la comunidad.
 - **Automatizaciones y scripts** con mejor control de errores.
 
-### 4. ¿Cuándo es más conveniente usarlo?
+## 4. ¿Cuándo es más conveniente usarlo?
 
 TypeScript es especialmente útil en situaciones donde:
 
@@ -57,7 +48,7 @@ TypeScript es especialmente útil en situaciones donde:
 
 ## Buenas prácticas recomendadas
 
-#### Buenas prácticas
+**Buenas prácticas**
 
 - Usa **tipos explícitos** (`string`, `number`, `boolean`) para mayor claridad.
 - Mantén una **estructura clara de carpetas** en el proyecto.
@@ -66,7 +57,7 @@ TypeScript es especialmente útil en situaciones donde:
 - Escribe **interfaces y tipos reutilizables** para mayor consistencia.
 - Documenta el código usando _JSDoc_ o comentarios claros.
 
-#### Patrones recomendados
+**Patrones recomendados**
 
 - **Programación modular**: dividir el código en módulos y componentes reutilizables.
 - Uso de **interfaces** para definir contratos entre módulos.
@@ -77,33 +68,33 @@ TypeScript es especialmente útil en situaciones donde:
 
 ## Resumen rápido
 
-#### ✅ Fortalezas principales:
+**✅ Fortalezas principales:**
 
 - Tipado estático que reduce errores.
 - Excelente integración con editores como VSCode.
 - Compatible con librerías y frameworks populares.
 - Escalable para proyectos grandes y equipos.
 
-#### ⚠️ Debilidades principales:
+**⚠️ Debilidades principales:**
 
 - Requiere un proceso de compilación.
 - Curva de aprendizaje inicial.
 - Puede ser excesivo para proyectos pequeños.
 
-#### 🛠️ Cuándo usarlo:
+**🛠️ Cuándo usarlo:**
 
 - Aplicaciones web o backend a gran escala.
 - Proyectos con múltiples desarrolladores.
 - Librerías y SDKs que otros usarán.
 
-#### 🚫 Cuándo evitarlo:
+**🚫 Cuándo evitarlo:**
 
 - Prototipos rápidos o pruebas pequeñas.
 - Scripts sencillos donde el tipado no aporta valor.
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 Antes de comenzar a trabajar con TypeScript, es importante comprender algunos conceptos clave que te ayudarán a sacarle el máximo provecho al lenguaje.
 
@@ -220,10 +211,9 @@ import { saludar } from "./saludo";
 console.log(saludar("Fernando"));
 ```
 
-
 ---
 
-# Herramientas recomendadas
+## Herramientas recomendadas
 
 Estas herramientas te ayudarán a trabajar de manera más eficiente y profesional con TypeScript.
 
@@ -309,10 +299,9 @@ git push origin main
 - **TypeORM / Prisma**\
   Manejo tipado de bases de datos.
 
-
 ---
 
-# Snippets rápidos
+## Snippets rápidos
 
 Fragmentos de código que se usan **frecuentemente** al trabajar con TypeScript.  
 Ideales para copiar y pegar en proyectos.
@@ -353,7 +342,10 @@ const user: Usuario = {
 
 ```typescript
 class Persona {
-  constructor(public nombre: string, public edad: number) {}
+  constructor(
+    public nombre: string,
+    public edad: number,
+  ) {}
 
   saludar(): void {
     console.log(`Hola, soy ${this.nombre}`);
@@ -410,10 +402,9 @@ import { sumar } from "./operaciones";
 console.log(sumar(5, 3));
 ```
 
-
 ---
 
-# Comandos
+## Comandos
 
 Resumen de los **comandos y sintaxis principales** con ejemplos breves.
 
@@ -547,14 +538,13 @@ npm install ts-node -D
 npx nodemon --exec ts-node src/index.ts
 ```
 
-
 ---
 
-# Conceptos Claves
+## Conceptos Claves
 
-## 🟢 Básico
+### 🟢 Básico
 
-### 1. ¿Qué es TypeScript y en qué se diferencia de JavaScript?
+**1. ¿Qué es TypeScript y en qué se diferencia de JavaScript?**
 
 TypeScript es un **superset de JavaScript** desarrollado por Microsoft que agrega **tipado estático** y características avanzadas al lenguaje.  
 La diferencia principal es que TypeScript permite detectar errores en tiempo de desarrollo y debe **compilarse a JavaScript** antes de ejecutarse.
@@ -564,7 +554,7 @@ La diferencia principal es que TypeScript permite detectar errores en tiempo de 
 - **JavaScript:** lenguaje dinámico, tipado en tiempo de ejecución.
 - **TypeScript:** lenguaje con tipado estático y detección temprana de errores.
 
-### 2. Tipos primitivos en TypeScript
+**2. Tipos primitivos en TypeScript**
 
 | variable            |          tipo | valor                |
 | ------------------- | ------------: | -------------------- |
@@ -586,7 +576,7 @@ let numeroGrande: bigint = 9007199254740991n;    # bigint
 let id: symbol = Symbol("id");                   # symbol
 ```
 
-### 3. Interfaces vs Type Aliases
+**3. Interfaces vs Type Aliases**
 
 - **Interfaces (`interface`):**\
   Definen la estructura de objetos y permiten herencia.
@@ -604,7 +594,7 @@ interface Usuario {
 type Resultado = "success" | "error";
 ```
 
-### 4. Union Types vs Intersection Types
+**4. Union Types vs Intersection Types**
 
 - **Union Types (`|`):** Permite **uno u otro tipo**.
 
@@ -628,7 +618,7 @@ type PersonaEmpleado = Persona & Empleado;
 const trabajador: PersonaEmpleado = { nombre: "Ana", salario: 5000 };
 ```
 
-### 5. Tipar función con objeto como parámetro y valor de retorno
+**5. Tipar función con objeto como parámetro y valor de retorno**
 
 ```typescript
 function calcularTotal(producto: { precio: number; cantidad: number }): number {
@@ -640,16 +630,16 @@ const total = calcularTotal({ precio: 10, cantidad: 2 }); // 20
 
 ---
 
-## 🟡 Intermedio
+### 🟡 Intermedio
 
-### 6. Generics y ejemplo práctico
+**6. Generics y ejemplo práctico**
 
 Los **Generics** permiten escribir código reutilizable y flexible, indicando el tipo como parámetro.
 
 ```typescript
 function encontrarElemento<T>(
   arr: T[],
-  predicado: (item: T) => boolean
+  predicado: (item: T) => boolean,
 ): T | undefined {
   return arr.find(predicado);
 }
@@ -658,7 +648,7 @@ const numeros = [1, 2, 3, 4];
 const resultado = encontrarElemento(numeros, (num) => num > 2); // 3
 ```
 
-### 7. Utility Types y ejemplo real
+**7. Utility Types y ejemplo real**
 
 **Utility Types** son tipos predefinidos que ayudan a manipular otros tipos.
 
@@ -679,7 +669,7 @@ function actualizarUsuario(id: number, cambios: Partial<Usuario>) {
 actualizarUsuario(1, { nombre: "Carlos" });
 ```
 
-### 8. Significado de noImplicitAny
+**8. Significado de noImplicitAny**
 
 Habilitar `noImplicitAny` en `tsconfig.json` obliga a **definir explícitamente los tipos**.  
 Esto evita que TypeScript asigne automáticamente `any` cuando no se especifica el tipo.
@@ -696,7 +686,7 @@ function sumar(a: number, b: number): number {
 }
 ```
 
-### 9. Type Guards y ejemplo práctico
+**9. Type Guards y ejemplo práctico**
 
 **Type Guards** permiten validar el tipo en tiempo de ejecución.
 
@@ -721,7 +711,7 @@ function hacerSonido(animal: Perro | Gato) {
 }
 ```
 
-### 10. Tuples vs Arreglos
+**10. Tuples vs Arreglos**
 
 - **Tuples:**\
   Longitud y tipos **fijos**.
@@ -742,9 +732,9 @@ Se usan en casos como representar **pares clave-valor** o datos estructurados.
 
 ---
 
-## 🔴 Avanzado
+### 🔴 Avanzado
 
-### 11. Decorators y tipos
+**11. Decorators y tipos**
 
 Los **Decorators** añaden metadatos o modifican el comportamiento de clases y elementos.
 
@@ -765,7 +755,7 @@ class Persona {}
 function MedirTiempo(
   target: any,
   propertyKey: string,
-  descriptor: PropertyDescriptor
+  descriptor: PropertyDescriptor,
 ) {
   const metodoOriginal = descriptor.value;
   descriptor.value = function (...args: any[]) {
@@ -784,7 +774,7 @@ class Calculadora {
 }
 ```
 
-### 12. Conditional Types
+**12. Conditional Types**
 
 Permiten **definir tipos según una condición**.
 
@@ -797,7 +787,7 @@ type Caso2 = EsString<number>; // "No es texto"
 
 Esto ayuda a **crear tipos dinámicos y reutilizables**.
 
-### 13. Uso del tipo `never`
+**13. Uso del tipo `never`**
 
 El tipo `never` se utiliza en funciones que **nunca retornan un valor**, como errores o loops infinitos.
 
@@ -809,9 +799,9 @@ function lanzarError(mensaje: string): never {
 
 Se usa para indicar que la función no tiene un punto de retorno.
 
-### 14. Migración de JavaScript a TypeScript
+**14. Migración de JavaScript a TypeScript**
 
-#### Estrategia:
+**Estrategia:**
 
 1. Configurar `tsconfig.json` con `"allowJs": true` y `"checkJs": false`.
 2. Renombrar archivos `.js` a `.ts` de forma progresiva.
@@ -819,13 +809,13 @@ Se usa para indicar que la función no tiene un punto de retorno.
 4. Usar `Partial`, `any` temporalmente en lugares complejos.
 5. Agregar pruebas automáticas antes y después de la migración.
 
-#### Configuraciones clave:
+**Configuraciones clave:**
 
 - `"strict": true`
 - `"noImplicitAny": true`
 - `"strictNullChecks": true`
 
-### 15. Manejo seguro de múltiples esquemas en una API
+**15. Manejo seguro de múltiples esquemas en una API**
 
 Usar **discriminated unions** para garantizar que todos los casos sean manejados.
 
@@ -850,4 +840,3 @@ function procesarRespuesta(respuesta: RespuestaAPI) {
 ```
 
 > Esto asegura que **TypeScript te obligue a cubrir todos los casos**.
-

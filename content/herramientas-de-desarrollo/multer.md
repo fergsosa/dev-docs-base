@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: Multer
-img: ../../src/img/portada/multer.avif
-description: Maneja archivos en solicitudes multipart/form-data.
-tags: ["blog", "herramienta_back"]
-date: "2020-12-11"
---- -->
-
 # Multer
 
 ![Multer](../../src/img/portada/multer.avif)
@@ -15,29 +6,29 @@ date: "2020-12-11"
 
 **Multer** es un middleware de Node.js para manejar **multipart/form-data**, que es principalmente usado para subir archivos desde formularios HTML.
 
-#### Diferencia clave:
+**Diferencia clave:**
 
 A diferencia de otros middlewares como `body-parser`, que solo parsean datos JSON o URL-encoded, Multer está especializado en manejar **archivos binarios** y combinarlos con datos de formularios.
 
 > Funciona en conjunto con **Express.js**, integrándose fácilmente en rutas de API.
 
-### 1. ¿Para qué se usa?
+## 1. ¿Para qué se usa?
 
 Se usa principalmente para **subida de archivos** al servidor: imágenes, documentos, videos, etc.
 
-#### Contextos ideales:
+**Contextos ideales:**
 
 - Aplicaciones web con formularios de subida de archivos.
 - APIs que reciben archivos de clientes móviles o frontends.
 - Proyectos donde se necesita procesar archivos antes de almacenarlos en un servicio externo (ej. AWS S3, Cloudinary).
 
-#### Permite definir:
+**Permite definir:**
 
 - **Destino de almacenamiento** (disco o memoria).
 - **Nombre de archivo** y **estructura de carpetas**.
 - **Filtros de tipo de archivo** y tamaño máximo.
 
-### 2. ¿Qué puedo construir con Multer?
+## 2. ¿Qué puedo construir con Multer?
 
 - **Sistemas de gestión de archivos**:\
   subir, renombrar, validar y almacenar archivos.
@@ -48,15 +39,15 @@ Se usa principalmente para **subida de archivos** al servidor: imágenes, docume
 - **Integraciones con servicios en la nube**\
   para almacenamiento de archivos.
 
-### 3. ¿Cuándo es más conveniente usarlo?
+## 3. ¿Cuándo es más conveniente usarlo?
 
-#### Úsalo cuando:
+**Úsalo cuando:**
 
 - Necesites **procesar archivos en el backend** directamente desde formularios HTML.
 - Busques una solución **ligera y específica para Express**.
 - Requieras **control sobre almacenamiento temporal o permanente** de archivos antes de enviarlos a otro servicio.
 
-#### Alternativas (como `formidable` o `busboy`) podrían ser más convenientes si:
+**Alternativas (como `formidable` o `busboy`) podrían ser más convenientes si:**
 
 - Se busca **mayor rendimiento** en aplicaciones con subida masiva de archivos.
 - Se necesita integración fuera de Express o control más bajo nivel del streaming de archivos.
@@ -81,25 +72,25 @@ const storage = multer.diskStorage({
 
 ## Resumen rápido
 
-#### ✅ Fortalezas principales:
+**✅ Fortalezas principales:**
 
 - Integración sencilla con Express.
 - Manejo eficiente de archivos y datos de formularios.
 - Configuración flexible de almacenamiento y filtros.
 
-#### ⚠️ Debilidades principales:
+**⚠️ Debilidades principales:**
 
 - No es ideal para cargas masivas o streaming de archivos de gran tamaño.
 - Limitado a Node.js y Express.
 - Almacenamiento en disco local puede no ser adecuado para producción en la nube.
 
-#### 🛠️ Cuándo usarlo:
+**🛠️ Cuándo usarlo:**
 
 - Subida de archivos desde formularios web.
 - APIs REST que requieren recibir archivos de usuario.
 - Procesamiento previo a almacenamiento en la nube.
 
-#### 🚫 Cuándo evitarlo:
+**🚫 Cuándo evitarlo:**
 
 - Aplicaciones con altos volúmenes de archivos grandes en tiempo real.
 - Situaciones donde se necesita streaming avanzado de archivos sin pasar por el servidor.
@@ -107,7 +98,7 @@ const storage = multer.diskStorage({
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 Antes de trabajar con **Multer**, es importante conocer algunos conceptos clave que te ayudarán a entender su funcionamiento e integración:
 
@@ -143,10 +134,9 @@ Manejo de excepciones cuando un archivo excede los límites o no cumple con las 
 
 Como Amazon S3, Cloudinary o Firebase, cuando no se quiere almacenar en el servidor.
 
-
 ---
 
-# Herramientas recomendadas
+## Herramientas recomendadas
 
 Para trabajar eficientemente con Multer, se recomienda combinarlo con ciertas herramientas y librerías:
 
@@ -186,10 +176,9 @@ Herramientas para probar rutas de subida de archivos de manera sencilla.
 
 Si se requiere asociar los archivos subidos con registros en bases de datos MongoDB o SQL.
 
-
 ---
 
-# Snippets rápidos
+## Snippets rápidos
 
 Fragmentos de código prácticos que suelen usarse con Multer:
 
@@ -227,7 +216,7 @@ app.post(
   ]),
   (req, res) => {
     res.send("Perfil con archivos subido");
-  }
+  },
 );
 ```
 
@@ -243,10 +232,9 @@ const uploadCustom = multer({ storage });
 
 ---
 
-
 ---
 
-# Comandos
+## Comandos
 
 ### Configuración básica (destino directo en carpeta):
 
@@ -303,29 +291,28 @@ const upload = multer({
 });
 ```
 
-
 ---
 
-# Conceptos Claves
+## Conceptos Claves
 
-## 🟢 Básico
+### 🟢 Básico
 
-### 1. ¿Qué es Multer y para qué se utiliza en Node.js?
+**1. ¿Qué es Multer y para qué se utiliza en Node.js?**
 
 Multer es un middleware de Node.js que permite manejar `multipart/form-data`, principalmente usado para subir archivos desde formularios HTML a un servidor Express.
 
-### 2. ¿Cuál es la diferencia entre `upload.single()` y `upload.array()` en Multer?
+**2. ¿Cuál es la diferencia entre `upload.single()` y `upload.array()` en Multer?**
 
 - **`upload.single("campo")`**\
   permite subir un solo archivo de un campo específico, mientras que
 - **`upload.array("campo", max)`**\
   permite subir múltiples archivos de un mismo campo, con un límite opcional.
 
-### 3. ¿Qué tipos de almacenamiento soporta Multer?
+**3. ¿Qué tipos de almacenamiento soporta Multer?**
 
 Multer soporta almacenamiento en **disco** (`diskStorage`) y en **memoria** (`memoryStorage`), permitiendo guardar archivos en el servidor o procesarlos directamente en memoria.
 
-### 4. ¿Cómo validar el tipo de archivo en Multer?
+**4. ¿Cómo validar el tipo de archivo en Multer?**
 
 Usando la opción `fileFilter` en la configuración de Multer. Por ejemplo, para aceptar solo imágenes:
 
@@ -336,7 +323,7 @@ fileFilter: (req, file, cb) => {
 };
 ```
 
-### 5. ¿Cómo limitar el tamaño máximo de los archivos?
+**5. ¿Cómo limitar el tamaño máximo de los archivos?**
 
 Usando la opción `limits`:
 
@@ -346,9 +333,9 @@ limits: {
 } // 2MB
 ```
 
-## 🟡 Intermedio
+### 🟡 Intermedio
 
-### 6. ¿Qué es `diskStorage` y cómo se configura?
+**6. ¿Qué es `diskStorage` y cómo se configura?**
 
 **`diskStorage`** permite definir dónde se guardan los archivos y cómo se nombran:
 
@@ -359,11 +346,11 @@ const storage = multer.diskStorage({
 });
 ```
 
-### 7. ¿Cuándo es recomendable usar `memoryStorage`?
+**7. ¿Cuándo es recomendable usar `memoryStorage`?**
 
 Cuando se necesita procesar los archivos en memoria antes de enviarlos a un servicio externo (por ejemplo, redimensionar imágenes antes de subir a la nube).
 
-### 8. ¿Cómo manejar errores de Multer en Express?
+**8. ¿Cómo manejar errores de Multer en Express?**
 
 Capturando errores en middleware o rutas:
 
@@ -374,7 +361,7 @@ app.post("/upload", upload.single("archivo"),
 });
 ```
 
-### 9. ¿Cómo subir múltiples campos con archivos diferentes?
+**9. ¿Cómo subir múltiples campos con archivos diferentes?**
 
 Usando `upload.fields()`:
 
@@ -385,9 +372,9 @@ upload.fields([
 ]);
 ```
 
-## 🔴 Avanzado
+### 🔴 Avanzado
 
-### 10. ¿Se puede renombrar archivos automáticamente en Multer? ¿Cómo?
+**10. ¿Se puede renombrar archivos automáticamente en Multer? ¿Cómo?**
 
 Sí, dentro de `diskStorage` usando la función `filename`:
 
@@ -395,23 +382,22 @@ Sí, dentro de `diskStorage` usando la función `filename`:
 filename: (req, file, cb) => cb(null, Date.now() + "-" + file.originalname);
 ```
 
-### 11. ¿Cómo integrar Multer con servicios en la nube?
+**11. ¿Cómo integrar Multer con servicios en la nube?**
 
 Subiendo archivos a memoria (`memoryStorage`) y luego enviándolos a servicios como AWS S3, Cloudinary o Firebase Storage usando sus SDKs.
 
-### 12. ¿Qué problemas puede causar almacenar archivos grandes en disco local?
+**12. ¿Qué problemas puede causar almacenar archivos grandes en disco local?**
 
 Puede llenar rápidamente el almacenamiento del servidor, generar cuellos de botella en rendimiento y no ser escalable en entornos de producción.
 
-### 13. ¿Cómo combinar Multer con validación de datos de formularios?
+**13. ¿Cómo combinar Multer con validación de datos de formularios?**
 
 Usando librerías como **Joi** o **Zod** para validar los campos de texto, mientras Multer maneja los archivos.
 
-### 14. ¿Qué consideraciones de seguridad se deben tener al usar Multer?
+**14. ¿Qué consideraciones de seguridad se deben tener al usar Multer?**
 
 Validar tipo de archivo y tamaño, no ejecutar archivos subidos, proteger rutas con autenticación, y evitar sobrescribir archivos existentes.
 
-### 15. ¿Qué limitaciones tiene Multer frente a otros manejadores de archivos como Formidable o Busboy?
+**15. ¿Qué limitaciones tiene Multer frente a otros manejadores de archivos como Formidable o Busboy?**
 
 Multer es más simple y directo para Express, pero puede ser menos eficiente con cargas masivas de archivos grandes y no ofrece control avanzado de streaming de datos.
-

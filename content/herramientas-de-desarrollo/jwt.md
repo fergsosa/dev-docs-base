@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: jsonwebtoken
-img: ../../src/img/portada/jsonwebtoken.avif
-description: Genera y valida tokens de autenticación.
-tags: ["blog",   "herramienta_back"]
-date: "2020-12-11"
---- -->
-
 # jsonwebtoken
 
 ![jsonwebtoken](../../src/img/portada/jsonwebtoken.avif)
@@ -16,7 +7,7 @@ date: "2020-12-11"
 **jsonwebtoken (JWT)** es una librería que implementa el estándar [JSON Web Token](https://jwt.io/).  
 Un JWT es un **formato de token seguro, compacto y auto-contenido**, que permite transmitir información entre partes de forma confiable.
 
-#### Se diferencia de otras soluciones como **cookies de sesión** o **tokens opacos** porque:
+**Se diferencia de otras soluciones como **cookies de sesión** o **tokens opacos** porque:**
 
 - **Incluye la información dentro del token**\
   (claims), evitando la necesidad de guardar estado en el servidor.
@@ -25,11 +16,11 @@ Un JWT es un **formato de token seguro, compacto y auto-contenido**, que permite
 - **Está estandarizado y ampliamente adoptado**\
   a diferencia de soluciones personalizadas.
 
-### 1. ¿Para qué se usa??
+## 1. ¿Para qué se usa??
 
 Se usa principalmente para **autenticación y autorización**.
 
-#### Los contextos más comunes son:
+**Los contextos más comunes son:**
 
 - **Aplicaciones web y móviles:**\
   validar la identidad de usuarios sin mantener sesiones pesadas.
@@ -38,7 +29,7 @@ Se usa principalmente para **autenticación y autorización**.
 - **Microservicios:**\
   intercambio de credenciales confiables entre servicios distribuidos.
 
-### 2. ¿Qué puedo construir con jsonwebtoken??
+## 2. ¿Qué puedo construir con jsonwebtoken??
 
 Con JWT puedes construir:
 
@@ -53,7 +44,7 @@ Con JWT puedes construir:
 - **Sistemas sin estado (stateless)**\
   en servidores, lo que mejora la escalabilidad.
 
-### 3. ¿Cuándo es más conveniente usarlo??
+## 3. ¿Cuándo es más conveniente usarlo??
 
 Es conveniente usar JWT cuando:
 
@@ -86,25 +77,25 @@ Es conveniente usar JWT cuando:
 
 ## Resumen rápido
 
-#### ✅ Fortalezas principales:
+**✅ Fortalezas principales:**
 
 - Compacto, seguro y auto-contenido.
 - Independiente del servidor y escalable.
 - Amplia compatibilidad y estándar de la industria.
 
-#### ⚠️ Debilidades principales:
+**⚠️ Debilidades principales:**
 
 - Difícil invalidar tokens antes de su expiración.
 - Mal uso puede llevar a vulnerabilidades (ejemplo: guardar datos sensibles).
 - Requiere atención especial en el almacenamiento en cliente.
 
-#### 🛠️ Cuándo usarlo:
+**🛠️ Cuándo usarlo:**
 
 - Autenticación y autorización en APIs.
 - Sistemas distribuidos o microservicios.
 - Casos donde se busca escalabilidad y ausencia de estado en el servidor.
 
-#### 🚫 Cuándo evitarlo:
+**🚫 Cuándo evitarlo:**
 
 - Aplicaciones pequeñas donde una sesión en servidor es suficiente.
 - Cuando necesitas invalidación inmediata de tokens sin infraestructura extra.
@@ -112,7 +103,7 @@ Es conveniente usar JWT cuando:
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 Antes de trabajar con **jsonwebtoken (JWT)**, conviene entender los siguientes conceptos:
 
@@ -153,10 +144,9 @@ Clave usada para firmar y verificar el token. Puede ser simétrica (`HS256`) o a
 
 Tiempo límite de validez del token. Control esencial para la seguridad.
 
-
 ---
 
-# Herramientas recomendadas
+## Herramientas recomendadas
 
 Para trabajar con JWT de forma más eficiente y segura, se recomienda:
 
@@ -205,10 +195,9 @@ function authMiddleware(req, res, next) {
 module.exports = authMiddleware;
 ```
 
-
 ---
 
-# Snippets rápidos
+## Snippets rápidos
 
 Fragmentos de código comunes que se reutilizan con frecuencia:
 
@@ -248,10 +237,9 @@ app.use((req, res, next) => {
 });
 ```
 
-
 ---
 
-# Comandos
+## Comandos
 
 ### 1. Generar un token
 
@@ -311,18 +299,17 @@ const token = jwt.sign({ role: "admin" }, "mi_secreto", {
 });
 ```
 
-
 ---
 
-# Conceptos Claves
+## Conceptos Claves
 
 ### 🟢 Básico
 
-### 1. ¿Qué es un JSON Web Token (JWT)?
+**1. ¿Qué es un JSON Web Token (JWT)?**
 
 Un JWT es un estándar abierto (RFC 7519) que define un formato compacto y auto-contenido para transmitir información de forma segura entre partes, usando una firma digital.
 
-### 2. ¿Cuáles son las tres partes principales de un JWT?
+**2. ¿Cuáles son las tres partes principales de un JWT?**
 
 - **Header:**\
   algoritmo y tipo de token.
@@ -331,14 +318,14 @@ Un JWT es un estándar abierto (RFC 7519) que define un formato compacto y auto-
 - **Signature:**\
   firma generada para verificar integridad y autenticidad.
 
-### 3. ¿Qué diferencia existe entre `jwt.decode()` y `jwt.verify()`?
+**3. ¿Qué diferencia existe entre `jwt.decode()` y `jwt.verify()`?**
 
 - `jwt.decode()`\
   solo lee el contenido del token, **sin validar la firma ni la expiración**.
 - `jwt.verify()`\
   valida la firma y revisa los tiempos (`exp`, `iat`), garantizando que el token sea confiable.
 
-### 4. ¿Qué es un claim en JWT?
+**4. ¿Qué es un claim en JWT?**
 
 Un **claim** es un dato dentro del payload. Puede ser:
 
@@ -346,7 +333,7 @@ Un **claim** es un dato dentro del payload. Puede ser:
 - **Public claims:** definidos por terceros.
 - **Custom claims:** definidos por el desarrollador (ejemplo: `role`, `permissions`).
 
-### 5. ¿Cómo se genera un token en Node.js usando `jsonwebtoken`?
+**5. ¿Cómo se genera un token en Node.js usando `jsonwebtoken`?**
 
 ```javascript
 const jwt = require("jsonwebtoken");
@@ -357,23 +344,23 @@ const token = jwt.sign({ userId: 1 }, "mi_secreto", { expiresIn: "1h" });
 
 ### 🟡 Intermedio
 
-### 6. ¿Cuál es la diferencia entre algoritmos de firma simétrica y asimétrica en JWT?
+**6. ¿Cuál es la diferencia entre algoritmos de firma simétrica y asimétrica en JWT?**
 
 - **Simétrica (HS256):**\
   usa la misma clave para firmar y verificar.
 - **Asimétrica (RS256):**\
   usa una clave privada para firmar y una clave pública para verificar, lo que aumenta seguridad en sistemas distribuidos.
 
-### 7. ¿Qué sucede si un token expira?
+**7. ¿Qué sucede si un token expira?**
 
 El método `jwt.verify()` lanza un error (`TokenExpiredError`) y el servidor debe pedir al cliente que renueve el token (normalmente mediante un _refresh token_).
 
-### 8. ¿Dónde se recomienda almacenar un JWT en una aplicación web?
+**8. ¿Dónde se recomienda almacenar un JWT en una aplicación web?**
 
 - Lo más seguro es en **cookies con httpOnly** y `Secure`.
 - Alternativas como `localStorage` son menos seguras frente a ataques XSS.
 
-### 9. ¿Cómo invalidar un JWT antes de su expiración?
+**9. ¿Cómo invalidar un JWT antes de su expiración?**
 
 JWT por sí mismo es **stateless**, no puede invalidarse. Para hacerlo se necesita:
 
@@ -381,7 +368,7 @@ JWT por sí mismo es **stateless**, no puede invalidarse. Para hacerlo se necesi
 - **Rotación de tokens** (generar nuevos y revocar antiguos).
 - Uso de **refresh tokens**.
 
-### 10. ¿Qué es el `expiresIn` y por qué es importante?
+**10. ¿Qué es el `expiresIn` y por qué es importante?**
 
 Es la duración de validez del token. Importante porque:
 
@@ -393,25 +380,25 @@ Es la duración de validez del token. Importante porque:
 
 ### 🔴 Avanzado
 
-### 11. ¿Qué ventajas ofrece JWT frente a las sesiones tradicionales en servidor?
+**11. ¿Qué ventajas ofrece JWT frente a las sesiones tradicionales en servidor?**
 
 - Escalabilidad (no requiere almacenar sesiones).
 - Interoperabilidad entre sistemas.
 - Menor carga en memoria del servidor.  
   Pero sacrifica la capacidad de invalidación inmediata.
 
-### 12. ¿Qué problemas de seguridad pueden ocurrir si guardas datos sensibles en el payload de un JWT?
+**12. ¿Qué problemas de seguridad pueden ocurrir si guardas datos sensibles en el payload de un JWT?**
 
 El payload no está cifrado, solo codificado en Base64.  
 Cualquiera que tenga el token puede leerlo, por lo tanto **no deben incluirse contraseñas, tarjetas o datos privados**.
 
-### 13. ¿Qué es el ataque “alg=none” en JWT?
+**13. ¿Qué es el ataque “alg=none” en JWT?**
 
 Es una vulnerabilidad donde un atacante manipula el header para establecer `alg: none`, logrando que el servidor acepte el token sin validación de firma.
 
 > **Solución:** configurar librerías para aceptar solo algoritmos seguros (`HS256`, `RS256`).
 
-### 14. ¿Cómo se maneja la autorización basada en roles con JWT?
+**14. ¿Cómo se maneja la autorización basada en roles con JWT?**
 
 - Se agrega un **claim** en el payload, por ejemplo: `{ role: "admin" }`.
 - En cada request, el middleware verifica el token y valida si el rol tiene permisos para acceder a la ruta.
@@ -422,8 +409,7 @@ Ejemplo:
 if (req.user.role !== "admin") return res.status(403).send("Acceso denegado");
 ```
 
-### 15. ¿Qué son los Refresh Tokens y por qué se usan con JWT?
+**15. ¿Qué son los Refresh Tokens y por qué se usan con JWT?**
 
 Un **refresh token** es un token de larga duración que sirve para **obtener nuevos JWT de acceso** sin que el usuario deba loguearse otra vez.  
 Se usan porque los JWT de acceso deben tener corta expiración por seguridad, y el refresh token permite renovar sin perder usabilidad.
-

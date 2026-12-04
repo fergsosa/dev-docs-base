@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: express-fileupload
-img: ../../src/img/portada/express-fileupload.avif
-description: Middleware para subir archivos fácilmente.
-tags: ["blog",   "herramienta_back"]
-date: "2020-12-11"
---- -->
-
 # express-fileupload
 
 ![express-fileupload](../../src/img/portada/express-fileupload.avif)
@@ -15,24 +6,24 @@ date: "2020-12-11"
 
 **express-fileupload** es un middleware para **Express.js** que permite manejar fácilmente la **subida de archivos** en aplicaciones web. Su principal ventaja es la simplicidad: se integra con Express sin requerir configuraciones complejas.
 
-#### Diferencias con otros:
+**Diferencias con otros:**
 
 - A diferencia de **Multer**, express-fileupload es más ligero y rápido de implementar, pero ofrece menos funcionalidades avanzadas como almacenamiento en disco personalizado o validaciones complejas.
 - No requiere definir un esquema de almacenamiento antes de recibir archivos.
 - Ideal para proyectos pequeños o medianos donde se necesite subir archivos de forma directa y rápida.
 
-### 1. ¿Para qué se usa?
+## 1. ¿Para qué se usa?
 
 - **Subida de archivos en formularios web** (_multipart/form-data_).
 - **Aplicaciones RESTful** que necesiten recibir archivos temporales para procesamiento.
 
-#### Contextos ideales:
+**Contextos ideales:**
 
 - Proyectos pequeños o prototipos rápidos.
 - Aplicaciones donde se manejen archivos de tamaño moderado.
 - Integración simple sin necesidad de almacenar archivos de manera compleja en servidores o servicios externos.
 
-### 2. ¿Qué puedo construir con express-fileupload?
+## 2. ¿Qué puedo construir con express-fileupload?
 
 - **Sistemas de subida de archivos**\
   (imágenes, PDFs, CSVs, etc.).
@@ -43,13 +34,13 @@ date: "2020-12-11"
 - **Proyectos de prueba o MVPs**\
   que requieren funcionalidad rápida de subida sin complicaciones.
 
-### 3. ¿Cuándo es más conveniente usarlo?
+## 3. ¿Cuándo es más conveniente usarlo?
 
 - Cuando se necesita **implementar subida de archivos rápida y sencilla** sin configuraciones avanzadas.
 - Si el proyecto no requiere **almacenamiento complejo**, validaciones extensas o integración con servicios externos.
 - Ideal para **proyectos educativos, prototipos o apps pequeñas**.
 
-#### Cuándo preferir alternativas:
+**Cuándo preferir alternativas:**
 
 - Cuando se necesite control detallado sobre el almacenamiento de archivos.
 - Si se requiere **subida de archivos grandes** con streaming eficiente.
@@ -72,31 +63,31 @@ date: "2020-12-11"
 
 ## Resumen rápido
 
-#### ✅ Fortalezas principales:
+**✅ Fortalezas principales:**
 
 - Fácil de implementar y entender.
 - Ligero y rápido para proyectos pequeños.
 - Integración directa con Express sin configuraciones complejas.
 
-#### ⚠️ Debilidades principales:
+**⚠️ Debilidades principales:**
 
 - Funcionalidad limitada comparado con alternativas como Multer.
 - No optimizado para archivos grandes o almacenamiento avanzado.
 - Menos opciones de validación avanzada y control de almacenamiento.
 
-#### 🛠️ Cuándo usarlo:
+**🛠️ Cuándo usarlo:**
 
 - Proyectos pequeños o medianos.
 - Prototipos rápidos o MVPs.
 - Necesidad de subida simple de archivos.
 
-#### 🚫 Cuándo evitarlo:
+**🚫 Cuándo evitarlo:**
 
 - Aplicaciones con alta concurrencia y archivos pesados.
 - Proyectos que requieran almacenamiento distribuido o en la nube.
 - Escenarios donde se necesita un control exhaustivo de validación y manejo de archivos.
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 Antes de trabajar con **express-fileupload**, es importante conocer y manejar ciertos conceptos y tecnologías que lo acompañan:
 
@@ -128,10 +119,9 @@ Parámetros configurables para evitar subidas de archivos demasiado grandes que 
 
 Peticiones sin archivo, extensiones no válidas, archivos demasiado pesados, rutas inexistentes, etc.
 
-
 ---
 
-# Herramientas recomendadas
+## Herramientas recomendadas
 
 Para trabajar de manera más productiva y segura con express-fileupload, se recomienda apoyarse en un conjunto de herramientas y librerías:
 
@@ -174,10 +164,9 @@ Middleware para reforzar la seguridad de las rutas de subida.
 
 > Con estas bases y herramientas, se puede implementar un sistema de subida de archivos robusto, escalable y seguro usando express-fileupload.
 
-
 ---
 
-# Snippets rápidos
+## Snippets rápidos
 
 Fragmentos comunes para trabajar con **express-fileupload**:
 
@@ -212,7 +201,7 @@ app.use(
   fileUpload({
     limits: { fileSize: 5 * 1024 * 1024 },
     abortOnLimit: true,
-  })
+  }),
 );
 ```
 
@@ -228,43 +217,42 @@ app.post("/multiple", (req, res) => {
 });
 ```
 
-
 ---
 
-# Comandos
+## Comandos
 
-### 1. **Acceder a archivos**
+### 1. Acceder a archivos
 
 ```javascript
 req.files; // Objeto con todos los archivos subidos
 req.files.file; // Un archivo en particular
 ```
 
-### 2. **Mover archivo al servidor**
+### 2. Mover archivo al servidor
 
 ```javascript
 req.files.file.mv("./uploads/nuevoNombre.png");
 ```
 
-### 3. **Configurar límites**
+### 3. Configurar límites
 
 ```javascript
 fileUpload({ limits: { fileSize: 10 * 1024 * 1024 } }); // 10 MB
 ```
 
-### 4. **Abortar si excede límite**
+### 4. Abortar si excede límite
 
 ```javascript
 fileUpload({ abortOnLimit: true });
 ```
 
-### 5. **Crear carpetas automáticamente**
+### 5. Crear carpetas automáticamente
 
 ```javascript
 fileUpload({ createParentPath: true });
 ```
 
-### 6. **Archivos múltiples**
+### 6. Archivos múltiples
 
 ```javascript
 Array.isArray(req.files.files); // true si son múltiples
@@ -274,21 +262,20 @@ Array.isArray(req.files.files); // true si son múltiples
 > **express-fileupload**: configuración, acceso, validación y guardado de
 > archivos.
 
-
 ---
 
-# Conceptos Claves
+## Conceptos Claves
 
-## 🟢 Básico
+### 🟢 Básico
 
-### 1. ¿Qué es express-fileupload y para qué se utiliza?
+**1. ¿Qué es express-fileupload y para qué se utiliza?**
 
 Es un middleware de **Express.js** que permite manejar fácilmente la
 subida de archivos enviados mediante formularios con el tipo
 `multipart/form-data`. Se usa para guardar o procesar archivos en
 aplicaciones web y APIs.
 
-### 2. ¿Cómo se instala express-fileupload?
+**2. ¿Cómo se instala express-fileupload?**
 
 Se instala con el comando:
 
@@ -296,7 +283,7 @@ Se instala con el comando:
 npm install express-fileupload
 ```
 
-### 3. ¿Cómo se integra express-fileupload en una aplicación de Express?
+**3. ¿Cómo se integra express-fileupload en una aplicación de Express?**
 
 ```javascript
 const express = require("express");
@@ -306,12 +293,12 @@ const app = express();
 app.use(fileUpload());
 ```
 
-### 4. ¿En qué objeto se almacenan los archivos subidos con express-fileupload?
+**4. ¿En qué objeto se almacenan los archivos subidos con express-fileupload?**
 
 Los archivos se almacenan en **`req.files`**, donde cada propiedad
 corresponde al nombre del campo del formulario.
 
-### 5. ¿Cómo se guarda un archivo en el servidor usando express-fileupload?
+**5. ¿Cómo se guarda un archivo en el servidor usando express-fileupload?**
 
 Mediante el método `.mv()`:
 
@@ -321,9 +308,9 @@ req.files.file.mv("./uploads/nombre.png");
 
 ---
 
-## 🟡 Intermedio
+### 🟡 Intermedio
 
-### 6. ¿Qué sucede si un cliente no envía ningún archivo en la petición?
+**6. ¿Qué sucede si un cliente no envía ningún archivo en la petición?**
 
 `req.files` estará vacío o será `undefined`. Se debe validar con:
 
@@ -331,7 +318,7 @@ req.files.file.mv("./uploads/nombre.png");
 if (!req.files) return res.status(400).send("No se subió ningún archivo");
 ```
 
-### 7. ¿Cómo se puede limitar el tamaño máximo de los archivos subidos?
+**7. ¿Cómo se puede limitar el tamaño máximo de los archivos subidos?**
 
 Usando la opción `limits`:
 
@@ -339,11 +326,11 @@ Usando la opción `limits`:
 app.use(fileUpload({ limits: { fileSize: 5 * 1024 * 1024 } })); // 5MB
 ```
 
-### 8. ¿Qué opción sirve para rechazar automáticamente archivos que exceden el límite de tamaño?
+**8. ¿Qué opción sirve para rechazar automáticamente archivos que exceden el límite de tamaño?**
 
 `abortOnLimit: true`
 
-### 9. ¿Cómo manejar múltiples archivos subidos en un mismo campo?
+**9. ¿Cómo manejar múltiples archivos subidos en un mismo campo?**
 
 Los archivos estarán en un array dentro de `req.files`. Ejemplo:
 
@@ -355,16 +342,16 @@ if (Array.isArray(req.files.files)) {
 
 ---
 
-## 🔴 Avanzado
+### 🔴 Avanzado
 
-### 10. ¿Qué riesgo de seguridad existe al permitir que el usuario suba archivos?
+**10. ¿Qué riesgo de seguridad existe al permitir que el usuario suba archivos?**
 
 - Posibilidad de subir archivos maliciosos (ej: scripts).\
 - Riesgo de sobrescribir archivos existentes.\
 - Ataques de denegación de servicio si no se limita el tamaño de
   archivos.
 
-### 11. ¿Qué medidas de seguridad recomiendas al usar express-fileupload?
+**11. ¿Qué medidas de seguridad recomiendas al usar express-fileupload?**
 
 - Validar extensión y tipo MIME del archivo.\
 - Generar nombres únicos para evitar colisiones (ej: con `uuid`).\
@@ -372,7 +359,7 @@ if (Array.isArray(req.files.files)) {
 - Subirlos a directorios controlados (no a carpetas críticas del
   sistema).
 
-### 12. ¿Cuál es la diferencia entre express-fileupload y Multer?
+**12. ¿Cuál es la diferencia entre express-fileupload y Multer?**
 
 - **express-fileupload:**\
   Más simple, ideal para prototipos o proyectos
@@ -381,7 +368,7 @@ if (Array.isArray(req.files.files)) {
   Ofrece mayor control (almacenamiento en disco, memoria,
   streams), más adecuado para proyectos grandes.
 
-### 13. ¿Cómo puedes crear automáticamente las carpetas de destino si no existen?
+**13. ¿Cómo puedes crear automáticamente las carpetas de destino si no existen?**
 
 Con la opción `createParentPath: true`
 
@@ -389,13 +376,12 @@ Con la opción `createParentPath: true`
 app.use(fileUpload({ createParentPath: true }));
 ```
 
-### 14. ¿Qué pasa si intentas mover un archivo con `.mv()` a una carpeta inexistente sin usar `createParentPath`?
+**14. ¿Qué pasa si intentas mover un archivo con `.mv()` a una carpeta inexistente sin usar `createParentPath`?**
 
 Se generará un error porque la carpeta de destino no existe.
 
-### 15. ¿Cómo integrar express-fileupload con un servicio de almacenamiento en la nube como AWS S3 o Cloudinary?
+**15. ¿Cómo integrar express-fileupload con un servicio de almacenamiento en la nube como AWS S3 o Cloudinary?**
 
 En lugar de usar `.mv()` para guardar en el servidor local, se envía el
 archivo desde `req.files` al SDK de la nube (ej: `s3.upload()` o
 `cloudinary.uploader.upload()`), manejando el buffer o la ruta temporal.
-

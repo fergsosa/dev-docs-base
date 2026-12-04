@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: Git
-img: ../../src/img/portada/git.avif
-description: Controla versiones y historial de proyectos de código.
-tags: ["blog", "herramientas"]
-date: "2023-07-01"
---- -->
-
 # Git
 
 ![Git](../../src/img/portada/git.avif)
@@ -16,7 +7,7 @@ date: "2023-07-01"
 **Git** es un **sistema de control de versiones distribuido** que permite gestionar y rastrear los cambios realizados en archivos y proyectos a lo largo del tiempo.  
 Fue creado por **Linus Torvalds** en 2005 para el desarrollo del kernel de Linux.
 
-#### Diferencias con otros sistemas de control de versiones:
+**Diferencias con otros sistemas de control de versiones:**
 
 - **Distribuido:**\
   Cada desarrollador tiene una copia completa del repositorio, con todo el historial de cambios, a diferencia de sistemas centralizados como **Subversion (SVN)**.
@@ -31,7 +22,7 @@ Fue creado por **Linus Torvalds** en 2005 para el desarrollo del kernel de Linux
 
 ### ¿Para qué se usa?
 
-#### Git se utiliza principalmente para:
+**Git se utiliza principalmente para:**
 
 - **Control de versiones:**\
   Mantener un historial claro y seguro de cambios en proyectos de software.
@@ -82,27 +73,27 @@ Puede no ser necesario si:
 
 Para mantener un flujo de trabajo eficiente y limpio, sigue estas prácticas:
 
-#### 1. Commits pequeños y descriptivos:
+**1. Commits pequeños y descriptivos:**
 
 - Mensajes claros que describan _qué_ y _por qué_ se hizo el cambio.
 - Ejemplo: `fix: corrige bug en login por credenciales inválidas`.
 
-#### 2. Uso adecuado de ramas:
+**2. Uso adecuado de ramas:**
 
 - `main` o `master`: rama estable y lista para producción.
 - `develop`: para integrar nuevas funcionalidades.
 - `feature/*`: para nuevas características.
 - `hotfix/*`: para correcciones urgentes en producción.
 
-#### 3. Evitar subir archivos innecesarios:
+**3. Evitar subir archivos innecesarios:**
 
 - Configurar `.gitignore` para excluir archivos como `node_modules`, logs, builds, etc.
 
-#### 4. Actualizar tu rama antes de fusionar (pull/rebase):
+**4. Actualizar tu rama antes de fusionar (pull/rebase):**
 
 - Evitar conflictos integrando cambios recientes antes de hacer un merge.
 
-#### 5. Revisar código antes de fusionar (Pull Request/Code Review):
+**5. Revisar código antes de fusionar (Pull Request/Code Review):**
 
 - Mantener la calidad y coherencia del proyecto.
 
@@ -110,31 +101,31 @@ Para mantener un flujo de trabajo eficiente y limpio, sigue estas prácticas:
 
 ### Resumen final
 
-#### ✅ Fortalezas principales:
+**✅ Fortalezas principales:**
 
 - Distribuido, rápido y seguro.
 - Excelente manejo de ramas.
 - Gran comunidad y herramientas compatibles.
 
-#### ⚠️ Debilidades principales:
+**⚠️ Debilidades principales:**
 
 - Curva de aprendizaje inicial.
 - Posibles conflictos al fusionar cambios.
 - Puede ser complejo para proyectos extremadamente simples.
 
-#### 🛠️ Cuándo usarlo:
+**🛠️ Cuándo usarlo:**
 
 - Proyectos colaborativos, open source o con despliegues continuos.
 - Necesidad de control detallado del historial de cambios.
 
-#### 🚫 Cuándo evitarlo:
+**🚫 Cuándo evitarlo:**
 
 - Proyectos muy pequeños o temporales.
 - Situaciones donde la complejidad de Git no justifica su uso.
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 Al trabajar con Git, es importante conocer algunos conceptos clave que forman la base del control de versiones:
 
@@ -184,10 +175,9 @@ Marca utilizada para señalar puntos importantes en el historial, como versiones
 
 Archivo que define qué elementos no deben ser rastreados por Git, como dependencias o archivos temporales.
 
-
 ---
 
-# Herramientas recomendadas
+## Herramientas recomendadas
 
 Existen diversas herramientas que facilitan el uso de Git y mejoran la productividad, tanto en entornos gráficos como en línea de comandos:
 
@@ -220,14 +210,14 @@ Existen diversas herramientas que facilitan el uso de Git y mejoran la productiv
 
 ### Complementos para editores y entornos de desarrollo (IDE)
 
-#### Visual Studio Code:
+**Visual Studio Code:**
 
 - Extensiones recomendadas:
   - _GitLens:_ Muestra información detallada sobre commits y autores.
   - _GitHub Pull Requests & Issues:_ Gestión directa de PRs e issues desde el editor.
   - _Git Graph:_ Visualización gráfica de ramas y commits.
 
-#### JetBrains (WebStorm, IntelliJ, PyCharm, etc.):
+**JetBrains (WebStorm, IntelliJ, PyCharm, etc.):**
 
 Integración de Git nativa con soporte visual y herramientas avanzadas.
 
@@ -240,24 +230,23 @@ Integración de Git nativa con soporte visual y herramientas avanzadas.
 - **Jenkins:**\
   Integración continua para equipos que requieren mayor personalización.
 
-
 ---
 
-# Comandos
+## Comandos
 
 Esta sección resume los comandos más comunes de Git, agrupados por categorías, con ejemplos y explicaciones rápidas.
 
 ### 1. Configuración inicial
 
 ```bash
-# Configura Git antes de usarlo por primera vez:
+## Configura Git antes de usarlo por primera vez:
 git config --global user.name "Tu Nombre"
 git config --global user.email "tuemail@example.com"
 
-# Ver la configuración actual:
+## Ver la configuración actual:
 git config --list
 
-# Definir editor por defecto (opcional):
+## Definir editor por defecto (opcional):
 git config --global core.editor "code --wait"
 ```
 
@@ -406,47 +395,46 @@ git lg
  git rebase --continue      # inicializar
 ```
 
-
 ---
 
-# Conceptos Claves
+## Conceptos Claves
 
-## 🟢 Básico
+### 🟢 Básico
 
-### 1. Qué es Git y en qué se diferencia de otros sistemas de control de versiones como SVN o Mercurial?
+**1. Qué es Git y en qué se diferencia de otros sistemas de control de versiones como SVN o Mercurial?**
 
 Git es un **sistema de control de versiones distribuido** que permite a múltiples desarrolladores trabajar en el mismo proyecto sin depender de un único servidor central.
 
-#### A diferencia de SVN o Mercurial, Git:
+**A diferencia de SVN o Mercurial, Git:**
 
 - No necesita conexión constante a un servidor central.
 - Cada clon del repositorio contiene **todo el historial**.
 - Ofrece ramas (branches) **ligeras y rápidas**, facilitando la experimentación y trabajo paralelo.
 
-### 2. Explica la diferencia entre los estados de un archivo en Git: untracked, modified, staged y committed.
+**2. Explica la diferencia entre los estados de un archivo en Git: untracked, modified, staged y committed.**
 
 - **Untracked**: El archivo no está siendo seguido por Git.
 - **Modified**: El archivo fue modificado pero aún no está preparado para un commit.
 - **Staged**: El archivo está listo para ser incluido en el próximo commit (`git add`).
 - **Committed**: El archivo ya está guardado en el historial del repositorio.
 
-### 3. ¿Cuál es la diferencia entre git clone y git fork y en qué contexto usarías cada uno?
+**3. ¿Cuál es la diferencia entre git clone y git fork y en qué contexto usarías cada uno?**
 
 - **`git clone`**: Crea una copia **local** de un repositorio remoto.
 - **`git fork`**: Duplica un repositorio **en tu cuenta de GitHub u otra plataforma**, para luego clonar y trabajar en tu propia copia.
 
-#### Uso recomendado:
+**Uso recomendado:**
 
 - `clone`: Cuando tienes permisos directos sobre el repositorio original.
 - `fork`: Cuando deseas contribuir a un proyecto sin modificar el original directamente.
 
-### 4. Describe la función de los comandos git fetch, git pull y git push.
+**4. Describe la función de los comandos git fetch, git pull y git push.**
 
 - **`git fetch`**: Descarga cambios del remoto pero **no los fusiona** automáticamente.
 - **`git pull`**: Hace un `fetch` + `merge` para actualizar tu rama local.
 - **`git push`**: Sube tus commits locales al repositorio remoto.
 
-### 5. Si accidentalmente borras un archivo en tu proyecto, ¿cómo lo recuperarías usando Git?
+**5. Si accidentalmente borras un archivo en tu proyecto, ¿cómo lo recuperarías usando Git?**
 
 ```bash
 git checkout -- nombre_del_archivo
@@ -466,9 +454,9 @@ git checkout commit_id -- nombre_del_archivo
 
 ---
 
-## 🟡 Intermedio
+### 🟡 Intermedio
 
-### 6. Explica la diferencia entre git merge y git rebase. ¿En qué situaciones usarías uno u otro?
+**6. Explica la diferencia entre git merge y git rebase. ¿En qué situaciones usarías uno u otro?**
 
 - **`git merge`**: Une ramas creando un **commit de merge**, conservando el historial completo.
 - **`git rebase`**: Reaplica los commits de una rama sobre otra, **reescribiendo el historial**.
@@ -477,13 +465,14 @@ git checkout commit_id -- nombre_del_archivo
 
 - `merge`: Ideal para preservar la historia de cambios en equipos grandes.
 - `rebase`: Para mantener un historial **lineal y limpio**.
-  ### 7. Tienes un commit con un mensaje incorrecto y aún no lo has subido al repositorio remoto. ¿Cómo lo corregirías?
+
+**7. Tienes un commit con un mensaje incorrecto y aún no lo has subido al repositorio remoto. ¿Cómo lo corregirías?**
 
 ```bash
 git commit --amend -m "Nuevo mensaje corregido"
 ```
 
-### 8. Durante un git pull, encuentras un conflicto de merge. Describe el proceso paso a paso para resolverlo correctamente.
+**8. Durante un git pull, encuentras un conflicto de merge. Describe el proceso paso a paso para resolverlo correctamente.**
 
 1. Identificar archivos en conflicto:
    ```bash
@@ -499,7 +488,7 @@ git commit --amend -m "Nuevo mensaje corregido"
    git commit
    ```
 
-### 9. ¿Qué hace el comando git stash y cómo se recupera el trabajo guardado en un stash específico?
+**9. ¿Qué hace el comando git stash y cómo se recupera el trabajo guardado en un stash específico?**
 
 - **`git stash`** guarda cambios sin comprometerlos en un commit.
 - Para ver los stashes disponibles:
@@ -514,7 +503,8 @@ git commit --amend -m "Nuevo mensaje corregido"
   ```bash
   git stash pop stash@{n}
   ```
-  ### 10. Explica qué es un detached HEAD en Git y cómo volver al flujo normal de trabajo después de estar en ese estado.
+
+**10. Explica qué es un detached HEAD en Git y cómo volver al flujo normal de trabajo después de estar en ese estado.**
 
 Un **detached HEAD** ocurre cuando revisas un commit directamente en lugar de una rama.  
 Para volver a una rama normal:
@@ -525,9 +515,9 @@ git checkout nombre_de_rama
 
 ---
 
-## 🔴 Avanzado
+### 🔴 Avanzado
 
-### 11. ¿Cuál es la diferencia entre un branch local y uno remoto? ¿Cómo sincronizarías un branch local que está desactualizado respecto al remoto?
+**11. ¿Cuál es la diferencia entre un branch local y uno remoto? ¿Cómo sincronizarías un branch local que está desactualizado respecto al remoto?**
 
 - **Branch local**: Rama que existe solo en tu máquina.
 - **Branch remoto**: Rama alojada en un servidor como GitHub.
@@ -545,7 +535,7 @@ O directamente:
 git pull
 ```
 
-### 12. ¿Cómo usarías git bisect para encontrar un commit que introdujo un bug en el proyecto?
+**12. ¿Cómo usarías git bisect para encontrar un commit que introdujo un bug en el proyecto?**
 
 1. Iniciar bisect:
    ```bash
@@ -565,7 +555,7 @@ git pull
    git bisect reset
    ```
 
-### 13. Explica la diferencia entre git reset, git revert y git restore. ¿En qué casos elegirías cada uno?
+**13. Explica la diferencia entre git reset, git revert y git restore. ¿En qué casos elegirías cada uno?**
 
 - **`git reset`**: Deshace commits y puede modificar el historial. **Peligroso** si ya se subió al remoto.
 - **`git revert`**: Crea un commit nuevo que revierte cambios **sin alterar el historial**.
@@ -577,7 +567,7 @@ git pull
 - `revert`: Para revertir commits en repositorios compartidos.
 - `restore`: Para restaurar archivos específicos.
 
-### 14. En un proyecto con muchos colaboradores, ¿qué estrategias seguirías para mantener un historial de commits limpio y entendible?
+**14. En un proyecto con muchos colaboradores, ¿qué estrategias seguirías para mantener un historial de commits limpio y entendible?**
 
 - Usar **commits atómicos y descriptivos**.
 - Adoptar una convención como **Conventional Commits**.
@@ -585,7 +575,7 @@ git pull
 - Revisar cambios mediante **Pull Requests**.
 - Hacer limpieza periódica de ramas obsoletas.
 
-### 15. Describe cómo configurar y usar hooks en Git, y da un ejemplo práctico de un hook que podría mejorar la calidad del código.
+**15. Describe cómo configurar y usar hooks en Git, y da un ejemplo práctico de un hook que podría mejorar la calidad del código.**
 
 Los **hooks** son scripts que se ejecutan automáticamente en ciertos eventos de Git.
 

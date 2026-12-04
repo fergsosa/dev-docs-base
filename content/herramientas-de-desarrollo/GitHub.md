@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: GitHub
-img: ../../src/img/portada/github.avif
-description: Aloja y colabora en repositorios Git.
-tags: ["blog", "herramientas"]
-date: "2023-07-02"
---- -->
-
 # GitHub
 
 ![GitHub](../../src/img/portada/github.avif)
@@ -29,9 +20,9 @@ Está construida sobre **Git**, un sistema de control de versiones distribuido, 
 
 ---
 
-### 2. ¿Para qué se usa?
+## 2. ¿Para qué se usa?
 
-#### Usos principales:
+**Usos principales:**
 
 - **Control de versiones** y seguimiento de cambios en proyectos.
 - **Trabajo colaborativo** entre desarrolladores, diseñadores y equipos técnicos.
@@ -39,14 +30,14 @@ Está construida sobre **Git**, un sistema de control de versiones distribuido, 
 - **Automatización de flujos de trabajo** como pruebas, despliegues y documentación.
 - **Portafolios profesionales** para mostrar proyectos y habilidades.
 
-#### Contextos ideales:
+**Contextos ideales:**
 
 - Equipos distribuidos trabajando en un mismo proyecto.
 - Proyectos de código abierto con múltiples colaboradores.
 - Empresas que requieren trazabilidad y control de cambios.
 - Estudiantes y desarrolladores que buscan aprender y compartir código.
 
-### 3. ¿Qué puedo construir con GitHub?
+## 3. ¿Qué puedo construir con GitHub?
 
 Con GitHub puedes crear y gestionar prácticamente cualquier tipo de proyecto:
 
@@ -58,16 +49,16 @@ Con GitHub puedes crear y gestionar prácticamente cualquier tipo de proyecto:
 
 > _Ejemplo: alojar un portafolio personal con GitHub Pages._
 
-### 4. ¿Cuándo es más conveniente usarlo?
+## 4. ¿Cuándo es más conveniente usarlo?
 
-#### Usar GitHub es más recomendable cuando:
+**Usar GitHub es más recomendable cuando:**
 
 - Buscas **colaboración y comunidad**, ya que es la plataforma con más usuarios activos.
 - Tu proyecto necesita **visibilidad pública**, como proyectos open source.
 - Quieres integrar herramientas de automatización y despliegue rápido.
 - Trabajas con equipos que requieren una **historia detallada** de cambios y revisiones.
 
-#### No es la mejor opción si:
+**No es la mejor opción si:**
 
 - Tu empresa necesita **privacidad total y control local** sin depender de un servicio en la nube.
 - Buscas una herramienta **todo en uno** con DevOps integrado como GitLab.
@@ -93,26 +84,26 @@ Con GitHub puedes crear y gestionar prácticamente cualquier tipo de proyecto:
 
 ## Resumen rápido
 
-#### ✅ Fortalezas principales:
+**✅ Fortalezas principales:**
 
 - Gran comunidad y soporte.
 - Integración con herramientas externas y CI/CD.
 - Ideal para proyectos open source.
 - Funciones gratuitas muy completas.
 
-#### ⚠️ Debilidades principales:
+**⚠️ Debilidades principales:**
 
 - Menor privacidad en la versión gratuita.
 - Dependencia de la nube.
 - Algunas herramientas avanzadas requieren plan pago.
 
-#### 🛠️ Cuándo usarlo:
+**🛠️ Cuándo usarlo:**
 
 - Proyectos colaborativos y de código abierto.
 - Creación de portafolios y muestras de trabajo.
 - Automatización de flujos de desarrollo y despliegue.
 
-#### 🚫 Cuándo evitarlo:
+**🚫 Cuándo evitarlo:**
 
 - Proyectos ultra confidenciales sin conexión a internet.
 - Empresas que prefieren soluciones auto hospedadas.
@@ -120,7 +111,7 @@ Con GitHub puedes crear y gestionar prácticamente cualquier tipo de proyecto:
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 Antes de usar GitHub de forma efectiva, es importante conocer algunos conceptos clave que se relacionan directamente con la plataforma y su funcionamiento.
 
@@ -155,7 +146,7 @@ Registro puntual de cambios realizados en el proyecto.
 
 Versión paralela del proyecto que permite trabajar en nuevas funciones o correcciones sin afectar la rama principal.
 
-#### Flujo común de ramas:
+**Flujo común de ramas:**
 
 - `main`: Versión estable.
 - `develop`: Integración de cambios en desarrollo.
@@ -186,7 +177,7 @@ Copia de un repositorio en tu propia cuenta para:
 
 Proceso de **fusionar cambios** de una rama a otra.
 
-#### Tipos comunes de merge:
+**Tipos comunes de merge:**
 
 - **Merge commit:** conserva el historial completo.
 - **Squash and merge:** combina varios commits en uno solo.
@@ -221,10 +212,9 @@ Ejemplo:
 - `MIT`: Libre uso con atribución.
 - `GPL`: Uso libre, pero derivados deben ser open source.
 
-
 ---
 
-# Herramientas recomendadas
+## Herramientas recomendadas
 
 Para trabajar eficientemente con GitHub, estas herramientas y configuraciones son altamente recomendadas:
 
@@ -320,10 +310,9 @@ gh pr merge               # Fusionar pull request
 - **Plantillas para Issues y PRs:**\
   Estandarizar contribuciones.
 
-
 ---
 
-# Snippets rápidos
+## Snippets rápidos
 
 Fragmentos de código y configuraciones que se utilizan con frecuencia en proyectos de GitHub.
 
@@ -331,7 +320,7 @@ Fragmentos de código y configuraciones que se utilizan con frecuencia en proyec
 
 Archivo principal para documentar un proyecto en GitHub.
 
-````markdown
+````markdown#
 # Nombre del Proyecto
 
 Descripción breve de lo que hace el proyecto y su propósito.
@@ -363,7 +352,7 @@ npm run dev
 
 Este proyecto está bajo la licencia MIT.
 
-#### 1. .gitignore básico para Node.js
+**1. .gitignore básico para Node.js**
 
 Evitar subir archivos innecesarios al repositorio.
 
@@ -374,7 +363,7 @@ dist/
 coverage/
 ```
 
-#### 2. Flujo típico de ramas en GitHub
+**2. Flujo típico de ramas en GitHub**
 
 Estructura recomendada para ramas en proyectos colaborativos.
 
@@ -386,7 +375,7 @@ hotfix      # Correcciones urgentes
 release     # Versión previa a producción
 ```
 
-#### 3. Template para Issues
+**3. Template para Issues**
 
 Archivo `.github/ISSUE_TEMPLATE/bug_report.md`
 
@@ -410,7 +399,7 @@ Explica lo que debería suceder.
 Capturas de pantalla, versiones, etc.
 ```
 
-#### 4. Template para Pull Requests
+**4. Template para Pull Requests**
 
 Archivo `.github/PULL_REQUEST_TEMPLATE.md`
 
@@ -433,10 +422,9 @@ Breve resumen de los cambios realizados.
 - [ ] La documentación se ha actualizado si es necesario.
 ```
 
-
 ---
 
-# Comandos
+## Comandos
 
 Estos son los **comandos principales de Git y GitHub**, con ejemplos claros y directos.
 
@@ -529,21 +517,20 @@ git push -u origin main                 # Subir cambios
 > `git add` → `git commit` → `git push`  
 > Este ciclo es la base del trabajo diario con Git y GitHub.
 
-
 ---
 
-# Conceptos Claves
+## Conceptos Claves
 
-## 🟢 Básico
+### 🟢 Básico
 
-### 1. ¿Cuál es la diferencia fundamental entre Git y GitHub?
+**1. ¿Cuál es la diferencia fundamental entre Git y GitHub?**
 
 - **Git:**\
   Es un sistema de control de versiones distribuido que se ejecuta localmente para gestionar el historial de cambios de un proyecto.
 - **GitHub:**\
   Es una plataforma en la nube que utiliza Git para alojar repositorios, facilitar la colaboración y proporcionar herramientas adicionales como _pull requests_, _issues_ y _actions_.
 
-### 2. Explica el propósito de un "pull request" (solicitud de extracción) y describe el proceso general para crear uno.
+**2. Explica el propósito de un "pull request" (solicitud de extracción) y describe el proceso general para crear uno.**
 
 Un _pull request_ (PR) es una solicitud para fusionar cambios de una rama a otra en un repositorio. Sirve para revisar, discutir y aprobar cambios antes de integrarlos.
 
@@ -561,7 +548,7 @@ Un _pull request_ (PR) es una solicitud para fusionar cambios de una rama a otra
 4. En GitHub, crear un _Pull Request_ desde la rama hacia `main` o `develop`.
 5. Solicitar revisiones y, una vez aprobado, fusionar.
 
-### 3. ¿Cómo se clona un repositorio de GitHub a tu máquina local?<br> ¿Qué comandos de Git utilizarías?
+**3. ¿Cómo se clona un repositorio de GitHub a tu máquina local?<br> ¿Qué comandos de Git utilizarías?**
 
 Para clonar un repositorio:
 
@@ -572,19 +559,19 @@ cd repo
 
 Este comando descarga el repositorio y configura automáticamente el remoto llamado `origin`.
 
-### 4. Describe la diferencia entre git fetch, git pull y git merge.<br> ¿Cuándo usarías cada uno?
+**4. Describe la diferencia entre git fetch, git pull y git merge.<br> ¿Cuándo usarías cada uno?**
 
 - **`git fetch:`** Descarga cambios remotos **sin fusionarlos**. Útil para revisar cambios antes de integrarlos.
 - **`git pull:`** Descarga y **fusiona** cambios automáticamente (fetch + merge).
 - **`git merge:`** Fusiona manualmente ramas ya descargadas.
 
-#### Uso recomendado:
+**Uso recomendado:**
 
 - **`fetch:`** cuando quieres inspeccionar cambios antes de aplicarlos.
 - **`pull:`** cuando quieres mantener tu rama actual actualizada rápidamente.
 - **`merge:`** cuando integras ramas de forma controlada.
 
-### 5. ¿Qué es el archivo .gitignore y por qué es importante en un proyecto?
+**5. ¿Qué es el archivo .gitignore y por qué es importante en un proyecto?**
 
 El archivo `.gitignore` especifica qué archivos o carpetas **no deben ser rastreados** por Git, evitando subir información sensible o archivos innecesarios.
 
@@ -599,9 +586,9 @@ dist/
 
 ---
 
-## 🟡 Intermedio
+### 🟡 Intermedio
 
-### 6. Explica el concepto de "rebase" en Git y cómo se diferencia de git merge. ¿Cuándo sería apropiado usar rebase?
+**6. Explica el concepto de "rebase" en Git y cómo se diferencia de git merge. ¿Cuándo sería apropiado usar rebase?**
 
 - **`git rebase`** reorganiza la historia de commits, aplicando tus cambios **encima** de otra rama, creando un historial lineal.
 - **`git merge`** combina dos ramas preservando la historia completa, incluyendo ramas y bifurcaciones.
@@ -618,7 +605,7 @@ git checkout feature
 git rebase main
 ```
 
-### 7. ¿Qué es un "fork" en GitHub y en qué situaciones lo utilizarías? ¿Cuál es el proceso para mantener tu "fork" sincronizado con el repositorio original?
+**7. ¿Qué es un "fork" en GitHub y en qué situaciones lo utilizarías? ¿Cuál es el proceso para mantener tu "fork" sincronizado con el repositorio original?**
 
 - Un **fork** es una copia completa de un repositorio en tu cuenta de GitHub.
 - Es útil para **contribuir a proyectos open source** sin afectar el repositorio original.
@@ -633,7 +620,7 @@ git merge upstream/main
 git push origin main
 ```
 
-### 8. ¿Para qué sirve git revert vs git reset? Explica diferencias entre sus modos (--soft, --mixed, --hard).
+**8. ¿Para qué sirve git revert vs git reset? Explica diferencias entre sus modos (--soft, --mixed, --hard).**
 
 - **`git revert:`** Crea un commit que **revierte cambios previos** sin modificar la historia.
 - **`git reset:`** **Retrocede en la historia**, modificando el estado de commits y el área de staging.
@@ -644,7 +631,7 @@ git push origin main
 - **`--mixed:`** Mantiene cambios en el directorio de trabajo, pero limpia el staging.
 - **`--hard:`** Elimina cambios por completo.
 
-### 9. ¿Qué son los tags en Git? ¿Cómo los usarías para marcar versiones estables en un proyecto?
+**9. ¿Qué son los tags en Git? ¿Cómo los usarías para marcar versiones estables en un proyecto?**
 
 - Los **tags** son marcadores que señalan commits específicos, comúnmente usados para identificar **versiones estables**.
 
@@ -657,7 +644,7 @@ git push origin v1.0.0
 
 Esto permite rastrear versiones y generar releases en GitHub.
 
-### 10. ¿Cómo se gestionan las ramas en GitHub? Describe el flujo de trabajo de ramas que consideras una buena práctica.
+**10. ¿Cómo se gestionan las ramas en GitHub? Describe el flujo de trabajo de ramas que consideras una buena práctica.**
 
 Flujo recomendado (_Git Flow_ simplificado):
 
@@ -671,9 +658,9 @@ release         # Preparación previa a producción.
 
 ---
 
-## 🔴 Avanzado
+### 🔴 Avanzado
 
-### 11. Describe cómo se puede proteger una rama principal (por ejemplo main o master) usando políticas de GitHub.
+**11. Describe cómo se puede proteger una rama principal (por ejemplo main o master) usando políticas de GitHub.**
 
 En GitHub se puede proteger una rama mediante la sección **Branch Protection Rules**:
 
@@ -682,7 +669,7 @@ En GitHub se puede proteger una rama mediante la sección **Branch Protection Ru
 - Bloquear _force pushes_ y borrado de la rama.
 - Configurar integración con tests automáticos que deben aprobarse antes de fusionar.
 
-### 12. ¿Qué son los submodules en Git y cuándo sería útil utilizarlos en un repositorio de GitHub?
+**12. ¿Qué son los submodules en Git y cuándo sería útil utilizarlos en un repositorio de GitHub?**
 
 - Los **submodules** permiten incluir un repositorio Git dentro de otro.
 - Útiles cuando necesitas **dependencias versionadas** que se actualicen por separado.
@@ -693,14 +680,14 @@ En GitHub se puede proteger una rama mediante la sección **Branch Protection Ru
 git submodule add https://github.com/usuario/lib.git libs/lib
 ```
 
-### 13. Menciona al menos dos estrategias avanzadas de branching y cuándo conviene utilizarlas.
+**13. Menciona al menos dos estrategias avanzadas de branching y cuándo conviene utilizarlas.**
 
 - **Git Flow**:\
   Ideal para proyectos grandes con ciclos definidos de desarrollo, pruebas y releases.
 - **Trunk Based Development**:\
   Para equipos ágiles que integran cambios frecuentemente en una sola rama principal.
 
-### 14. Explica cómo auditar el historial de cambios de un repositorio grande para identificar cuándo se introdujo un bug o una característica específica.
+**14. Explica cómo auditar el historial de cambios de un repositorio grande para identificar cuándo se introdujo un bug o una característica específica.**
 
 - Usar `git log` para inspeccionar cambios:
   ```bash
@@ -717,7 +704,7 @@ git submodule add https://github.com/usuario/lib.git libs/lib
   git bisect good commit_id
   ```
 
-### 15. Explica el concepto de "GitHub Actions" y describe un flujo de trabajo de integración continua/despliegue continuo (CI/CD) que podrías implementar con él.
+**15. Explica el concepto de "GitHub Actions" y describe un flujo de trabajo de integración continua/despliegue continuo (CI/CD) que podrías implementar con él.**
 
 - **GitHub Actions** es una herramienta de automatización integrada en GitHub para ejecutar flujos de trabajo como pruebas, builds y despliegues.
 
@@ -747,4 +734,3 @@ jobs:
 ```
 
 > Esto asegura calidad y despliegues automáticos de forma segura.
-

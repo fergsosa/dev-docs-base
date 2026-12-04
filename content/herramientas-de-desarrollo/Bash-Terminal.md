@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: Terminal Bash
-img: ../../src/img/portada/terminal-bash.avif
-description: Ejecuta comandos en entorno Unix.
-tags: ["blog", "herramientas"]
-date: "2024-05-01"
---- -->
-
 # Terminal Bash
 
 ![Terminal Bash](../../src/img/portada/terminal-bash.avif)
@@ -15,7 +6,7 @@ date: "2024-05-01"
 
 **Bash (Bourne Again SHell)** es un **intérprete de comandos** que se ejecuta en una terminal.
 
-#### Se diferencia de otros terminales porque:
+**Se diferencia de otros terminales porque:**
 
 - Es **estándar en sistemas Unix/Linux** y también funciona en macOS y Windows (mediante WSL o Git Bash).
 - Permite **automatizar tareas** mediante scripts.
@@ -28,7 +19,7 @@ date: "2024-05-01"
 
 Bash se utiliza para **administrar, automatizar y ejecutar procesos en el sistema operativo**.
 
-#### Algunos contextos ideales:
+**Algunos contextos ideales:**
 
 - **Desarrollo de software:**\
   ejecutar scripts de despliegue, gestionar dependencias y entornos.
@@ -45,7 +36,7 @@ Bash se utiliza para **administrar, automatizar y ejecutar procesos en el sistem
 
 Con Bash puedes **crear herramientas y automatizaciones** para mejorar la productividad.
 
-#### Ejemplos:
+**Ejemplos:**
 
 - Scripts para **automatizar tareas repetitivas** (backups, limpieza de archivos, actualizaciones).
 - **Pipelines de datos** usando comandos como `grep`, `awk`, `sed`.
@@ -55,7 +46,7 @@ Con Bash puedes **crear herramientas y automatizaciones** para mejorar la produc
 
 ### 4. ¿Cuándo es más conveniente usarlo?
 
-#### Usa Bash cuando:
+**Usa Bash cuando:**
 
 - Necesitas **automatizar tareas rápidas** sin instalar herramientas externas.
 - Trabajas en **entornos Linux/Unix**, donde Bash es nativo.
@@ -63,12 +54,12 @@ Con Bash puedes **crear herramientas y automatizaciones** para mejorar la produc
 - Requieres **procesamiento de texto** con herramientas integradas (`cat`, `grep`, `awk`, `sed`).
 - Buscas **integración con otros programas** y comandos de sistema.
 
-#### No es la mejor opción cuando:
+**No es la mejor opción cuando:**
 
 - Necesitas **interfaces gráficas** o aplicaciones complejas.
 - El proyecto requiere **mucha lógica avanzada** (en ese caso, lenguajes como Python o Node.js son más adecuados).
 
-## Buenas prácticas recomendadas
+### Buenas prácticas recomendadas
 
 Escribir scripts en Bash requiere **orden y claridad**. Algunas recomendaciones:
 
@@ -95,29 +86,29 @@ cp archivo.txt respaldo/ && echo "Copia exitosa"
 
 ---
 
-## Resumen rápido
+### Resumen rápido
 
-#### ✅ Fortalezas principales:
+**✅ Fortalezas principales:**
 
 - Ligero y rápido, sin depender de interfaces gráficas.
 - Integración directa con el sistema operativo.
 - Potente para automatización y scripting.
 - Compatible con la mayoría de sistemas Unix/Linux y Windows (WSL).
 
-#### ⚠️ Debilidades principales:
+**⚠️ Debilidades principales:**
 
 - Curva de aprendizaje inicial moderada.
 - Sintaxis menos amigable comparada con otros lenguajes.
 - Limitado para proyectos con lógica compleja o estructuras avanzadas.
 
-#### 🛠️ Cuándo usarlo:
+**🛠️ Cuándo usarlo:**
 
 - Tareas repetitivas y automatización.
 - Administración de servidores y entornos de desarrollo.
 - Procesamiento rápido de texto y archivos.
 - Integración con herramientas como Git, Docker o Node.js.
 
-#### 🚫 Cuándo evitarlo:
+**🚫 Cuándo evitarlo:**
 
 - Aplicaciones con interfaces gráficas.
 - Sistemas que requieren cálculos complejos o programación orientada a objetos.
@@ -125,7 +116,7 @@ cp archivo.txt respaldo/ && echo "Copia exitosa"
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 Antes de usar Bash de forma efectiva, es importante comprender algunos conceptos esenciales:
 
@@ -177,10 +168,9 @@ Programas que se ejecutan en el sistema; se pueden controlar con `ps`, `kill`, `
 
 Símbolos que representan uno o varios caracteres (`*`, `?`) en nombres de archivos.
 
-
 ---
 
-# Herramientas recomendadas
+## Herramientas recomendadas
 
 Para trabajar de manera eficiente con Bash, estas herramientas son fundamentales:
 
@@ -242,56 +232,54 @@ Buscar archivos y directorios según criterios específicos.
 
 > Estas herramientas permiten **maximizar la eficiencia en la línea de comandos**, automatizar tareas y trabajar en entornos de desarrollo y administración de sistemas de forma profesional.
 
-
 ---
 
-# Snippets rápidos
+## Snippets rápidos
 
-#### Algunos fragmentos de código útiles que se usan frecuentemente:
+**Algunos fragmentos de código útiles que se usan frecuentemente:**
 
 ```bash
-# Crear un directorio y moverse a él
+## Crear un directorio y moverse a él
 mkdir proyecto && cd proyecto
 
-# Copiar archivos a otra carpeta
+## Copiar archivos a otra carpeta
 cp archivo.txt /ruta/destino/
 
-# Mover o renombrar archivos
+## Mover o renombrar archivos
 mv archivo.txt /ruta/destino/nuevo_nombre.txt
 
-# Eliminar archivos o carpetas
+## Eliminar archivos o carpetas
 rm archivo.txt
 rm -rf carpeta/
 
-# Listar archivos y carpetas
+## Listar archivos y carpetas
 ls
 ls -la        # Mostrar todos los archivos, incluidos ocultos, con detalles
 
-# Buscar texto dentro de archivos
+## Buscar texto dentro de archivos
 grep "texto" archivo.txt
 
-# Redireccionar salida a un archivo
+## Redireccionar salida a un archivo
 echo "Hola mundo" > archivo.txt        # Crear o sobrescribir
 echo "Hola otra vez" >> archivo.txt    # Agregar al final
 
-# Variables
+## Variables
 NOMBRE="Fernando"
 echo "Hola $NOMBRE"
 
-# Función simple
+## Función simple
 saludo() {
     echo "Hola $1"
 }
 saludo Fernando
 
-# Ejecutar un script
+## Ejecutar un script
 bash script.sh
 ```
 
-
 ---
 
-# Comandos
+## Comandos
 
 | Comando   | Función               | Ejemplo                        |
 | --------- | --------------------- | ------------------------------ |
@@ -311,14 +299,13 @@ bash script.sh
 | `history` | Ver historial         | `history`                      |
 | `alias`   | Crear atajos          | `alias ll='ls -la'`            |
 
-
 ---
 
-# Conceptos Claves
+## Conceptos Claves
 
-## 🟢 Básico
+### 🟢 Básico
 
-### 1. Comandos esenciales
+**1. Comandos esenciales**
 
 - **`ls`**: Lista los archivos y carpetas del directorio actual.
 - **`ls -l`**: Lista con detalles como permisos, propietario, tamaño y fecha.
@@ -328,7 +315,7 @@ bash script.sh
 - `ls -l` para inspeccionar propiedades de archivos.
 - `ls -a` para mostrar archivos ocultos de configuración.
 
-### 2. Directorios
+**2. Directorios**
 
 - **Rutas relativas**: Dependen del directorio actual (`./carpeta/archivo.txt`).
 - **Rutas absolutas**: Parten desde la raíz `/` (`/home/user/carpeta/archivo.txt`).
@@ -340,7 +327,7 @@ cd ./documentos          # Relativa
 cd /home/usuario/documentos  # Absoluta
 ```
 
-### 3. Permisos de archivos
+**3. Permisos de archivos**
 
 - **Salida de `ls -l`:**
 
@@ -358,7 +345,7 @@ cd /home/usuario/documentos  # Absoluta
 chmod 600 archivo.txt
 ```
 
-### 4. Redirección de salida
+**4. Redirección de salida**
 
 - **`>:`** sobrescribe un archivo con la salida.
 - **`>>:`** agrega la salida al final de un archivo.
@@ -374,7 +361,7 @@ ls archivo_inexistente 2> error.log # Errores
 comando &> salida.log           # Todo redirigido
 ```
 
-### 5. Variables de entorno
+**5. Variables de entorno**
 
 - **PATH**: Lista de directorios donde Bash busca comandos.
 - Agregar carpeta personalizada:
@@ -385,9 +372,9 @@ export PATH=$PATH:/home/user/mis_comandos
 
 ---
 
-## 🟡 Intermedio
+### 🟡 Intermedio
 
-### 6. Combinación de comandos
+**6. Combinación de comandos**
 
 - `;` ejecuta todos los comandos en secuencia, aunque uno falle.
 - `&&` ejecuta el siguiente solo si el anterior tuvo éxito.
@@ -401,7 +388,7 @@ mkdir nueva && cd nueva
 comando_inexistente || echo "Falló"
 ```
 
-### 7. Procesos
+**7. Procesos**
 
 - **`&`:** Ejecuta proceso en segundo plano.
 - **`fg`:** Trae un proceso de fondo al primer plano.
@@ -418,7 +405,7 @@ fg %1
 kill 1234
 ```
 
-### 8. Filtros y pipes
+**8. Filtros y pipes**
 
 - **`grep`:** Filtra líneas que coinciden con un patrón.
 - **`awk`:** Procesa texto por columnas.
@@ -430,14 +417,14 @@ kill 1234
 grep "ERROR" log.txt | sed 's/ERROR/ALERTA/g'
 ```
 
-### 9. Búsqueda de archivos
+**9. Búsqueda de archivos**
 
 - **`find`:** Busca en tiempo real según criterios.
 - **`locate`:** Busca en base de datos indexada (más rápido pero no siempre actualizado).
 
 **Preferencia:** `find` para precisión en tiempo real, `locate` para búsquedas rápidas.
 
-### 10. Expansiones en Bash
+**10. Expansiones en Bash**
 
 - **Llaves `{}`**: Expandir múltiples opciones.
   ```bash
@@ -455,9 +442,9 @@ grep "ERROR" log.txt | sed 's/ERROR/ALERTA/g'
 
 ---
 
-## 🔴 Avanzado
+### 🔴 Avanzado
 
-### 11. Scripting básico
+**11. Scripting básico**
 
 ```bash
 #!/bin/bash
@@ -467,7 +454,7 @@ wc $archivo
 
 > **Uso:** `bash contar.sh archivo.txt` → muestra líneas, palabras y caracteres.
 
-### 12. Condicionales en Bash
+**12. Condicionales en Bash**
 
 ```bash
 if [ -r "$archivo" ]; then
@@ -479,7 +466,7 @@ else
 fi
 ```
 
-### 13. Bucles
+**13. Bucles**
 
 ```bash
 for f in *.txt; do
@@ -487,13 +474,13 @@ for f in *.txt; do
 done
 ```
 
-### 14. Optimización y buenas prácticas
+**14. Optimización y buenas prácticas**
 
 1. Comentar el código para claridad.
 2. Validar entradas y errores (`if`, `||`, `set -e`).
 3. Mantener scripts modulares y funciones reutilizables.
 
-### 15. Depuración de scripts
+**15. Depuración de scripts**
 
 - **`set -x`**: Muestra cada comando antes de ejecutarlo.
 - **`PS4`**: Personaliza prefijo de depuración.
@@ -509,4 +496,3 @@ ls archivo_inexistente
 ```
 
 > La salida mostrará línea por línea cómo se ejecutan los comandos, facilitando la detección de errores.
-

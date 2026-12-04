@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: HTML
-img: ../../src/img/portada/html.avif
-description: Estructura contenido en páginas web.
-tags: ["blog", "lenguajes"]
-date: "2023-03-01"
---- -->
-
 # HTML
 
 ![HTML](../../src/img/portada/html.avif)
@@ -21,7 +12,7 @@ date: "2023-03-01"
   - No maneja estilos de manera directa (para eso se usa CSS).
   - Sirve como **esqueleto** de páginas web, mientras que otros lenguajes complementan funcionalidad y diseño.
 
-### ¿Para qué se usa?
+## ¿Para qué se usa?
 
 Se utiliza principalmente para:
 
@@ -32,7 +23,7 @@ Se utiliza principalmente para:
   - Integración con CSS y JavaScript para páginas interactivas.
 - HTML es **universal**, compatible con todos los navegadores y dispositivos.
 
-### ¿Qué puedo construir con HTML?
+## ¿Qué puedo construir con HTML?
 
 Con HTML puedes construir:
 
@@ -44,7 +35,7 @@ Con HTML puedes construir:
 
 > Básicamente, cualquier contenido que deba mostrarse en un navegador.
 
-### ¿Cuándo es más conveniente usarlo?
+## ¿Cuándo es más conveniente usarlo?
 
 - Ideal cuando se necesita **contenido estructurado y semántico**.
 - Cuando se busca compatibilidad y accesibilidad máxima.
@@ -73,31 +64,31 @@ Con HTML puedes construir:
 
 ## Resumen rápido.
 
-#### ✅ Fortalezas principales:
+**✅ Fortalezas principales:**
 
 - Simplicidad y universalidad.
 - Semántica clara para contenido.
 - Compatible con todos los navegadores y dispositivos.
 
-#### ⚠️ Debilidades principales:
+**⚠️ Debilidades principales:**
 
 - No maneja lógica por sí mismo.
 - Necesita CSS y JS para diseño e interactividad.
 - Limitado fuera del contexto web.
 
-#### 🛠️ Cuándo usarlo:
+**🛠️ Cuándo usarlo:**
 
 - Para estructurar contenido web.
 - Como base de sitios estáticos o dinámicos.
 
-#### 🚫 Cuándo evitarlo:
+**🚫 Cuándo evitarlo:**
 
 - Si buscas construir **solo con HTML** una aplicación compleja.
 - Si necesitas lógica avanzada sin otros lenguajes.
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 Para trabajar con HTML de manera efectiva, es importante conocer algunos conceptos relacionados que te ayudarán a entender cómo se integra en el desarrollo web.
 
@@ -153,11 +144,11 @@ Ejemplos:
 
 ---
 
-# Herramientas recomendadas
+## Herramientas recomendadas
 
 Estas herramientas te ayudarán a escribir, probar y optimizar tu código HTML de manera más eficiente:
 
-### **1. Editores de código**
+### 1. Editores de código
 
 - **Visual Studio Code (VSCode):**\
   popular, extensible y con soporte para HTML, CSS y JS.
@@ -166,30 +157,30 @@ Estas herramientas te ayudarán a escribir, probar y optimizar tu código HTML d
 - **Atom:**\
   flexible, aunque menos actualizado.
 
-#### Extensión recomendada en VSCode:
+**Extensión recomendada en VSCode:**
 
 - _HTML CSS Support_ para autocompletado.
 - _Prettier_ para formateo automático.
 - _Live Server_ para ver cambios en tiempo real.
 
-### **2. Validadores y herramientas de calidad**
+### 2. Validadores y herramientas de calidad
 
 - [W3C Validator](https://validator.w3.org/): Validación de HTML según los estándares.
 - [WebAIM](https://webaim.org/): Análisis de accesibilidad.
 - [Lighthouse](https://developers.google.com/web/tools/lighthouse): Auditoría de SEO, rendimiento y accesibilidad.
 
-### **3. Recursos gráficos y multimedia**
+### 3. Recursos gráficos y multimedia
 
 - [Unsplash](https://unsplash.com/): Imágenes libres de uso.
 - [Pexels](https://pexels.com/): Videos e imágenes gratuitas.
 - [TinyPNG](https://tinypng.com/): Compresión de imágenes sin perder calidad.
 
-### **4. Herramientas para prototipado**
+### 4. Herramientas para prototipado
 
 - [Figma](https://figma.com/): Diseño visual y prototipos de interfaces.
 - [Canva](https://canva.com/): Creación rápida de diseños simples.
 
-### **5. Herramientas de desarrollo en el navegador**
+### 5. Herramientas de desarrollo en el navegador
 
 Todos los navegadores modernos (Chrome, Edge, Firefox) incluyen **DevTools**, útiles para:
 
@@ -199,7 +190,7 @@ Todos los navegadores modernos (Chrome, Edge, Firefox) incluyen **DevTools**, ú
 
 > Atajo común en navegadores: `F12` o `Ctrl + Shift + I`.
 
-### **6. Frameworks y librerías para HTML**
+### 6. Frameworks y librerías para HTML
 
 Si quieres optimizar tu flujo de trabajo con HTML, puedes usar herramientas que te den componentes listos o plantillas:
 
@@ -212,10 +203,9 @@ Si quieres optimizar tu flujo de trabajo con HTML, puedes usar herramientas que 
 
 > Aunque no reemplazan el HTML, te permiten trabajar más rápido con interfaces modernas.
 
-
 ---
 
-# Conceptos Claves
+## Conceptos Claves
 
 ### 1. Diferencia entre `<div>` y `<span>`
 
@@ -392,10 +382,9 @@ Un **iframe** inserta contenido externo dentro de una página.
   - Vulnerable a ataques.
   - Se recomienda usar atributos como: " `sandbox`, `allowfullscreen` o `loading="lazy"` "
 
-
 ---
 
-# Comandos
+## Comandos
 
 ## HTML y la semántica web
 
@@ -409,7 +398,7 @@ La cabecera (`<head>`) contiene **información sobre el documento**, como títul
 
 ### Etiquetas de cabecera
 
-#### 1. ¿Qué son las etiquetas `<head>`?
+**1. ¿Qué son las etiquetas `<head>`?**
 
 Son etiquetas que no se muestran en el cuerpo de la página, pero que configuran cómo se interpreta y procesa el sitio.
 
@@ -422,7 +411,7 @@ Estructura básica:
 </head>
 ```
 
-#### 2. La etiqueta `<title>`
+**2. La etiqueta `<title>`**
 
 Define el **título de la página**, visible en la pestaña del navegador.
 
@@ -430,7 +419,7 @@ Define el **título de la página**, visible en la pestaña del navegador.
 <title>Documentación de HTML5</title>
 ```
 
-#### 3. La etiqueta `<base>`
+**3. La etiqueta `<base>`**
 
 Establece una URL base para todas las rutas relativas del documento.
 
@@ -440,7 +429,7 @@ Establece una URL base para todas las rutas relativas del documento.
 
 ### Metadatos
 
-#### 1. La etiqueta `<meta>`
+**1. La etiqueta `<meta>`**
 
 Se usa para definir **información adicional** como codificación, descripción y viewport.
 
@@ -450,7 +439,7 @@ Se usa para definir **información adicional** como codificación, descripción 
 <meta name="keywords" content="HTML, tutorial, curso" />
 ```
 
-#### 2. Etiquetas para redes sociales
+**2. Etiquetas para redes sociales**
 
 Para mejorar la vista previa en redes sociales:
 
@@ -460,13 +449,13 @@ Para mejorar la vista previa en redes sociales:
 <meta property="og:description" content="Descripción del sitio" />
 ```
 
-#### 3. Etiquetas para SEO / Google
+**3. Etiquetas para SEO / Google**
 
 ```html
 <meta name="robots" content="index, follow" />
 ```
 
-#### 4. Etiqueta para diseño responsive
+**4. Etiqueta para diseño responsive**
 
 Permite que la página se adapte a móviles.
 
@@ -476,7 +465,7 @@ Permite que la página se adapte a móviles.
 
 ### Recursos externos
 
-#### 1. La etiqueta `<link>`
+**1. La etiqueta `<link>`**
 
 Sirve para enlazar recursos como hojas de estilo o íconos.
 
@@ -484,19 +473,19 @@ Sirve para enlazar recursos como hojas de estilo o íconos.
 <link rel="stylesheet" href="styles.css" />
 ```
 
-#### 2. Stylesheet: Hojas de estilo externas
+**2. Stylesheet: Hojas de estilo externas**
 
 ```html
 <link rel="stylesheet" href="css/estilos.css" />
 ```
 
-#### 3. Favicon: El ícono de las pestañas
+**3. Favicon: El ícono de las pestañas**
 
 ```html
 <link rel="icon" href="favicon.ico" type="image/x-icon" />
 ```
 
-#### 4. Etiquetas HTML de precarga
+**4. Etiquetas HTML de precarga**
 
 Mejoran la performance cargando recursos antes de necesitarlos.
 
@@ -512,11 +501,11 @@ Se usan etiquetas para organizar contenido en bloques, como `<div>,` `<section>`
 
 ### Etiquetas de agrupación
 
-#### 1. Las etiquetas de agrupación
+**1. Las etiquetas de agrupación**
 
 Se usan para **organizar contenido** en bloques lógicos.
 
-#### 2. La etiqueta `<div>`
+**2. La etiqueta `<div>`**
 
 Elemento genérico de bloque:
 
@@ -524,7 +513,7 @@ Elemento genérico de bloque:
 <div class="contenedor">Contenido aquí</div>
 ```
 
-#### 3. La etiqueta `<p>`
+**3. La etiqueta `<p>`**
 
 Define un párrafo:
 
@@ -532,7 +521,7 @@ Define un párrafo:
 <p>Este es un párrafo de texto.</p>
 ```
 
-#### 4. La etiqueta `<blockquote>`
+**4. La etiqueta `<blockquote>`**
 
 Para citas extensas:
 
@@ -540,7 +529,7 @@ Para citas extensas:
 <blockquote>"El aprendizaje nunca se detiene."</blockquote>
 ```
 
-#### 5. La etiqueta `<pre>`
+**5. La etiqueta `<pre>`**
 
 Muestra texto con formato preservado:
 
@@ -552,7 +541,7 @@ tal como se escribe
 </pre>
 ```
 
-#### 6. La etiqueta `<dl>`
+**6. La etiqueta `<dl>`**
 
 Listas descriptivas:
 
@@ -563,7 +552,7 @@ Listas descriptivas:
 </dl>
 ```
 
-#### 7. La etiqueta `<figure>`
+**7. La etiqueta `<figure>`**
 
 Se usa para imágenes y contenido asociado:
 
@@ -576,13 +565,13 @@ Se usa para imágenes y contenido asociado:
 
 ### Etiquetas multimedia
 
-#### 1. La etiqueta `<img>`
+**1. La etiqueta `<img>`**
 
 ```html
 <img src="imagen.jpg" alt="Descripción de la imagen" />
 ```
 
-#### 2. La etiqueta `<picture>`
+**2. La etiqueta `<picture>`**
 
 Permite imágenes adaptativas:
 
@@ -593,7 +582,7 @@ Permite imágenes adaptativas:
 </picture>
 ```
 
-#### 3. La etiqueta `<video>`
+**3. La etiqueta `<video>`**
 
 ```html
 <video controls>
@@ -602,13 +591,13 @@ Permite imágenes adaptativas:
 </video>
 ```
 
-#### 4. Formatos multimedia recomendados
+**4. Formatos multimedia recomendados**
 
 - **Imágenes**: WebP, AVIF, JPG, PNG, SVG.
 - **Videos**: MP4 (H.264), WebM.
 - **Audio**: MP3, OGG.
 
-#### 5. La etiqueta `<track>`
+**5. La etiqueta `<track>`**
 
 Subtítulos para videos:
 
@@ -616,7 +605,7 @@ Subtítulos para videos:
 <track src="subtitulos.vtt" kind="subtitles" srclang="es" label="Español" />
 ```
 
-#### 6. La etiqueta `<iframe>`
+**6. La etiqueta `<iframe>`**
 
 Insertar contenido externo:
 
@@ -632,7 +621,7 @@ Incluye etiquetas para dar estilo y significado al texto, como `<strong>`, `<em>
 
 ### Etiquetas de formato
 
-#### 1. Etiquetas semánticas de texto
+**1. Etiquetas semánticas de texto**
 
 |  Etiqueta  | Descripción                   |
 | :--------: | ----------------------------- |
@@ -641,7 +630,7 @@ Incluye etiquetas para dar estilo y significado al texto, como `<strong>`, `<em>
 |  `<mark>`  | Resaltado.                    |
 |   `<s>`    | Texto incorrecto o eliminado. |
 
-#### 2. La etiqueta `<span>`
+**2. La etiqueta `<span>`**
 
 Para estilizar texto en línea:
 
@@ -649,7 +638,7 @@ Para estilizar texto en línea:
 <p>Hola <span class="resaltado">mundo</span></p>
 ```
 
-#### 3. La etiqueta `<br>` y `<wbr>`
+**3. La etiqueta `<br>` y `<wbr>`**
 
 Salto de línea forzado:
 
@@ -665,13 +654,13 @@ supercalifragilistico<wbr />espialidoso
 
 ### Etiquetas de enlaces
 
-#### 1. Enlaces o hipervínculos
+**1. Enlaces o hipervínculos**
 
 ```html
 <a href="https://example.com">Ir a ejemplo</a>
 ```
 
-#### 2. Atributos útiles
+**2. Atributos útiles**
 
 | Atributo                    | Descripción                    |
 | --------------------------- | ------------------------------ |
@@ -680,7 +669,7 @@ supercalifragilistico<wbr />espialidoso
 
 ### Etiquetas técnicas
 
-#### 1. `<kbd>` y `<samp>`
+**1. `<kbd>` y `<samp>`**
 
 | Etiqueta | Descripción            |
 | :------: | ---------------------- |
@@ -691,14 +680,14 @@ supercalifragilistico<wbr />espialidoso
 Presiona <kbd>Ctrl</kbd> + <kbd>C</kbd>
 ```
 
-#### 2. `<time>` y `<data>`
+**2. `<time>` y `<data>`**
 
 ```html
 <time datetime="2025-09-09">9 de septiembre de 2025</time>
 <data value="12345">Producto 12345</data>
 ```
 
-#### 3. `<code>`
+**3. `<code>`**
 
 ```html
 <code>console.log("Hola mundo");</code>
@@ -712,13 +701,13 @@ Son etiquetas que dan sentido al contenido, como `<header>`, `<footer>`, `<secti
 
 ### Etiquetas semánticas
 
-#### 1. Etiquetas de sección
+**1. Etiquetas de sección**
 
 - `<header>`, `<footer>`
 - `<main>`, `<section>`
 - `<article>`, `<aside>`
 
-#### 2. Ejemplo:
+**2. Ejemplo:**
 
 ```html
 <article>
@@ -727,7 +716,7 @@ Son etiquetas que dan sentido al contenido, como `<header>`, `<footer>`, `<secti
 </article>
 ```
 
-#### 3. Jerarquía de títulos (`<h1>` a `<h6>`)
+**3. Jerarquía de títulos (`<h1>` a `<h6>`)**
 
 Siempre debe existir un solo `<h1>` por página.
 
@@ -817,7 +806,7 @@ Se usan para hacer la página dinámica, con `<script>` para JavaScript y etique
 
 ### Etiquetas de scripting
 
-#### 1. `<script>`
+**1. `<script>`**
 
 ```html
 <script src="app.js" defer></script>
@@ -852,6 +841,5 @@ Se usan para hacer la página dinámica, con `<script>` para JavaScript y etique
   <p>Contenido dinámico</p>
 </template>
 ```
-
 
 ---

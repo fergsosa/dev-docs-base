@@ -203,9 +203,12 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
     width: 100%;
     padding: var(--space-s) var(--space-s) var(--space-s)
       calc(var(--space-s) * 2 + 1em);
+    border: 1px solid #d2d2d7;
     border: 1px solid var(--color-border);
-    border-radius: var(--radius-m);
+
+    border-radius: var(--radius-s);
     background-color: var(--color-surface);
+    background-color: transparent;
     color: var(--color-text);
     font-size: var(--font-15);
 
@@ -216,6 +219,7 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
     &:focus-visible {
       outline: 2px solid var(--color-primary);
       outline-offset: -1px;
+      background-color: var(--color-surface);
     }
   }
 }
@@ -476,16 +480,16 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
   }
 
   th {
-    padding: var(--space-m) var(--space-m);
+    padding: 10px;
     text-align: left;
     font-weight: 600;
     /* color: var(--color-primary); */
     background-color: transparent;
-    border-bottom: 2px solid var(--color-border);
+    border-bottom: 1px solid var(--color-text);
   }
 
   td {
-    padding: var(--space-m) var(--space-m);
+    padding: 10px;
     text-align: left;
     color: var(--color-text);
     background-color: transparent;
@@ -497,7 +501,7 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
   }
 
   tr:nth-child(even) td {
-    background-color: var(--color-surface);
+    /* background-color: var(--color-surface); */
   }
 
   th,
@@ -520,6 +524,7 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
 .site-footer {
   border-top: 1px solid var(--color-border);
   background-color: var(--color-surface);
+  /* background-color: var(--color-primary); */
 
   .site-footer-inner {
     max-width: var(--max-width);
@@ -534,8 +539,10 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
   p {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: var(--space-xs);
     color: var(--color-text-muted);
+    color: var(--color-text);
     font-size: var(--font-15);
 
     &::before {

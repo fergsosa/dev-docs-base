@@ -8,6 +8,6 @@ Próximo: -
 ## Pendientes
 
 - [ ] Probar el deploy a GitHub Pages en un repositorio remoto (001)
-- [ ] Revisar visualmente el buscador y la navegación en móvil y escritorio: icono, «Filtrar», alineación y acordeones (010)
-- [ ] Revisar en el navegador que al cambiar de tema se cierren todos los acordeones salvo el del activo (013)
-- [ ] Revisar en el navegador que al navegar a otra sección el acordeón del documento activo se mantenga abierto (013)
+- [x] Revisar visualmente el buscador y la navegación en móvil y escritorio: icono, «Filtrar», alineación y acordeones (010)
+- [x] Revisar en el navegador que al cambiar de tema se cierren todos los acordeones salvo el del activo (013)
+- [x] Revisar en el navegador que al navegar a otra sección el acordeón del documento activo se mantenga abierto (013)

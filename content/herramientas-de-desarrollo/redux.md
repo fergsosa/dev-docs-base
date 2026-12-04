@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: Redux
-img: ../../src/img/portada/redux.avif
-description: Gestiona el estado global de aplicaciones.
-tags: ["blog",   "herramienta_front"]
-date: "2020-12-11"
---- -->
-
 # Redux
 
 ![Redux](../../src/img/portada/redux.avif)
@@ -29,9 +20,9 @@ A diferencia de otros sistemas de manejo de estado como **Context API** o librer
 
 ---
 
-### 1. ¿Para qué se usa?
+## 1. ¿Para qué se usa?
 
-#### Redux se usa para:
+**Redux se usa para:**
 
 - **Gestionar estados globales**\
   compartidos por múltiples componentes.
@@ -42,14 +33,14 @@ A diferencia de otros sistemas de manejo de estado como **Context API** o librer
 - **Mantener historial de estados**\
   útil para funciones como deshacer/rehacer.
 
-#### Contextos ideales:
+**Contextos ideales:**
 
 - Aplicaciones con muchos componentes que necesitan acceder al mismo estado.
 - Casos donde el estado cambia con frecuencia y debe ser **consistente y predecible**.
 
 ---
 
-### 2. ¿Qué puedo construir con Redux?
+## 2. ¿Qué puedo construir con Redux?
 
 Con Redux se pueden construir:
 
@@ -64,7 +55,7 @@ Con Redux se pueden construir:
 
 ---
 
-### 3. ¿Cuándo es más conveniente usarlo?
+## 3. ¿Cuándo es más conveniente usarlo?
 
 Es recomendable usar Redux cuando:
 
@@ -96,26 +87,26 @@ Frente a otras opciones más simples como **useState** o **Context API**, Redux 
 
 ## Resumen rápido
 
-#### ✅ Fortalezas principales:
+**✅ Fortalezas principales:**
 
 - Predecible y centralizado.
 - Excelente depuración (Redux DevTools).
 - Escalable para aplicaciones grandes.
 - Integración con middlewares.
 
-#### ⚠️ Debilidades principales:
+**⚠️ Debilidades principales:**
 
 - Curva de aprendizaje inicial.
 - Verbosidad (aunque RTK la reduce).
 - Puede ser excesivo para apps pequeñas.
 
-#### 🛠️ Cuándo usarlo:
+**🛠️ Cuándo usarlo:**
 
 - Aplicaciones complejas con muchos estados compartidos.
 - Cuando se requiere trazabilidad y depuración avanzada.
 - Proyectos de largo plazo que necesitan escalabilidad.
 
-#### 🚫 Cuándo evitarlo:
+**🚫 Cuándo evitarlo:**
 
 - Aplicaciones pequeñas o con estados locales simples.
 - Proyectos rápidos donde Context API o useState son suficientes.
@@ -123,7 +114,7 @@ Frente a otras opciones más simples como **useState** o **Context API**, Redux 
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 Antes de trabajar con Redux es importante comprender algunos conceptos y fundamentos que lo acompañan:
 
@@ -171,10 +162,9 @@ Una capa oficial de abstracción sobre Redux que simplifica la creación de stor
 
 ---
 
-
 ---
 
-# Herramientas recomendadas
+## Herramientas recomendadas
 
 Estas son las herramientas más utilizadas y recomendadas para trabajar eficientemente con Redux:
 
@@ -267,10 +257,9 @@ function App() {
 }
 ```
 
-
 ---
 
-# Snippets rápidos
+## Snippets rápidos
 
 Fragmentos comunes al trabajar con Redux y React:
 
@@ -317,10 +306,9 @@ const dispatch = useDispatch();
 
 ---
 
-
 ---
 
-# Comandos
+## Comandos
 
 ### Crear store
 
@@ -388,14 +376,13 @@ const rootReducer = combineReducers({
 console.log(store.getState());
 ```
 
-
 ---
 
-# Conceptos Claves
+## Conceptos Claves
 
-## 🟢 Básico
+### 🟢 Básico
 
-### 1. ¿Qué es Redux y cuáles son sus principios fundamentales?
+**1. ¿Qué es Redux y cuáles son sus principios fundamentales?**
 
 Redux es una biblioteca para manejar el estado de aplicaciones JavaScript de manera predecible. Sus principios son:
 
@@ -403,11 +390,11 @@ Redux es una biblioteca para manejar el estado de aplicaciones JavaScript de man
 - El **estado es inmutable** y solo se modifica mediante acciones.
 - Los cambios se realizan con **reducers**, funciones puras que determinan el nuevo estado.
 
-### 2. ¿Cuál es la diferencia entre estado local y estado global?
+**2. ¿Cuál es la diferencia entre estado local y estado global?**
 
 El estado local se gestiona dentro de un componente (ej. `useState` en React) y no es compartido. El estado global, manejado con Redux, es accesible por cualquier componente conectado al store.
 
-### 3. ¿Qué es una acción en Redux?
+**3. ¿Qué es una acción en Redux?**
 
 Una acción es un objeto JavaScript que describe un evento que quiere cambiar el estado. Siempre tiene una propiedad `type` y puede tener un `payload` con datos adicionales.
 
@@ -417,7 +404,7 @@ Una acción es un objeto JavaScript que describe un evento que quiere cambiar el
 }
 ```
 
-### 4. ¿Qué es un reducer y cómo funciona?
+**4. ¿Qué es un reducer y cómo funciona?**
 
 Es una función pura que recibe el estado actual y una acción, y devuelve un nuevo estado. Nunca debe mutar directamente el estado.
 
@@ -432,15 +419,15 @@ const reducer = (state = 0, action) => {
 };
 ```
 
-### 5. ¿Qué es el store en Redux?
+**5. ¿Qué es el store en Redux?**
 
 Es el contenedor central del estado de la aplicación. Se crea usando `createStore` o `configureStore` (Redux Toolkit) y expone métodos como `dispatch`, `getState` y `subscribe`.
 
 ---
 
-## 🟡 Intermedio
+### 🟡 Intermedio
 
-### 6. ¿Cómo se despacha una acción en Redux?
+**6. ¿Cómo se despacha una acción en Redux?**
 
 Se utiliza `dispatch` para enviar una acción al store, que luego será procesada por los reducers.
 
@@ -448,19 +435,19 @@ Se utiliza `dispatch` para enviar una acción al store, que luego será procesad
 dispatch({ type: "INCREMENT" });
 ```
 
-### 7. ¿Qué es Redux Toolkit (RTK) y por qué se recomienda?
+**7. ¿Qué es Redux Toolkit (RTK) y por qué se recomienda?**
 
 Es una capa oficial que simplifica Redux: reduce la verbosidad, maneja la inmutabilidad con Immer, y facilita la creación de slices, reducers y acciones.
 
-### 8. ¿Qué es un middleware y para qué se usa en Redux?
+**8. ¿Qué es un middleware y para qué se usa en Redux?**
 
 Es una función que intercepta acciones antes de llegar al reducer. Se usa para lógica asíncrona, logging, o modificar acciones. Ejemplos: `redux-thunk`, `redux-saga`.
 
-### 9. ¿Qué son selectores y por qué son útiles?
+**9. ¿Qué son selectores y por qué son útiles?**
 
 Funciones que extraen porciones del estado de forma encapsulada. Con librerías como Reselect se pueden memoizar para mejorar el rendimiento.
 
-### 10. ¿Cómo manejarías un estado asíncrono (ej. petición a API) en Redux?
+**10. ¿Cómo manejarías un estado asíncrono (ej. petición a API) en Redux?**
 
 Usando middlewares como Thunk o Saga para despachar acciones antes y después de la petición.
 
@@ -474,13 +461,13 @@ export const fetchData = () => async (dispatch) => {
 
 ---
 
-## 🔴 Avanzado
+### 🔴 Avanzado
 
-### 11. ¿Qué es la inmutabilidad en Redux y cómo se asegura?
+**11. ¿Qué es la inmutabilidad en Redux y cómo se asegura?**
 
 Significa que nunca se modifica directamente el estado original. Se puede lograr usando spread operators, métodos que devuelven nuevos arrays/objetos, o Immer (incluido en RTK).
 
-### 12. ¿Cómo combinar varios reducers en Redux?
+**12. ¿Cómo combinar varios reducers en Redux?**
 
 Con `combineReducers`, se crean múltiples reducers especializados y se combinan en uno principal.
 
@@ -491,11 +478,11 @@ const rootReducer = combineReducers({
 });
 ```
 
-### 13. ¿Qué es el time-travel debugging y cómo se aplica en Redux?
+**13. ¿Qué es el time-travel debugging y cómo se aplica en Redux?**
 
 Funcionalidad que permite ir hacia adelante y atrás entre los estados anteriores usando Redux DevTools, útil para depuración y pruebas.
 
-### 14. Menciona buenas prácticas para organizar un proyecto con Redux.
+**14. Menciona buenas prácticas para organizar un proyecto con Redux.**
 
 - Dividir reducers por dominios o features.
 - Normalizar el estado para evitar datos duplicados.
@@ -503,9 +490,8 @@ Funcionalidad que permite ir hacia adelante y atrás entre los estados anteriore
 - Usar Redux Toolkit para reducir boilerplate.
 - Documentar y nombrar acciones claramente.
 
-### 15. ¿Cuándo NO conviene usar Redux?
+**15. ¿Cuándo NO conviene usar Redux?**
 
 - Aplicaciones pequeñas o con poco estado compartido.
 - Cuando `useState` o Context API son suficientes.
 - Proyectos donde la complejidad de Redux agrega más carga que beneficio.
-

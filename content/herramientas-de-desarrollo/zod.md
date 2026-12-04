@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: Zod
-img: ../../src/img/portada/zod.avif
-description: Valida y tipa datos de entrada.
-tags: ["blog", "herramientas"]
-date: "2020-12-11"
---- -->
-
 # Zod
 
 ![Zod](../../src/img/portada/zod.avif)
@@ -61,26 +52,26 @@ Con Zod se pueden construir:
 
 ## Resumen rápido
 
-#### ✅ Fortalezas principales:
+**✅ Fortalezas principales:**
 
 - Integración nativa con TypeScript.
 - Sintaxis clara y declarativa.
 - Evita duplicación de código entre validación y tipado.
 - Ligero y sin dependencias pesadas.
 
-#### ⚠️ Debilidades principales:
+**⚠️ Debilidades principales:**
 
 - Menos soporte de ecosistema comparado con librerías más antiguas como `Joi`.
 - Algunas validaciones avanzadas requieren composición manual.
 - Puede ser excesivo para proyectos muy pequeños en JavaScript puro.
 
-#### 🛠️ Cuándo usarlo:
+**🛠️ Cuándo usarlo:**
 
 - En proyectos TypeScript de mediana y gran escala.
 - Para validar datos externos (APIs, formularios, configuraciones).
 - Cuando se busca mantener consistencia entre **tipado y validación**.
 
-#### 🚫 Cuándo evitarlo:
+**🚫 Cuándo evitarlo:**
 
 - En proyectos pequeños sin TypeScript, donde validaciones simples bastan.
 - Si ya existe una librería de validación consolidada en el stack del proyecto.
@@ -88,7 +79,7 @@ Con Zod se pueden construir:
 
 ---
 
-# Conceptos relacionados
+## Conceptos relacionados
 
 Antes de trabajar con Zod, conviene tener claros algunos conceptos básicos:
 
@@ -112,10 +103,9 @@ Mientras que TypeScript solo valida en tiempo de compilación, Zod valida datos 
 
 Zod permite combinar, extender o refinar esquemas para crear estructuras más complejas (objetos anidados, uniones, intersecciones, etc.).
 
-
 ---
 
-# Herramientas recomendadas
+## Herramientas recomendadas
 
 Para trabajar con Zod de manera más productiva, se recomienda apoyarse en:
 
@@ -145,10 +135,9 @@ Mejora la experiencia de autocompletado y resaltado de errores.
 
 > ⚡ Consejo: La combinación **Zod + TypeScript + tRPC/React Hook Form** es considerada una de las más poderosas para desarrollar aplicaciones seguras y con validación tipada extremo a extremo.
 
-
 ---
 
-# Snippets rápidos
+## Snippets rápidos
 
 Fragmentos de código comunes que se usan con frecuencia en Zod:
 
@@ -173,10 +162,9 @@ usuario.parse({                               # Validación de datos
 });
 ```
 
-
 ---
 
-# Comandos
+## Comandos
 
 Lista de los métodos y funciones clave, con ejemplos cortos:
 
@@ -206,35 +194,34 @@ type Usuario = z.infer<typeof usuario>; # Inferencia de tipos (TypeScript)
 
 > ✅ Con estos snippets y comandos ya podés cubrir **80% de los casos comunes en Zod** de manera rápida y segura.
 
-
 ---
 
-# Conceptos Claves
+## Conceptos Claves
 
-## 🟢 Básico
+### 🟢 Básico
 
-### 1. ¿Qué es Zod y para qué se utiliza?
+**1. ¿Qué es Zod y para qué se utiliza?**
 
 Zod es una librería de validación de datos para TypeScript y JavaScript que permite definir esquemas y validar datos de forma declarativa, garantizando consistencia entre tipos y runtime.
 
-### 2. ¿Cómo se define un esquema básico de un string obligatorio?
+**2. ¿Cómo se define un esquema básico de un string obligatorio?**
 
 ```ts
 const nombre = z.string();
 ```
 
-### 3. ¿Cuál es la diferencia entre `.parse()` y `.safeParse()` en Zod?
+**3. ¿Cuál es la diferencia entre `.parse()` y `.safeParse()` en Zod?**
 
 - **`.parse()`**\
   valida y lanza un error si falla;
 - **`.safeParse()`**\
   devuelve un objeto `{ success, data | error }` sin lanzar excepciones.
 
-### 4. ¿Qué función cumple `z.infer<typeof esquema>`?
+**4. ¿Qué función cumple `z.infer<typeof esquema>`?**
 
 Permite inferir automáticamente el tipo TypeScript a partir de un esquema Zod, evitando duplicar definiciones de tipo.
 
-### 5. ¿Cómo se define un objeto con campos obligatorios y opcionales?
+**5. ¿Cómo se define un objeto con campos obligatorios y opcionales?**
 
 ```ts
 const usuario = z.object({
@@ -245,32 +232,32 @@ const usuario = z.object({
 
 ---
 
-## 🟡 Intermedio
+### 🟡 Intermedio
 
-### 6. ¿Cómo se valida un array de strings no vacío?
+**6. ¿Cómo se valida un array de strings no vacío?**
 
 ```ts
 const tags = z.array(z.string()).nonempty();
 ```
 
-### 7. Explica la diferencia entre `.optional()` y `.nullable()`.
+**7. Explica la diferencia entre `.optional()` y `.nullable()`.**
 
 - **`.optional()`** permite `undefined`,
 - **`.nullable()`** permite `null`.
 
 Se pueden combinar si se desea aceptar ambos.
 
-### 8. ¿Cómo combinar esquemas usando `z.union()` y `z.intersection()`?
+**8. ¿Cómo combinar esquemas usando `z.union()` y `z.intersection()`?**
 
 ```ts
 const esquemaUnion = z.union([z.string(), z.number()]);
 const esquemaInterseccion = z.intersection(
   z.object({ a: z.string() }),
-  z.object({ b: z.number() })
+  z.object({ b: z.number() }),
 );
 ```
 
-### 9. ¿Qué son las `refinements` y para qué sirven?
+**9. ¿Qué son las `refinements` y para qué sirven?**
 
 Permiten agregar validaciones personalizadas a un esquema, por ejemplo:
 
@@ -280,7 +267,7 @@ z.string().refine((val) => val.length > 5, {
 });
 ```
 
-### 10. ¿Cómo extender un esquema existente?
+**10. ¿Cómo extender un esquema existente?**
 
 ```ts
 const usuarioExtendido = usuario.extend({ email: z.string().email() });
@@ -288,36 +275,35 @@ const usuarioExtendido = usuario.extend({ email: z.string().email() });
 
 ---
 
-## 🔴 Avanzado
+### 🔴 Avanzado
 
-### 11. ¿Cómo validar tipos literales o enums con Zod?
+**11. ¿Cómo validar tipos literales o enums con Zod?**
 
 ```ts
 const rol = z.enum(["admin", "user", "guest"]);
 ```
 
-### 12. ¿Qué ventajas ofrece Zod frente a otras librerías como Joi o Yup en proyectos TypeScript?
+**12. ¿Qué ventajas ofrece Zod frente a otras librerías como Joi o Yup en proyectos TypeScript?**
 
 Integración nativa con TypeScript, tipado automático, API declarativa y menos necesidad de duplicar tipos.
 
-### 13. ¿Cómo se valida datos dinámicos o dependientes de otros campos?
+**13. ¿Cómo se valida datos dinámicos o dependientes de otros campos?**
 
 ```ts
 z.object({ start: z.date(), end: z.date() }).refine(
   (data) => data.end > data.start,
-  { message: "End debe ser mayor que Start" }
+  { message: "End debe ser mayor que Start" },
 );
 ```
 
-### 14. ¿Se puede usar Zod para validar respuestas de APIs externas? Explica cómo.
+**14. ¿Se puede usar Zod para validar respuestas de APIs externas? Explica cómo.**
 
 Sí, creando un esquema que refleje la estructura esperada y usando `.parse()` o `.safeParse()` sobre la respuesta antes de procesarla.
 
-### 15. Menciona buenas prácticas al usar Zod en proyectos grandes.
+**15. Menciona buenas prácticas al usar Zod en proyectos grandes.**
 
 - Centralizar esquemas en módulos separados.
 - Reutilizar y extender esquemas en lugar de duplicarlos.
 - Validar siempre entradas externas.
 - Usar inferencias de tipos para mantener consistencia entre runtime y TypeScript.
 - Componer esquemas complejos con `union`, `intersection` o anidamientos de objetos.
-
