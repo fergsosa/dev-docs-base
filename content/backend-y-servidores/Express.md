@@ -140,7 +140,7 @@ Antes de profundizar en Express, es importante tener claros algunos conceptos qu
 
 **Comando para iniciar un proyecto Node:**
 
-```bash
+```bash copy
 npm init -y
 ```
 
@@ -165,7 +165,7 @@ Funciones que se ejecutan **entre la solicitud del cliente y la respuesta del se
 
 **_Ejemplo básico:_**
 
-```javascript
+```javascript copy
 app.use((req, res, next) => {
   console.log(`Método: ${req.method} - Ruta: ${req.url}`);
   next();
@@ -178,7 +178,7 @@ Proceso de definir **endpoints o rutas** que responden a solicitudes específica
 
 **_Ejemplo básico:_**
 
-```javascript
+```javascript copy
 app.get("/usuarios", (req, res) => {
   res.send("Lista de usuarios");
 });
@@ -198,14 +198,14 @@ Archivo donde se guardan configuraciones sensibles como credenciales, claves de 
 
 **_Ejemplo en `.env`:_**
 
-```
+```copy
 PORT=3000
 DB_URI=mongodb+srv://usuario:clave@cluster.mongodb.net
 ```
 
 **Uso en código:**
 
-```javascript
+```javascript copy
 import dotenv from "dotenv";
 dotenv.config();
 console.log(process.env.PORT);
@@ -233,7 +233,7 @@ Express no incluye una base de datos integrada, pero se suele usar con:
 
 **Conexión básica con MongoDB usando Mongoose:**
 
-```javascript
+```javascript copy
 import mongoose from "mongoose";
 
 mongoose
@@ -255,7 +255,7 @@ Estas herramientas facilitan el desarrollo, pruebas y despliegue de aplicaciones
 
 **Comandos básicos:**
 
-```bash
+```bash copy
 node index.js     # Ejecutar aplicación
 npm install       # Instalar dependencias
 npm run dev       # Correr script en modo desarrollo
@@ -265,7 +265,7 @@ npm run dev       # Correr script en modo desarrollo
 
 Reinicia automáticamente el servidor cuando detecta cambios.
 
-```bash
+```bash copy
 npm install nodemon --save-dev    # Instalación:
 npx nodemon index.js              # Uso:
 ```
@@ -279,7 +279,7 @@ npx nodemon index.js              # Uso:
 
 Manejo de **variables de entorno**.
 
-```bash
+```bash copy
 npm install dotenv     #Instalación
 ```
 
@@ -287,7 +287,7 @@ npm install dotenv     #Instalación
 
 Middleware para registrar información sobre solicitudes.
 
-```bash
+```bash copy
 ## Instalación:
 npm install morgan
 
@@ -300,7 +300,7 @@ app.use(morgan("dev"));
 
 Mejora la **seguridad** agregando cabeceras HTTP.
 
-```bash
+```bash copy
 ## Instalación:
 npm install helmet
 
@@ -313,7 +313,7 @@ app.use(helmet());
 
 Controla quién puede acceder a la API desde otros dominios.
 
-```bash
+```bash copy
 ## Instalación:
 npm install cors
 
@@ -333,7 +333,7 @@ app.use(cors());
 
 **Comandos básicos:**
 
-```bash
+```bash copy
 git init
 git add .
 git commit -m "Primer commit"
@@ -351,7 +351,7 @@ git push origin main
 
 **Servidor básico:**
 
-```javascript
+```javascript copy
 import express from "express";
 const app = express();
 app.get("/", (req, res) => res.send("¡Hola!"));
@@ -360,13 +360,13 @@ app.listen(3000, () => console.log("Servidor corriendo"));
 
 **Middleware de JSON:**
 
-```javascript
+```javascript copy
 app.use(express.json());
 ```
 
 **Middleware personalizado:**
 
-```javascript
+```javascript copy
 app.use((req, res, next) => {
   console.log(`${req.method} ${req.url}`);
   next();
@@ -375,7 +375,7 @@ app.use((req, res, next) => {
 
 **Ruta GET con parámetro:**
 
-```javascript
+```javascript copy
 app.get("/usuario/:id", (req, res) => {
   res.send(`Usuario ${req.params.id}`);
 });
@@ -383,7 +383,7 @@ app.get("/usuario/:id", (req, res) => {
 
 **Ruta POST para recibir datos:**
 
-```javascript
+```javascript copy
 app.post("/usuario", (req, res) => {
   res.json({ recibido: req.body });
 });
@@ -391,7 +391,7 @@ app.post("/usuario", (req, res) => {
 
 **Error handler middleware:**
 
-```javascript
+```javascript copy
 app.use((err, req, res, next) => {
   console.error(err.stack);
   res.status(500).send("Ocurrió un error");
@@ -400,21 +400,21 @@ app.use((err, req, res, next) => {
 
 **Uso de CORS:**
 
-```javascript
+```javascript copy
 import cors from "cors";
 app.use(cors());
 ```
 
 **Logger con Morgan:**
 
-```javascript
+```javascript copy
 import morgan from "morgan";
 app.use(morgan("dev"));
 ```
 
 **Variables de entorno:**
 
-```javascript
+```javascript copy
 import dotenv from "dotenv";
 dotenv.config();
 console.log(process.env.PORT);
@@ -426,31 +426,31 @@ console.log(process.env.PORT);
 
 **Instalar Express:**
 
-```bash
+```bash copy
 npm install express
 ```
 
 **Ejecutar servidor Node:**
 
-```bash
+```bash copy
 node index.js
 ```
 
 **Ejecutar con nodemon (reinicio automático):**
 
-```bash
+```bash copy
 npx nodemon index.js
 ```
 
 **Agregar middleware JSON:**
 
-```javascript
+```javascript copy
 app.use(express.json());
 ```
 
 **Definir rutas básicas:**
 
-```javascript
+```javascript copy
 app.get("/ruta", (req, res) => res.send("GET"));
 app.post("/ruta", (req, res) => res.send("POST"));
 app.put("/ruta", (req, res) => res.send("PUT"));
@@ -459,31 +459,31 @@ app.delete("/ruta", (req, res) => res.send("DELETE"));
 
 **Obtener parámetros de ruta:**
 
-```javascript
+```javascript copy
 req.params.id;
 ```
 
 **Obtener datos del body:**
 
-```javascript
+```javascript copy
 req.body;
 ```
 
 **Enviar JSON como respuesta:**
 
-```javascript
+```javascript copy
 res.json({ mensaje: "Hola" });
 ```
 
 **Enviar estado HTTP:**
 
-```javascript
+```javascript copy
 res.status(404).send("No encontrado");
 ```
 
 **Registrar middleware personalizado:**
 
-```javascript
+```javascript copy
 app.use((req, res, next) => {
   next();
 });
@@ -491,19 +491,19 @@ app.use((req, res, next) => {
 
 **Importar módulos (ESM):**
 
-```javascript
+```javascript copy
 import express from "express";
 ```
 
 **Importar módulos (CommonJS):**
 
-```javascript
+```javascript copy
 const express = require("express");
 ```
 
 **Escuchar puerto del servidor:**
 
-```javascript
+```javascript copy
 app.listen(3000, () => console.log("Servidor corriendo"));
 ```
 
@@ -525,7 +525,7 @@ app.listen(3000, () => console.log("Servidor corriendo"));
 
 **2. Crear un servidor básico y definir una ruta**
 
-```javascript
+```javascript copy
 import express from "express";
 const app = express();
 
@@ -543,7 +543,7 @@ app.listen(3000, () => console.log("Servidor en http://localhost:3000"));
 
 > **_Ejemplo típico:_**
 
-```javascript
+```javascript copy
 app.use((req, res, next) => {
   console.log(`Petición recibida: ${req.method} ${req.url}`);
   next();
@@ -561,7 +561,7 @@ app.use((req, res, next) => {
 
 **Ruta con parámetros**
 
-```javascript
+```javascript copy
 app.get("/users/:id", (req, res) => {
   res.send(`Usuario ID: ${req.params.id}`);
 });
@@ -569,7 +569,7 @@ app.get("/users/:id", (req, res) => {
 
 **Parámetros de consulta (?name=Ana)**
 
-```javascript
+```javascript copy
 app.get("/search", (req, res) => {
   res.send(`Buscando: ${req.query.name}`);
 });
@@ -595,7 +595,7 @@ app.get("/search", (req, res) => {
 
 **8. Estructura de proyecto con Express**
 
-```bash
+```bash copy
 project/
 ├── controllers/             # Lógica de negocio.
 │   └── userController.js
@@ -611,7 +611,7 @@ project/
 
 **Global:**
 
-```javascript
+```javascript copy
 app.use((req, res, next) => {
   console.log("Middleware global");
   next();
@@ -620,7 +620,7 @@ app.use((req, res, next) => {
 
 **Ruta específica:**
 
-```javascript
+```javascript copy
 app.get("/admin", authMiddleware, (req, res) => {
   res.send("Panel de admin");
 });
@@ -628,7 +628,7 @@ app.get("/admin", authMiddleware, (req, res) => {
 
 **10. Manejo de errores con middleware**
 
-```javascript
+```javascript copy
 app.use((err, req, res, next) => {
   console.error(err.stack);
   res.status(500).json({ error: "Error interno del servidor" });
@@ -646,7 +646,7 @@ app.use((err, req, res, next) => {
 
 **12. Carga de archivos con Multer**
 
-```javascript
+```javascript copy
 import multer from "multer";
 const upload = multer({ dest: "uploads/" });
 
@@ -657,7 +657,7 @@ app.post("/upload", upload.single("file"), (req, res) => {
 
 **13. Proteger rutas con autenticación**
 
-```javascript
+```javascript copy
 function authMiddleware(req, res, next) {
   if (req.headers.authorization === "Bearer token123") {
     next();
@@ -690,7 +690,7 @@ app.get("/private", authMiddleware, (req, res) => {
 
 **Compression:**
 
-```javascript
+```javascript copy
 import compression from "compression";
 app.use(compression());
 ```

@@ -11,6 +11,7 @@ const DIST_DIR = path.join(ROOT, "dist");
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === SCRIPT_FILE;
 
 const EXTERNAL_LINK_ICON = '<span class="icon-external" aria-hidden="true"></span>';
+const COPY_CODE_FLAG = "copy";
 const defaultRenderer = new Renderer();
 const isExternalHref = (href) => /^https?:\/\//i.test(href);
 
@@ -98,6 +99,29 @@ const renderMarkdown = (markdown) => {
         if (!isExternalHref(token.href) || hasImage) return html;
 
         return html.replace(/<\/a>$/, `${EXTERNAL_LINK_ICON}</a>`);
+      },
+      code(token) {
+        const html = defaultRenderer.code.call(this, token);
+        const words = (token.lang ?? "").trim().split(/\s+/).filter(Boolean);
+
+        if (!words.includes(COPY_CODE_FLAG)) return html;
+
+        const language = words.find((word) => word !== COPY_CODE_FLAG) ?? "";
+        const languageTag = language
+          ? `<span class="code-block-lang">${escapeHtml(language)}</span>`
+          : "";
+
+        return `<div class="code-block">
+  <div class="code-block-bar">
+    ${languageTag}
+    <button class="code-block-copy" type="button" aria-label="Copiar código" data-copy-code>
+      <span class="code-block-icon" aria-hidden="true"></span>
+      <span class="code-block-label" aria-live="polite">Copiar</span>
+    </button>
+  </div>
+  ${html.trimEnd()}
+</div>
+`;
       },
     },
   });

@@ -30,6 +30,8 @@ Convenciones:
 - Sin frontmatter: los metadatos salen del `# H1`, el primer párrafo y el prefijo numérico.
 - Los documentos de la raíz de `content/` se publican en la raíz de `dist/`.
 - Enlaces y assets siempre relativos a la página.
+- Bloques de código: si el fence lleva la palabra `copy` en el info string (por ejemplo
+  `js copy`), se muestra una barra con el lenguaje y un botón para copiar el bloque.
 
 El slug de la URL es el nombre del archivo sin el prefijo numérico, en minúsculas y con
 guiones. `content/index.md` se publica como `dist/index.html`.

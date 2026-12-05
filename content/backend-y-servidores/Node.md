@@ -265,7 +265,7 @@ Es un estilo donde una aplicación grande se divide en pequeños servicios indep
 
 ### Servidor básico con Express
 
-```js
+```js copy
 const express = require("express");
 const app = express();
 const PORT = 3000;
