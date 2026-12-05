@@ -1,17 +1,8 @@
-<!-- ---
-layout: layout-post.njk
-title: MongoDB
-img: ../../src/img/portada/mongodb.avif
-description: Base de datos NoSQL orientada a documentos.
-tags: ["blog", "bases_de_datos"]
-date: "2024-09-01"
---- -->
-
 # MongoDB
 
 ![MongoDB](../../src/img/portada/mongodb.avif)
 
-### ¿Qué es MongoDB?
+## ¿Qué es MongoDB?
 
 MongoDB es un **sistema de gestión de bases de datos NoSQL** que almacena la información en **documentos BSON** (una extensión de JSON).
 
@@ -27,7 +18,7 @@ MongoDB es un **sistema de gestión de bases de datos NoSQL** que almacena la in
 - **Velocidad en datos no estructurados:**  
   Ideal para datos que cambian con frecuencia o no tienen una estructura definida.
 
-**2. ¿Para qué se usa?**
+## ¿Para qué se usa?
 
 MongoDB es ideal para proyectos que requieren **agilidad** y **flexibilidad en el modelado de datos**, como:
 
@@ -39,7 +30,7 @@ MongoDB es ideal para proyectos que requieren **agilidad** y **flexibilidad en e
 
 > Ejemplo: redes sociales, plataformas de e-commerce, aplicaciones de streaming o sistemas de IoT.
 
-**3. ¿Qué puedo construir con MongoDB?**
+## ¿Qué puedo construir con MongoDB?
 
 Con MongoDB puedes crear desde **aplicaciones simples** hasta **sistemas empresariales complejos**.  
 Algunos ejemplos incluyen:
@@ -55,7 +46,7 @@ Algunos ejemplos incluyen:
 - **Sistemas de recomendación:**  
   Basados en datos de usuarios y patrones de uso.
 
-**4. ¿Cuándo es más conveniente usarlo?**
+## ¿Cuándo es más conveniente usarlo?
 
 MongoDB sobresale en escenarios donde:
 
@@ -67,7 +58,7 @@ MongoDB sobresale en escenarios donde:
 
 > Si necesitas relaciones complejas y fuertes restricciones de integridad, una base SQL podría ser mejor.
 
-### Buenas prácticas recomendadas
+## Buenas prácticas recomendadas
 
 Para trabajar eficientemente con MongoDB, sigue estas recomendaciones:
 
@@ -98,7 +89,7 @@ Para trabajar eficientemente con MongoDB, sigue estas recomendaciones:
 
 ---
 
-### Resumen rápido
+## Resumen rápido
 
 > Síntesis rápida de lo aprendido sobre MongoDB.
 

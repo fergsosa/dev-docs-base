@@ -59,6 +59,8 @@ html[data-theme="dark"] {
 
   --color-primary: #4da3ff;
   --color-primary-hover: #74b9ff;
+  --color-primary: #0091ff;
+  --color-primary-hover: #5cb8ff;
   --color-background: #101014;
   --color-surface: #1c1c1fcc;
   --color-border: #33333a;
@@ -115,8 +117,8 @@ h1 {
 
 h2 {
   /* color: #f00 !important; */
-  color: #f00;
-  color: var(--color-primary);
+  /* color: #f00; */
+  /* color: var(--color-primary); */
 }
 h2,
 h3 {

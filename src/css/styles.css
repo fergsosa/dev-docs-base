@@ -1,5 +1,18 @@
 @import "./base-styles.css";
 
+blockquote {
+  margin: 0;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-s);
+  /* color: #fff; */
+  /* border: 1px solid var(--color-primary); */
+  border: 1px solid #08f3;
+  background-color: #f5f5f7;
+  background-color: var(--color-primary);
+  background-color: #08f1;
+}
+
 /* ********** Components UI ********** */
 body {
   display: flex;
@@ -262,8 +275,9 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: var(--space-s) var(--space-m);
+    padding: 5px 15px;
     font-size: var(--font-15);
+    font-size: 15px;
     font-weight: 600;
     color: var(--color-text);
     cursor: pointer;
@@ -304,9 +318,9 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
 
   .nav-category-list a {
     display: block;
-    padding: var(--space-xs) var(--space-m);
+    padding: 5px 15px;
     color: var(--color-text-muted);
-    font-size: var(--font-15);
+    font-size: 15px;
     transition: color var(--transition-s);
 
     &:hover {
@@ -341,17 +355,20 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
 
 .page-content {
   display: grid;
-  gap: var(--space-m);
+  /* gap: var(--space-m); */
+  gap: 0.8em;
   font-size: 17px;
 
   h2 {
-    margin-top: var(--space-l);
+    /* margin-top: var(--space-l); */
+    margin-top: 0.8em;
     font-size: var(--font-24);
     scroll-margin-top: calc(var(--header-height) + var(--space-m));
   }
 
   h3 {
-    margin-top: var(--space-s);
+    /* margin-top: var(--space-s); */
+    margin-top: 0.3em;
     font-size: var(--font-18);
     scroll-margin-top: calc(var(--header-height) + var(--space-m));
   }
@@ -365,7 +382,7 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
   ul,
   ol {
     display: grid;
-    gap: var(--space-xs);
+    /* gap: var(--space-xs); */
     padding-left: var(--space-l);
     list-style: disc;
   }
@@ -377,12 +394,13 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
   pre {
     overflow-x: auto;
     padding: var(--space-m);
+    margin-left: 1rem;
+    margin-right: 1rem;
     border: 1px solid var(--color-border);
-    border-radius: var(--radius-m);
+    border-radius: 0.375rem;
+    font-size: 13px;
     background-color: var(--color-surface);
-    font-size: var(--font-15);
   }
-
   code {
     font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
     font-family: "Cascadia Code";

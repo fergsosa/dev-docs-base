@@ -1,17 +1,8 @@
-<!-- ---
-layout: layout-post.njk
-title: MySQL
-img: ../../src/img/portada/mysql.avif
-description: Sistema relacional de gestión de datos.
-tags: ["blog", "bases_de_datos"]
-date: "2024-08-02"
---- -->
-
 # MySQL
 
 ![MySQL](../../src/img/portada/mysql.avif)
 
-### ¿Qué es MySQL?
+## ¿Qué es MySQL?
 
 **MySQL** es un RDBMS **open source** que utiliza el **lenguaje SQL (Structured Query Language)** para gestionar y manipular datos.  
 Se destaca por su **velocidad, estabilidad y facilidad de uso**, lo que lo convierte en una opción sólida tanto para proyectos pequeños como para aplicaciones empresariales.
@@ -28,7 +19,7 @@ Se destaca por su **velocidad, estabilidad y facilidad de uso**, lo que lo convi
   - MySQL está orientado a **aplicaciones web y multiusuario**.
   - SQLite es más simple y usado en **apps locales o móviles**.
 
-#### 2. ¿Para qué se usa?
+## 2. ¿Para qué se usa?
 
 MySQL se utiliza principalmente para **almacenar, organizar y gestionar datos estructurados**.  
 Es especialmente útil en proyectos donde la **integridad de datos y las relaciones entre ellos son fundamentales**.
@@ -40,7 +31,7 @@ Es especialmente útil en proyectos donde la **integridad de datos y las relacio
 - Sistemas con **alta concurrencia de usuarios**.
 - Proyectos con **integridad referencial** (relaciones claras entre entidades).
 
-#### 3. ¿Qué puedo construir con MySQL?
+## 3. ¿Qué puedo construir con MySQL?
 
 **Con MySQL puedes desarrollar una amplia variedad de soluciones, tales como:**
 
@@ -57,7 +48,7 @@ Es especialmente útil en proyectos donde la **integridad de datos y las relacio
 
 > 💡 _MySQL es la base de datos detrás de plataformas como WordPress, Shopify y Facebook (en sus inicios)._
 
-#### 4. ¿Cuándo es más conveniente usarlo?
+## 4. ¿Cuándo es más conveniente usarlo?
 
 **MySQL es más conveniente cuando:**
 
@@ -76,7 +67,7 @@ Es especialmente útil en proyectos donde la **integridad de datos y las relacio
 - **SQLite:**\
   en **aplicaciones locales o prototipos**.
 
-### Buenas prácticas recomendadas
+## Buenas prácticas recomendadas
 
 Para escribir buen código en MySQL y mantener una base de datos escalable y segura, sigue estas recomendaciones:
 
@@ -106,7 +97,7 @@ Para escribir buen código en MySQL y mantener una base de datos escalable y seg
 
 ---
 
-### Resumen rápido
+## Resumen rápido
 
 **✅ Fortalezas principales:**
 

@@ -15,7 +15,7 @@ date: "2024-07-02"
 
 ---
 
-### ¿Qué es Express?
+## ¿Qué es Express?
 
 **Express.js** es un _framework minimalista_ para Node.js que proporciona herramientas para gestionar el enrutamiento, solicitudes HTTP, middleware y la creación de APIs.
 
@@ -26,7 +26,7 @@ date: "2024-07-02"
 - Tiene una **curva de aprendizaje baja** debido a su sintaxis simple.
 - Una comunidad **amplia y activa**, con gran cantidad de paquetes compatibles.
 
-### 2. ¿Para qué se usa?
+## 2. ¿Para qué se usa?
 
 Express se utiliza principalmente para desarrollar aplicaciones que requieren un **backend basado en JavaScript**.  
 Algunos contextos donde se aplica mejor:
@@ -37,7 +37,7 @@ Algunos contextos donde se aplica mejor:
 - **Microservicios** debido a su modularidad y bajo peso.
 - Prototipos rápidos gracias a su facilidad de configuración.
 
-### 3. ¿Qué puedo construir con Express?
+## 3. ¿Qué puedo construir con Express?
 
 Con Express puedes desarrollar una amplia variedad de soluciones, como:
 
@@ -48,7 +48,7 @@ Con Express puedes desarrollar una amplia variedad de soluciones, como:
 - 🔌 **Integraciones con bases de datos** como MongoDB, MySQL o PostgreSQL.
 - ⚡ **Aplicaciones en tiempo real** como chats o notificaciones en vivo.
 
-### 4. ¿Cuándo es más conveniente usarlo?
+## 4. ¿Cuándo es más conveniente usarlo?
 
 **Es recomendable usar Express cuando:**
 
@@ -63,7 +63,7 @@ Con Express puedes desarrollar una amplia variedad de soluciones, como:
 - Necesitas un framework **opinado y con estructura predefinida** (como NestJS o Django).
 - El proyecto es extremadamente grande y requiere muchas **reglas y convenciones claras**.
 
-### Buenas prácticas recomendadas
+## Buenas prácticas recomendadas
 
 Para escribir buen código en Express, considera lo siguiente:
 
@@ -101,7 +101,7 @@ Para escribir buen código en Express, considera lo siguiente:
 
 ---
 
-### Resumen rápido
+## Resumen rápido
 
 **✅ Fortalezas principales:**
 
@@ -133,7 +133,7 @@ Para escribir buen código en Express, considera lo siguiente:
 
 Antes de profundizar en Express, es importante tener claros algunos conceptos que suelen estar vinculados a su uso. Estos conceptos forman la base para entender cómo funciona y cómo integrarlo con otras tecnologías.
 
-#### Node.js
+**Node.js**
 
 - **_Definición:_** Entorno de ejecución de JavaScript en el servidor.
 - Express está construido sobre Node.js, por lo que conocer cómo funcionan los módulos, el Event Loop y `npm` es fundamental.
@@ -144,7 +144,7 @@ Antes de profundizar en Express, es importante tener claros algunos conceptos qu
 npm init -y
 ```
 
-#### HTTP y sus métodos
+**HTTP y sus métodos**
 
 Express se basa en el protocolo **HTTP** para enviar y recibir información.
 
@@ -158,7 +158,7 @@ Express se basa en el protocolo **HTTP** para enviar y recibir información.
 | `PATCH`  | Actualizar parcialmente. |
 | `DELETE` | Eliminar datos.          |
 
-#### Middleware
+**Middleware**
 
 Funciones que se ejecutan **entre la solicitud del cliente y la respuesta del servidor**.\
 **Usos comunes**: autenticación, validación de datos, manejo de errores y logs.
@@ -172,7 +172,7 @@ app.use((req, res, next) => {
 });
 ```
 
-#### Enrutamiento
+**Enrutamiento**
 
 Proceso de definir **endpoints o rutas** que responden a solicitudes específicas.
 
@@ -184,7 +184,7 @@ app.get("/usuarios", (req, res) => {
 });
 ```
 
-#### JSON
+**JSON**
 
 - Formato estándar para enviar y recibir datos.
 - Express permite procesar JSON fácilmente:
@@ -192,7 +192,7 @@ app.get("/usuarios", (req, res) => {
   app.use(express.json());
   ```
 
-#### Variables de Entorno (.env)
+**Variables de Entorno (.env)**
 
 Archivo donde se guardan configuraciones sensibles como credenciales, claves de API y puertos.
 
@@ -211,7 +211,7 @@ dotenv.config();
 console.log(process.env.PORT);
 ```
 
-#### REST y RESTful
+**REST y RESTful**
 
 - **REST:**\
   Arquitectura para diseñar APIs.
@@ -220,7 +220,7 @@ console.log(process.env.PORT);
 - **_Beneficios_:**\
   simplicidad y organización, estándar ampliamente usado.
 
-#### Bases de datos
+**Bases de datos**
 
 Express no incluye una base de datos integrada, pero se suele usar con:
 
@@ -248,7 +248,7 @@ mongoose
 
 Estas herramientas facilitan el desarrollo, pruebas y despliegue de aplicaciones con Express:
 
-#### Node.js y npm
+**Node.js y npm**
 
 - Node.js es el entorno que ejecuta Express.
 - npm gestiona dependencias y librerías.
@@ -261,7 +261,7 @@ npm install       # Instalar dependencias
 npm run dev       # Correr script en modo desarrollo
 ```
 
-#### Nodemon
+**Nodemon**
 
 Reinicia automáticamente el servidor cuando detecta cambios.
 
@@ -270,12 +270,12 @@ npm install nodemon --save-dev    # Instalación:
 npx nodemon index.js              # Uso:
 ```
 
-#### Postman o Insomnia
+**Postman o Insomnia**
 
 - Herramientas para **probar APIs** de manera visual.
 - Permiten enviar solicitudes HTTP, probar rutas y gestionar colecciones.
 
-#### dotenv
+**dotenv**
 
 Manejo de **variables de entorno**.
 
@@ -283,7 +283,7 @@ Manejo de **variables de entorno**.
 npm install dotenv     #Instalación
 ```
 
-#### Morgan
+**Morgan**
 
 Middleware para registrar información sobre solicitudes.
 
@@ -296,7 +296,7 @@ import morgan from "morgan";
 app.use(morgan("dev"));
 ```
 
-#### Helmet
+**Helmet**
 
 Mejora la **seguridad** agregando cabeceras HTTP.
 
@@ -309,7 +309,7 @@ import helmet from "helmet";
 app.use(helmet());
 ```
 
-#### Cors
+**Cors**
 
 Controla quién puede acceder a la API desde otros dominios.
 
@@ -322,12 +322,12 @@ import cors from "cors";
 app.use(cors());
 ```
 
-#### Swagger (Documentación de APIs)
+**Swagger (Documentación de APIs)**
 
 - Herramienta para **documentar y visualizar APIs**.
 - Facilita pruebas y entendimiento de endpoints.
 
-#### Git y GitHub
+**Git y GitHub**
 
 - Control de versiones y colaboración.
 
@@ -340,7 +340,7 @@ git commit -m "Primer commit"
 git push origin main
 ```
 
-#### Vercel / Render / Railway
+**Vercel / Render / Railway**
 
 - Plataformas para **desplegar aplicaciones Express** en la nube.
 - Beneficios: fácil integración con GitHub, escalabilidad automática y configuración mínima.
@@ -349,7 +349,7 @@ git push origin main
 
 ## Snippets rápidos
 
-#### Servidor básico:
+**Servidor básico:**
 
 ```javascript
 import express from "express";
@@ -358,13 +358,13 @@ app.get("/", (req, res) => res.send("¡Hola!"));
 app.listen(3000, () => console.log("Servidor corriendo"));
 ```
 
-#### Middleware de JSON:
+**Middleware de JSON:**
 
 ```javascript
 app.use(express.json());
 ```
 
-#### Middleware personalizado:
+**Middleware personalizado:**
 
 ```javascript
 app.use((req, res, next) => {
@@ -373,7 +373,7 @@ app.use((req, res, next) => {
 });
 ```
 
-#### Ruta GET con parámetro:
+**Ruta GET con parámetro:**
 
 ```javascript
 app.get("/usuario/:id", (req, res) => {
@@ -381,7 +381,7 @@ app.get("/usuario/:id", (req, res) => {
 });
 ```
 
-#### Ruta POST para recibir datos:
+**Ruta POST para recibir datos:**
 
 ```javascript
 app.post("/usuario", (req, res) => {
@@ -389,7 +389,7 @@ app.post("/usuario", (req, res) => {
 });
 ```
 
-#### Error handler middleware:
+**Error handler middleware:**
 
 ```javascript
 app.use((err, req, res, next) => {
@@ -398,21 +398,21 @@ app.use((err, req, res, next) => {
 });
 ```
 
-#### Uso de CORS:
+**Uso de CORS:**
 
 ```javascript
 import cors from "cors";
 app.use(cors());
 ```
 
-#### Logger con Morgan:
+**Logger con Morgan:**
 
 ```javascript
 import morgan from "morgan";
 app.use(morgan("dev"));
 ```
 
-#### Variables de entorno:
+**Variables de entorno:**
 
 ```javascript
 import dotenv from "dotenv";
@@ -424,31 +424,31 @@ console.log(process.env.PORT);
 
 ## Comandos
 
-#### Instalar Express:
+**Instalar Express:**
 
 ```bash
 npm install express
 ```
 
-#### Ejecutar servidor Node:
+**Ejecutar servidor Node:**
 
 ```bash
 node index.js
 ```
 
-#### Ejecutar con nodemon (reinicio automático):
+**Ejecutar con nodemon (reinicio automático):**
 
 ```bash
 npx nodemon index.js
 ```
 
-#### Agregar middleware JSON:
+**Agregar middleware JSON:**
 
 ```javascript
 app.use(express.json());
 ```
 
-#### Definir rutas básicas:
+**Definir rutas básicas:**
 
 ```javascript
 app.get("/ruta", (req, res) => res.send("GET"));
@@ -457,31 +457,31 @@ app.put("/ruta", (req, res) => res.send("PUT"));
 app.delete("/ruta", (req, res) => res.send("DELETE"));
 ```
 
-#### Obtener parámetros de ruta:
+**Obtener parámetros de ruta:**
 
 ```javascript
 req.params.id;
 ```
 
-#### Obtener datos del body:
+**Obtener datos del body:**
 
 ```javascript
 req.body;
 ```
 
-#### Enviar JSON como respuesta:
+**Enviar JSON como respuesta:**
 
 ```javascript
 res.json({ mensaje: "Hola" });
 ```
 
-#### Enviar estado HTTP:
+**Enviar estado HTTP:**
 
 ```javascript
 res.status(404).send("No encontrado");
 ```
 
-#### Registrar middleware personalizado:
+**Registrar middleware personalizado:**
 
 ```javascript
 app.use((req, res, next) => {
@@ -489,19 +489,19 @@ app.use((req, res, next) => {
 });
 ```
 
-#### Importar módulos (ESM):
+**Importar módulos (ESM):**
 
 ```javascript
 import express from "express";
 ```
 
-#### Importar módulos (CommonJS):
+**Importar módulos (CommonJS):**
 
 ```javascript
 const express = require("express");
 ```
 
-#### Escuchar puerto del servidor:
+**Escuchar puerto del servidor:**
 
 ```javascript
 app.listen(3000, () => console.log("Servidor corriendo"));
@@ -513,7 +513,7 @@ app.listen(3000, () => console.log("Servidor corriendo"));
 
 ### 🟢 Básico
 
-#### 1. ¿Qué es Express.js y en qué se diferencia de usar directamente el módulo HTTP nativo?
+**1. ¿Qué es Express.js y en qué se diferencia de usar directamente el módulo HTTP nativo?**
 
 - **Express.js** es un framework minimalista para Node.js que simplifica la creación de aplicaciones web y APIs.
 
@@ -523,7 +523,7 @@ app.listen(3000, () => console.log("Servidor corriendo"));
 - Con `http` tienes que manejar manualmente cabeceras, parseo de body y rutas.
 - Express aporta **middlewares, enrutamiento sencillo y utilidades integradas**.
 
-#### 2. Crear un servidor básico y definir una ruta
+**2. Crear un servidor básico y definir una ruta**
 
 ```javascript
 import express from "express";
@@ -536,7 +536,7 @@ app.get("/", (req, res) => {
 app.listen(3000, () => console.log("Servidor en http://localhost:3000"));
 ```
 
-#### 3. ¿Qué son los middlewares?
+**3. ¿Qué son los middlewares?**
 
 - **Middlewares** son funciones que tienen acceso al `req`, `res` y a `next()`.
 - Se usan para **modificar la request**, **validar datos**, **manejar errores** o **añadir funcionalidades**.
@@ -550,14 +550,14 @@ app.use((req, res, next) => {
 });
 ```
 
-#### 4. Diferencia entre `app.use()` y `app.get()`
+**4. Diferencia entre `app.use()` y `app.get()`**
 
 - **`app.use()`**\
   Aplica un middleware para **todas las rutas** o un path específico.
 - **`app.get()`**\
   Define una ruta específica que responde a **peticiones GET**.
 
-#### 5. Parámetros de ruta y de consulta
+**5. Parámetros de ruta y de consulta**
 
 **Ruta con parámetros**
 
@@ -575,14 +575,14 @@ app.get("/search", (req, res) => {
 });
 ```
 
-#### 6. Propósito de `express.json()` y `express.urlencoded()`
+**6. Propósito de `express.json()` y `express.urlencoded()`**
 
 - **`express.json()`:**\
   Parsear JSON en el body de las requests.
 - **`express.urlencoded()`:**\
   Parsear datos de formularios (URL-encoded).
 
-#### 7. Función de `next()`
+**7. Función de `next()`**
 
 **`next()`** llama al siguiente middleware en la cadena.
 
@@ -593,7 +593,7 @@ app.get("/search", (req, res) => {
 
 ### 🟡 Intermedio
 
-#### 8. Estructura de proyecto con Express
+**8. Estructura de proyecto con Express**
 
 ```bash
 project/
@@ -607,7 +607,7 @@ project/
 └── server.js                # Arranque del servidor.
 ```
 
-#### 9. Middleware global vs. a nivel de ruta
+**9. Middleware global vs. a nivel de ruta**
 
 **Global:**
 
@@ -626,7 +626,7 @@ app.get("/admin", authMiddleware, (req, res) => {
 });
 ```
 
-#### 10. Manejo de errores con middleware
+**10. Manejo de errores con middleware**
 
 ```javascript
 app.use((err, req, res, next) => {
@@ -635,7 +635,7 @@ app.use((err, req, res, next) => {
 });
 ```
 
-#### 11. Diferencia entre `res.send()`, `res.json()` y `res.end()`
+**11. Diferencia entre `res.send()`, `res.json()` y `res.end()`**
 
 - **`res.send()`:**\
   Envía texto, HTML o JSON (auto-detecta).
@@ -644,7 +644,7 @@ app.use((err, req, res, next) => {
 - **`res.end()`:**\
   Finaliza la respuesta sin enviar datos adicionales.
 
-#### 12. Carga de archivos con Multer
+**12. Carga de archivos con Multer**
 
 ```javascript
 import multer from "multer";
@@ -655,7 +655,7 @@ app.post("/upload", upload.single("file"), (req, res) => {
 });
 ```
 
-#### 13. Proteger rutas con autenticación
+**13. Proteger rutas con autenticación**
 
 ```javascript
 function authMiddleware(req, res, next) {
@@ -671,7 +671,7 @@ app.get("/private", authMiddleware, (req, res) => {
 });
 ```
 
-#### 14. Orden de ejecución en Express
+**14. Orden de ejecución en Express**
 
 - **Orden de declaración = orden de ejecución**.
 - Primero los **middlewares globales**, luego las **rutas específicas**.
@@ -681,7 +681,7 @@ app.get("/private", authMiddleware, (req, res) => {
 
 ### 🔴 Avanzado
 
-#### 15. Optimización para 10,000 peticiones concurrentes
+**15. Optimización para 10,000 peticiones concurrentes**
 
 **Caching:**
 

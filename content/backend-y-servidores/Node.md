@@ -1,12 +1,3 @@
-<!-- ---
-layout: layout-post.njk
-title: Node.js
-img: ../../src/img/portada/node.avif
-description: Entorno JavaScript para servidor backend
-tags: ["blog", "backend"]
-date: "2024-04-01"
---- -->
-
 # Node.js
 
 ![Node.js](../../src/img/portada/node.avif)
@@ -121,8 +112,6 @@ Con Node.js se pueden crear distintos tipos de aplicaciones, por ejemplo:
 - Procesamiento intensivo como inteligencia artificial, renderizado 3D o cálculos matemáticos complejos.
 - Sistemas que requieren lógica de negocio muy secuencial y pesada.
 
----
-
 ## Conceptos relacionados
 
 ### ¿Qué es un ORM?
@@ -144,8 +133,6 @@ Modelo en el que no administras servidores, sino que el proveedor (ej: AWS Lambd
 ### ¿Qué es arquitectura de Microservicios?
 
 Es un estilo donde una aplicación grande se divide en pequeños servicios independientes, cada uno con su propia lógica y base de datos, que se comunican entre sí (generalmente vía APIs).
-
----
 
 ### Lenguaje y fundamentos
 
@@ -195,8 +182,6 @@ Es un estilo donde una aplicación grande se divide en pequeños servicios indep
   Pruebas de endpoints HTTP.
 - **ESLint / Prettier:**\
   Herramientas para linting y formateo de código.
-
----
 
 ## Herramientas recomendadas
 
@@ -273,9 +258,8 @@ Es un estilo donde una aplicación grande se divide en pequeños servicios indep
 
 - **jsonwebtoken (JWT)**\
    Para autenticación basada en tokens.
-  > Estas herramientas combinadas permiten construir aplicaciones Node.js **seguras, escalables y mantenibles**, desde prototipos rápidos hasta sistemas de gran escala.
 
----
+> Estas herramientas combinadas permiten construir aplicaciones Node.js **seguras, escalables y mantenibles**, desde prototipos rápidos hasta sistemas de gran escala.
 
 ## Snippets rápidos
 
@@ -326,8 +310,6 @@ mongoose
   .then(() => console.log("Conectado a MongoDB"))
   .catch((err) => console.error("Error al conectar", err));
 ```
-
----
 
 ## Comandos
 
@@ -386,8 +368,6 @@ npx <command>   # Ejecuta comandos npm sin necesidad de instalarlos globalmente.
 nvm install 14.17.0   # instalar la versión n°
 nvm use 14.17.0       # usar la versión n°
 ```
-
----
 
 ## Conceptos Claves
 
@@ -502,8 +482,6 @@ Permite que Node.js maneje múltiples operaciones concurrentes sin usar múltipl
   console.log(path.join(__dirname, "archivo.txt"));
   ```
 
----
-
 ### 🟡 Intermedio
 
 **6. Describe el patrón de diseño EventEmitter.**
@@ -605,8 +583,6 @@ const validarNombre = (req, res, next) => {
 
 app.post("/usuarios", validarNombre, (req, res) => res.send("Usuario creado"));
 ```
-
----
 
 ### 🔴 Avanzado
 
