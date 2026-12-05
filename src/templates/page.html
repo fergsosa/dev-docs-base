@@ -20,6 +20,16 @@
     <div class="site-shell">
       <header class="site-header">
         <div class="site-header-inner">
+          <button
+            class="site-menu-toggle"
+            type="button"
+            aria-label="Abrir menú"
+            aria-controls="site-sidebar"
+            aria-expanded="false"
+            data-sidebar-open
+          >
+            <span class="site-menu-icon" aria-hidden="true"></span>
+          </button>
           <a class="site-brand" href="{{base}}index.html"
             >Documentación personal</a
           >
@@ -35,7 +45,18 @@
         </div>
       </header>
       <div class="site-layout">
-        <aside class="site-sidebar" data-search>
+        <aside class="site-sidebar" id="site-sidebar" data-search data-sidebar>
+          <div class="site-sidebar-header">
+            <p class="site-sidebar-title">Navegación</p>
+            <button
+              class="site-sidebar-close"
+              type="button"
+              aria-label="Cerrar menú"
+              data-sidebar-close
+            >
+              <span class="site-sidebar-close-icon" aria-hidden="true">×</span>
+            </button>
+          </div>
           <form
             class="site-search"
             role="search"
@@ -67,6 +88,14 @@
             {{nav}}
           </nav>
         </aside>
+        <button
+          class="site-sidebar-overlay"
+          type="button"
+          aria-label="Cerrar menú"
+          data-sidebar-overlay
+          tabindex="-1"
+          hidden
+        ></button>
         <main class="site-main" id="contenido">
           <article class="page-content">{{content}}</article>
         </main>
