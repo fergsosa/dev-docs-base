@@ -58,7 +58,8 @@
   /*? Escala */
   --font-base: system-ui, sans-serif;
   --font-second: Inter, system-ui, sans-serif;
-  --font-mono: "Cascadia Code", ui-monospace, SFMono-Regular, Consolas, monospace;
+  --font-mono:
+    "Cascadia Code", ui-monospace, SFMono-Regular, Consolas, monospace;
   --font-12: 12px;
   --font-13: 13px;
   --font-15: 15px;
@@ -149,6 +150,7 @@ h1 {
   font-weight: 600;
   text-wrap: balance;
   font-family: var(--font-second);
+  letter-spacing: -0.5px;
 }
 
 h2 {
@@ -162,6 +164,7 @@ h3 {
   font-weight: 600;
   text-wrap: balance;
   font-family: var(--font-second);
+  letter-spacing: -0.5px;
 }
 
 p {
