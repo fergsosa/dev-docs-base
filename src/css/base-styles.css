@@ -1,3 +1,34 @@
+/* ********** Fonts ********** */
+@font-face {
+  font-family: "Cascadia Code";
+  src:
+    url("../font/CascadiaCode.woff2") format("woff2"),
+    local("Cascadia Code");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter;
+  src:
+    url("../font/Inter_18pt-Regular.ttf") format("truetype"),
+    local("Inter");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter;
+  src:
+    url("../font/Inter_18pt-SemiBold.ttf") format("truetype"),
+    local("Inter SemiBold");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ********** Custom Properties ********** */
 :root {
   color-scheme: light;
@@ -26,7 +57,8 @@
 
   /*? Escala */
   --font-base: system-ui, sans-serif;
-  --font-second: Inter, sans-serif;
+  --font-second: Inter, system-ui, sans-serif;
+  --font-mono: "Cascadia Code", ui-monospace, SFMono-Regular, Consolas, monospace;
   --font-12: 12px;
   --font-13: 13px;
   --font-15: 15px;

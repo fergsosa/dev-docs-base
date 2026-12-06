@@ -307,6 +307,7 @@ const copyAssets = async () => {
   await cp(path.join(ROOT, "src/css"), path.join(DIST_DIR, "css"), { recursive: true });
   await cp(path.join(ROOT, "src/js"), path.join(DIST_DIR, "js"), { recursive: true });
   await cp(path.join(ROOT, "src/img"), path.join(DIST_DIR, "img"), { recursive: true });
+  await cp(path.join(ROOT, "src/font"), path.join(DIST_DIR, "font"), { recursive: true });
 };
 
 async function build() {

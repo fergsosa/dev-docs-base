@@ -35,6 +35,7 @@ en GitHub Pages.
 │  ├─ css/
 │  │  ├─ base-styles.css         # Tokens, reset y estilos globales
 │  │  └─ styles.css              # Layout, navegación, contenido e índice
+│  ├─ font/                       # Tipografías (Cascadia Code e Inter) → dist/font/
 │  ├─ img/                       # Iconos y portadas que se copian a dist/img/
 │  ├─ js/
 │  │  ├─ main.js                 # Punto de entrada
