@@ -1,4 +1,4 @@
-# Documentación personal
+# Documentación técnica
 
 Base de conocimiento sobre programación, desarrollo web, tecnologías y herramientas. Reúne apuntes, guías prácticas, configuraciones y referencias para aprender, repasar conceptos y resolver dudas durante el desarrollo de proyectos.
 

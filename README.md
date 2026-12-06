@@ -1,4 +1,4 @@
-# Documentación personal
+# Documentación técnica
 
 Sitio estático generado desde archivos Markdown en `content/` y publicado en GitHub Pages.
 

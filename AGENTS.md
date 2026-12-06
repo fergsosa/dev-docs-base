@@ -1,6 +1,6 @@
-# Documentación personal
+# Documentación técnica
 
-Sitio estático de documentación personal para organizar conocimientos de programación,
+Sitio estático de documentación para organizar conocimientos de programación,
 tecnologías y herramientas. El contenido se escribe en Markdown y se publica como HTML
 en GitHub Pages.
 

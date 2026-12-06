@@ -1,9 +1,9 @@
 {
-  "name": "documentacion-personal",
+  "name": "dev-docs-base",
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Sitio estático de documentación personal generado desde Markdown.",
+  "description": "Sitio estático de documentación generado desde Markdown (dev-docs-base).",
   "engines": {
     "node": ">=20"
   },
