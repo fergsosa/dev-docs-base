@@ -50,6 +50,100 @@ const stripMarkdown = (value) => value
   .replace(/<[^>]+>/g, "")
   .trim();
 
+const readAvifSize = (data) => {
+  let index = data.indexOf("ispe");
+
+  while (index !== -1) {
+    const isSizeBox = index >= 4 && data.readUInt32BE(index - 4) === 20;
+
+    if (isSizeBox && index + 16 <= data.length) {
+      return {
+        width: data.readUInt32BE(index + 8),
+        height: data.readUInt32BE(index + 12),
+      };
+    }
+
+    index = data.indexOf("ispe", index + 4);
+  }
+
+  return null;
+};
+
+const readJpegSize = (data) => {
+  let offset = 2;
+
+  while (offset + 9 <= data.length) {
+    if (data[offset] !== 0xff) {
+      offset += 1;
+      continue;
+    }
+
+    const marker = data[offset + 1];
+
+    if (marker === 0xff) {
+      offset += 1;
+      continue;
+    }
+
+    const isStartOfFrame =
+      marker >= 0xc0 && marker <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marker);
+
+    if (isStartOfFrame) {
+      return {
+        width: data.readUInt16BE(offset + 7),
+        height: data.readUInt16BE(offset + 5),
+      };
+    }
+
+    offset += 2 + data.readUInt16BE(offset + 2);
+  }
+
+  return null;
+};
+
+const readImageSize = (data, extension) => {
+  if (extension === ".avif") return readAvifSize(data);
+
+  if (extension === ".png") {
+    if (data.length < 24) return null;
+
+    return { width: data.readUInt32BE(16), height: data.readUInt32BE(20) };
+  }
+
+  if (extension === ".jpg" || extension === ".jpeg") return readJpegSize(data);
+
+  return null;
+};
+
+const getLocalImageSize = async (href, area) => {
+  if (/^(?:[a-z]+:)?\/\//i.test(href) || href.startsWith("data:")) return null;
+
+  try {
+    const cleanHref = decodeURI(href.split(/[?#]/)[0]);
+    const outputFile = path.resolve(DIST_DIR, area, cleanHref);
+    const relative = path.relative(DIST_DIR, outputFile);
+
+    if (relative.startsWith("..") || path.isAbsolute(relative)) return null;
+
+    const data = await readFile(path.join(ROOT, "src", relative));
+    return readImageSize(data, path.extname(relative).toLowerCase());
+  } catch {
+    return null;
+  }
+};
+
+const IMAGE_REFERENCE = /!\[[^\]]*\]\(([^)\s]+)/g;
+
+const collectImageSizes = async (markdown, area) => {
+  const hrefs = [...markdown.matchAll(IMAGE_REFERENCE)].map((match) => match[1]);
+  const sizes = await Promise.all(hrefs.map(async (href) => {
+    const size = await getLocalImageSize(href, area);
+    return size ? [href, size] : null;
+  }));
+
+  return new Map(sizes.filter(Boolean));
+};
+
 const getHeadingSlug = (text, usedSlugs) => {
   const base = stripMarkdown(text)
     .normalize("NFD")
@@ -71,12 +165,31 @@ const getHeadingSlug = (text, usedSlugs) => {
   return slug;
 };
 
-const renderMarkdown = (markdown) => {
+const renderMarkdown = (markdown, imageSizes = new Map()) => {
   const headings = [];
   const usedSlugs = new Set();
+  let imageCount = 0;
 
   const marked = new Marked({
     renderer: {
+      image({ href, title, text }) {
+        const size = imageSizes.get(href);
+        const isCover = imageCount === 0;
+        imageCount += 1;
+
+        const attrs = [
+          `src="${escapeHtml(href)}"`,
+          `alt="${escapeHtml(text ?? "")}"`,
+        ];
+
+        if (title) attrs.push(`title="${escapeHtml(title)}"`);
+        if (size) attrs.push(`width="${size.width}"`, `height="${size.height}"`);
+        if (isCover) attrs.push('fetchpriority="high"');
+        else attrs.push('loading="lazy"');
+        attrs.push('decoding="async"');
+
+        return `<img ${attrs.join(" ")}>`;
+      },
       heading({ tokens, depth, text }) {
         const body = this.parser.parseInline(tokens);
 
@@ -245,7 +358,8 @@ const collectPages = async () => {
 
   const pages = await Promise.all(files.map(async ({ area, name }) => {
     const markdown = await readFile(path.join(CONTENT_DIR, area, name), "utf8");
-    const { html, headings } = renderMarkdown(markdown);
+    const imageSizes = await collectImageSizes(markdown, area);
+    const { html, headings } = renderMarkdown(markdown, imageSizes);
     return {
       area,
       name,
