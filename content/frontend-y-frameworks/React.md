@@ -264,7 +264,7 @@ React por sí solo no incluye todo lo necesario para un proyecto completo. Estas
 
 ### 1. Inicializar proyecto:
 
-```bash
+```bash copy
 npm create vite@latest my-app
 cd my-app
 npm install
@@ -287,7 +287,7 @@ src/
 
 ### 3. Componente básico:
 
-```bash
+```bash copy
 function Saludo({ nombre }) {
   return <h1>Hola, {nombre} 👋</h1>;
 }
@@ -297,7 +297,7 @@ export default Saludo;
 
 ### 4. Uso en la app:
 
-```bash
+```bash copy
 import Saludo from './components/Saludo';
 
 function App() {
@@ -319,7 +319,7 @@ Estos fragmentos son patrones comunes que usarás frecuentemente en React.
 
 ### 1. Componente funcional básico
 
-```jsx
+```jsx copy
 function Saludo() {
   return <h1>¡Hola React! 👋</h1>;
 }
@@ -329,7 +329,7 @@ export default Saludo;
 
 ### 2. Componente con Props
 
-```jsx
+```jsx copy
 function Saludo({ nombre }) {
   return <h1>Hola, {nombre}</h1>;
 }
@@ -342,7 +342,7 @@ export default Saludo;
 
 ### 3. Hook `useState` - Manejo de estado
 
-```jsx
+```jsx copy
 import { useState } from "react";
 
 function Contador() {
@@ -359,7 +359,7 @@ function Contador() {
 
 ### 4. Hook `useEffect` - Ciclo de vida
 
-```jsx
+```jsx copy
 import { useEffect } from "react";
 
 function App() {
@@ -373,7 +373,7 @@ function App() {
 
 ### 5. Evento en JSX
 
-```jsx
+```jsx copy
 function Boton() {
   const handleClick = () => alert("¡Clic!");
 
@@ -383,7 +383,7 @@ function Boton() {
 
 ### 6. Listado con `.map()`
 
-```jsx
+```jsx copy
 const frutas = ["🍎", "🍌", "🍊"];
 
 function ListaFrutas() {
@@ -399,7 +399,7 @@ function ListaFrutas() {
 
 ### 7. Renderizado condicional
 
-```jsx
+```jsx copy
 function Mensaje({ logueado }) {
   return (
     <div>
@@ -413,7 +413,7 @@ function Mensaje({ logueado }) {
 
 ### 8. Uso básico de Context API
 
-```jsx
+```jsx copy
 import { createContext, useContext } from "react";
 
 const TemaContext = createContext("light");
@@ -434,7 +434,7 @@ function App() {
 
 ### 9. Fetch de datos con `useEffect`
 
-```jsx
+```jsx copy
 import { useState, useEffect } from "react";
 
 function Usuarios() {
@@ -458,7 +458,7 @@ function Usuarios() {
 
 ### 10. React Router básico
 
-```jsx
+```jsx copy
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 
 function App() {
@@ -482,7 +482,7 @@ function App() {
 
 ### Referencia rápida de comandos
 
-```bash
+```bash copy
 ## Crear proyecto con Vite
 npm create vite@latest my-app
 
@@ -508,7 +508,7 @@ npx tailwindcss init -p
 
 ### Inicialización y ejecución
 
-```bash
+```bash copy
 ## Crear nuevo proyecto con Vite
 npm create vite@latest my-app
 
@@ -527,7 +527,7 @@ npm run build
 
 ### Instalación de librerías comunes
 
-```bash
+```bash copy
 ## React Router (rutas)
 npm install react-router-dom
 
@@ -544,7 +544,7 @@ npm install axios
 
 ### JSX básico
 
-```jsx
+```jsx copy
 // Variables dentro de JSX
 <h1>Hola {nombre} 👋</h1>;
 
@@ -557,7 +557,7 @@ npm install axios
 
 ### Comandos Git para React
 
-```bash
+```bash copy
 ## Inicializar repositorio
 git init
 
@@ -586,7 +586,7 @@ git push -u origin main
 - Requiere el método `render()` para devolver JSX.
 - Antes de Hooks, eran necesarios para manejar _state_ y ciclo de vida.
 
-```jsx
+```jsx copy
 class MiComponente extends React.Component {
   render() {
     return <h1>Hola desde clase</h1>;
@@ -600,7 +600,7 @@ class MiComponente extends React.Component {
 - Con los Hooks puede manejar estado y efectos secundarios.
 - Más simple y recomendado hoy en día.
 
-```jsx
+```jsx copy
 function MiComponente() {
   return <h1>Hola desde funcional</h1>;
 }
@@ -631,7 +631,7 @@ El **Virtual DOM** es una copia ligera en memoria del DOM real.
 - Un componente **no debe modificar sus props** directamente.
 - Esto mantiene un flujo de datos **unidireccional**.
 
-```jsx
+```jsx copy
 function Saludo({ nombre }) {
   return <h1>Hola, {nombre}</h1>;
 }
@@ -644,7 +644,7 @@ El método `render()`:
 - Genera el **JSX que se mostrará en pantalla**.
 - Solo puede devolver un elemento raíz o un **Fragment**.
 
-```jsx
+```jsx copy
 class App extends React.Component {
   render() {
     return <h1>Hola Mundo</h1>;
@@ -663,7 +663,7 @@ class App extends React.Component {
 
 - manejar contadores, formularios, filtros, etc.
 
-```jsx
+```jsx copy
 import { useState } from "react";
 
 function Contador() {
@@ -697,17 +697,17 @@ Los **Hooks** permiten usar características avanzadas en componentes funcionale
 
 - **useState:**\
   Manejo de estado local.
-  ```jsx
+  ```jsx copy
   const [contador, setContador] = useState(0);
   ```
 - **useEffect:**\
   Ejecutar efectos secundarios como llamadas a APIs.
-  ```jsx
+  ```jsx copy
   useEffect(() => console.log("Montado"), []);
   ```
 - **useContext:**\
   Acceder a datos globales sin _props drilling_.
-  ```jsx
+  ```jsx copy
   const valor = useContext(MiContexto);
   ```
 
@@ -735,7 +735,7 @@ El **Context API** permite **compartir datos globales** sin pasar props manualme
 - Usuario autenticado.
 - Configuración global (ej. idioma).
 
-```jsx
+```jsx copy
 const TemaContext = React.createContext("light");
 
 function App() {
@@ -756,7 +756,7 @@ function App() {
 
 Ejemplo de `useReducer`:
 
-```jsx
+```jsx copy
 function reducer(state, action) {
   switch (action.type) {
     case "increment":
@@ -779,7 +779,7 @@ const [state, dispatch] = useReducer(reducer, { count: 0 });
   - React puede renderizar incorrectamente elementos.
   - Problemas con el estado interno de componentes.
 
-```jsx
+```jsx copy
 {
   items.map((item) => <li key={item.id}>{item.nombre}</li>);
 }
@@ -817,7 +817,7 @@ Actualmente, los Hooks suelen reemplazarlos por su simplicidad.
 
 - Permiten devolver múltiples elementos sin añadir un nodo extra al DOM.
 
-```jsx
+```jsx copy
 return (
   <>
     <h1>Título</h1>

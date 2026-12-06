@@ -133,13 +133,13 @@ mitigarlo al ser computacionalmente costoso.
 - Permite integrar Bcrypt fácilmente en proyectos backend.
 - Se instala con:
 
-```bash
+```bash copy
 npm install bcrypt
 ```
 
 - Ejemplo básico:
 
-```javascript
+```javascript copy
 const bcrypt = require("bcrypt");
 const hash = await bcrypt.hash("miClave123", 10);
 ```
@@ -150,13 +150,13 @@ const hash = await bcrypt.hash("miClave123", 10);
 - Ideal para entornos donde `bcrypt` no compila bien.\
 - Se instala con:
 
-```bash
+```bash copy
 npm install bcryptjs
 ```
 
 - Ejemplo básico:
 
-```javascript
+```javascript copy
 const bcrypt = require("bcryptjs");
 const hash = await bcrypt.hash("miClave123", 10);
 ```
@@ -170,32 +170,32 @@ Fragmentos de código que puedes reutilizar frecuentemente con
 
 ### Importar librería
 
-```javascript
+```javascript copy
 const bcrypt = require("bcrypt");
 ```
 
 ### Generar hash
 
-```javascript
+```javascript copy
 const hash = await bcrypt.hash("miClave123", 10);
 ```
 
 ### Comparar contraseña
 
-```javascript
+```javascript copy
 const isMatch = await bcrypt.compare("miClave123", hash);
 ```
 
 ### Generar salt manualmente
 
-```javascript
+```javascript copy
 const salt = await bcrypt.genSalt(12);
 const hash = await bcrypt.hash("otraClave456", salt);
 ```
 
 ### Verificar coincidencia
 
-```javascript
+```javascript copy
 if (await bcrypt.compare("otraClave456", hash)) {
   console.log("✅ Coinciden");
 } else {
@@ -209,7 +209,7 @@ if (await bcrypt.compare("otraClave456", hash)) {
 
 ### 1. **Generar hash con número de salt rounds**
 
-```javascript
+```javascript copy
 const hash = await bcrypt.hash("password", 10);
 ```
 
@@ -220,7 +220,7 @@ const hash = await bcrypt.hash("password", 10);
 
 ### 2. **Generar salt y luego el hash**
 
-```javascript
+```javascript copy
 const salt = await bcrypt.genSalt(12);
 const hash = await bcrypt.hash("password", salt);
 ```
@@ -230,7 +230,7 @@ const hash = await bcrypt.hash("password", salt);
 
 ### 3. **Comparar contraseña con hash almacenado**
 
-```javascript
+```javascript copy
 const isMatch = await bcrypt.compare("password", hash);
 ```
 
@@ -238,7 +238,7 @@ Devuelve `true` si coinciden, `false` si no.
 
 ### 4. **Versión síncrona (bloqueante, solo si es necesario)**
 
-```javascript
+```javascript copy
 const hash = bcrypt.hashSync("password", 10);
 const isMatch = bcrypt.compareSync("password", hash);
 ```
@@ -279,7 +279,7 @@ protege contra ataques con tablas rainbow.
 
 ### 5. ¿Cómo se genera un hash básico con Bcrypt en Node.js?
 
-```javascript
+```javascript copy
 const bcrypt = require("bcrypt");
 const hash = await bcrypt.hash("password123", 10);
 ```
@@ -290,7 +290,7 @@ const hash = await bcrypt.hash("password123", 10);
 
 ### 6. ¿Cómo se compara una contraseña con su hash en Bcrypt?
 
-```javascript
+```javascript copy
 const isMatch = await bcrypt.compare("password123", hash);
 ```
 

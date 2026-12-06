@@ -27,11 +27,14 @@
   /*? Escala */
   --font-base: system-ui, sans-serif;
   --font-second: Inter, sans-serif;
-  --font-16: 1rem;
-  --font-15: 0.9375rem;
-  --font-18: 1.125rem;
-  --font-24: clamp(1.375rem, 1.3125rem + 0.3125vw, 1.5rem);
-  --font-32: clamp(1.75rem, 1.6875rem + 0.3125vw, 2rem);
+  --font-12: 12px;
+  --font-13: 13px;
+  --font-15: 15px;
+  --font-16: 16px;
+  --font-17: 17px;
+  --font-18: 18px;
+  --font-24: clamp(22px, 21px + 0.3125vw, 24px);
+  --font-32: clamp(28px, 27px + 0.3125vw, 32px);
 
   --radius-s: 12px;
   --radius-m: 18px;
@@ -111,6 +114,7 @@ a {
 h1 {
   margin: 0;
   font-size: var(--font-32);
+  font-weight: 600;
   text-wrap: balance;
   font-family: var(--font-second);
 }
@@ -123,6 +127,7 @@ h2 {
 h2,
 h3 {
   margin: 0;
+  font-weight: 600;
   text-wrap: balance;
   font-family: var(--font-second);
 }
@@ -132,11 +137,8 @@ p {
   text-wrap: pretty;
 }
 
-b,
-strong {
-  font-family: var(--font-second);
-  /* font-weight: 700; */
-  font-weight: 600;
+b {
+  color: red !important;
 }
 
 ul,

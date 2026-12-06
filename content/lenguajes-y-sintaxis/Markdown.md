@@ -193,7 +193,7 @@ Para bloques de código más extensos, utiliza tres backticks y opcionalmente es
 ```
 ````
 
-```
+```copy
 <pre> Texto pre-formateado
   <pre> Pre anidado </pre>
   <pre> Pre anidado </pre>
@@ -204,7 +204,7 @@ Para bloques de código más extensos, utiliza tres backticks y opcionalmente es
 
 La sintaxis es similar a los enlaces, pero con un `!` al inicio y Imagen con título
 
-```
+```copy
 ![Referencia/Texto alternativo](Ruta/Link)
 ![JavaScript](ruta/a/la/imagen.svg)
 ![JavaScript](https://JavaScript-svg.com)

@@ -117,7 +117,7 @@ Permite definir y **validar el tipo de datos** en tiempo de desarrollo.
 
 Ejemplo:
 
-```typescript
+```typescript copy
 let edad: number = 25;
 edad = "veinticinco"; // ❌ Error: no se puede asignar string a number
 ```
@@ -134,7 +134,7 @@ Permiten **definir la forma de objetos** y estructurar mejor el código.
 
 Ejemplo con `interface`:
 
-```typescript
+```typescript copy
 interface Usuario {
   id: number;
   nombre: string;
@@ -159,7 +159,7 @@ TypeScript tiene soporte completo para POO:
 
 Ejemplo:
 
-```typescript
+```typescript copy
 class Animal {
   constructor(public nombre: string) {}
 
@@ -183,7 +183,7 @@ miPerro.hacerSonido();
 TypeScript **no se ejecuta directamente** en el navegador o Node.js.  
 Debe **compilarse a JavaScript** mediante el comando:
 
-```bash
+```bash copy
 tsc archivo.ts
 ```
 
@@ -199,7 +199,7 @@ Esto genera un archivo `.js` listo para ejecutarse.
 
 Para organizar el código en archivos separados y reutilizables:
 
-```typescript
+```typescript copy
 // archivo saludo.ts
 export function saludar(nombre: string): string {
   return `Hola, ${nombre}`;
@@ -223,7 +223,7 @@ Permite ejecutar y gestionar proyectos de TypeScript.
 
 - Descargar en: [https://nodejs.org](https://nodejs.org)
 - Verificar instalación:
-  ```bash
+  ```bash copy
   node -v
   npm -v
   ```
@@ -232,7 +232,7 @@ Permite ejecutar y gestionar proyectos de TypeScript.
 
 El compilador oficial de TypeScript.
 
-```bash
+```bash copy
 npm install -g typescript   # Instalación global
 tsc -v                      # Verificar versión
 tsc index.ts                # Compilar un archivo
@@ -258,7 +258,7 @@ Extensiones recomendadas:
 
 Permite ejecutar archivos TypeScript directamente **sin compilar manualmente**.
 
-```bash
+```bash copy
 npm install -g ts-node    # Instalación
 ts-node app.ts            # Uso
 ```
@@ -269,7 +269,7 @@ Mantienen el código limpio y legible.
 
 Instalación rápida:
 
-```bash
+```bash copy
 npm install eslint prettier -D
 ```
 
@@ -281,7 +281,7 @@ Para control de versiones y colaboración.
 
 Comandos básicos:
 
-```bash
+```bash copy
 git init
 git add .
 git commit -m "Primer commit"
@@ -308,7 +308,7 @@ Ideales para copiar y pegar en proyectos.
 
 ### 1. Declaración de variables con tipos
 
-```typescript
+```typescript copy
 let nombre: string = "Fernando";
 let edad: number = 30;
 let activo: boolean = true;
@@ -316,7 +316,7 @@ let activo: boolean = true;
 
 ### 2. Función con tipado en parámetros y retorno
 
-```typescript
+```typescript copy
 function sumar(a: number, b: number): number {
   return a + b;
 }
@@ -324,7 +324,7 @@ function sumar(a: number, b: number): number {
 
 ### 3. Interface básica para un objeto
 
-```typescript
+```typescript copy
 interface Usuario {
   id: number;
   nombre: string;
@@ -340,7 +340,7 @@ const user: Usuario = {
 
 ### 4. Clase con constructor y método
 
-```typescript
+```typescript copy
 class Persona {
   constructor(
     public nombre: string,
@@ -358,7 +358,7 @@ persona.saludar();
 
 ### 5. Uso de `enum`
 
-```typescript
+```typescript copy
 enum EstadoPedido {
   Pendiente,
   EnProceso,
@@ -370,7 +370,7 @@ let estado: EstadoPedido = EstadoPedido.Pendiente;
 
 ### 6. Tipos genéricos
 
-```typescript
+```typescript copy
 function identidad<T>(valor: T): T {
   return valor;
 }
@@ -381,7 +381,7 @@ console.log(identidad<number>(123));
 
 ### 7. Promesa tipada
 
-```typescript
+```typescript copy
 function obtenerDatos(): Promise<string> {
   return new Promise((resolve) => {
     setTimeout(() => resolve("Datos recibidos"), 1000);
@@ -391,7 +391,7 @@ function obtenerDatos(): Promise<string> {
 
 ### 8. Import y export
 
-```typescript
+```typescript copy
 // archivo operaciones.ts
 export function sumar(a: number, b: number): number {
   return a + b;
@@ -412,7 +412,7 @@ Resumen de los **comandos y sintaxis principales** con ejemplos breves.
 
 Crea un archivo de configuración `tsconfig.json`:
 
-```bash
+```bash copy
 tsc --init
 ```
 
@@ -420,19 +420,19 @@ tsc --init
 
 Convierte `.ts` a `.js`:
 
-```bash
+```bash copy
 tsc archivo.ts
 ```
 
 ### 3. Ejecutar código sin compilar (ts-node)
 
-```bash
+```bash copy
 ts-node app.ts
 ```
 
 ### 4. Tipos básicos
 
-```typescript
+```typescript copy
 let texto: string = "Hola";
 let numero: number = 100;
 let esActivo: boolean = false;
@@ -440,7 +440,7 @@ let esActivo: boolean = false;
 
 ### 5. Tipo `any` (evitar en lo posible)
 
-```typescript
+```typescript copy
 let variable: any = "Puede ser cualquier cosa";
 variable = 42;
 ```
@@ -449,7 +449,7 @@ variable = 42;
 
 Permite más de un tipo en una variable.
 
-```typescript
+```typescript copy
 let id: string | number;
 id = "abc";
 id = 123;
@@ -457,7 +457,7 @@ id = 123;
 
 ### 7. Tipado en funciones
 
-```typescript
+```typescript copy
 function multiplicar(a: number, b: number): number {
   return a * b;
 }
@@ -465,7 +465,7 @@ function multiplicar(a: number, b: number): number {
 
 ### 8. Parámetros opcionales
 
-```typescript
+```typescript copy
 function saludar(nombre?: string) {
   console.log(`Hola ${nombre || "desconocido"}`);
 }
@@ -473,7 +473,7 @@ function saludar(nombre?: string) {
 
 ### 9. Interfaces
 
-```typescript
+```typescript copy
 interface Producto {
   id: number;
   nombre: string;
@@ -485,7 +485,7 @@ const item: Producto = { id: 1, nombre: "Laptop", precio: 1500 };
 
 ### 10. Uso de `readonly` y `optional (?)`
 
-```typescript
+```typescript copy
 interface Config {
   readonly version: string;
   descripcion?: string;
@@ -497,7 +497,7 @@ const conf: Config = { version: "1.0.0" };
 
 ### 11. Genéricos
 
-```typescript
+```typescript copy
 function identidad<T>(valor: T): T {
   return valor;
 }
@@ -505,7 +505,7 @@ function identidad<T>(valor: T): T {
 
 ### 12. Modificadores de clase
 
-```typescript
+```typescript copy
 class Vehiculo {
   public marca: string;
   private motor: string;
@@ -521,20 +521,20 @@ class Vehiculo {
 
 ### 13. Compilar y vigilar cambios en tiempo real
 
-```bash
+```bash copy
 tsc --watch
 ```
 
 ### 14. Instalar dependencias en proyecto
 
-```bash
+```bash copy
 npm install typescript -D
 npm install ts-node -D
 ```
 
 ### 15. Ejecutar proyecto con nodemon y ts-node
 
-```bash
+```bash copy
 npx nodemon --exec ts-node src/index.ts
 ```
 
@@ -566,7 +566,7 @@ La diferencia principal es que TypeScript permite detectar errores en tiempo de 
 | `let numeroGrande:` |    `bigint =` | `9007199254740991n;` |
 | `let id:`           |    `symbol =` | `Symbol("id");`      |
 
-```bash
+```bash copy
 let nombre: string = "Fernando";                 # string
 let edad: number = 30;                           # number
 let activo: boolean = true;                      # boolean
@@ -585,7 +585,7 @@ let id: symbol = Symbol("id");                   # symbol
 
 **Ejemplo:**
 
-```typescript
+```typescript copy
 interface Usuario {
   id: number;
   nombre: string;
@@ -598,7 +598,7 @@ type Resultado = "success" | "error";
 
 - **Union Types (`|`):** Permite **uno u otro tipo**.
 
-```typescript
+```typescript copy
 let id: number | string;
 id = 10;
 id = "ABC123";
@@ -606,7 +606,7 @@ id = "ABC123";
 
 - **Intersection Types (`&`):** Combina múltiples tipos en uno solo.
 
-```typescript
+```typescript copy
 interface Persona {
   nombre: string;
 }
@@ -620,7 +620,7 @@ const trabajador: PersonaEmpleado = { nombre: "Ana", salario: 5000 };
 
 **5. Tipar función con objeto como parámetro y valor de retorno**
 
-```typescript
+```typescript copy
 function calcularTotal(producto: { precio: number; cantidad: number }): number {
   return producto.precio * producto.cantidad;
 }
@@ -636,7 +636,7 @@ const total = calcularTotal({ precio: 10, cantidad: 2 }); // 20
 
 Los **Generics** permiten escribir código reutilizable y flexible, indicando el tipo como parámetro.
 
-```typescript
+```typescript copy
 function encontrarElemento<T>(
   arr: T[],
   predicado: (item: T) => boolean,
@@ -655,7 +655,7 @@ const resultado = encontrarElemento(numeros, (num) => num > 2); // 3
 **Ejemplo con `Partial`:**  
 Hace que todas las propiedades de un tipo sean opcionales.
 
-```typescript
+```typescript copy
 interface Usuario {
   id: number;
   nombre: string;
@@ -674,7 +674,7 @@ actualizarUsuario(1, { nombre: "Carlos" });
 Habilitar `noImplicitAny` en `tsconfig.json` obliga a **definir explícitamente los tipos**.  
 Esto evita que TypeScript asigne automáticamente `any` cuando no se especifica el tipo.
 
-```typescript
+```typescript copy
 // ❌ Sin noImplicitAny, esto sería válido:
 function sumar(a, b) {
   return a + b;
@@ -690,7 +690,7 @@ function sumar(a: number, b: number): number {
 
 **Type Guards** permiten validar el tipo en tiempo de ejecución.
 
-```typescript
+```typescript copy
 interface Perro {
   ladrar: () => void;
 }
@@ -720,7 +720,7 @@ function hacerSonido(animal: Perro | Gato) {
 
 **Ejemplo:**
 
-```typescript
+```typescript copy
 let coordenadas: [number, number] = [10, 20];
 // coordenadas[0] = "hola"; ❌ Error
 
@@ -740,7 +740,7 @@ Los **Decorators** añaden metadatos o modifican el comportamiento de clases y e
 
 - **Clase:**
 
-```typescript
+```typescript copy
 function Log(clase: Function) {
   console.log(`Clase creada: ${clase.name}`);
 }
@@ -751,7 +751,7 @@ class Persona {}
 
 - **Método:**
 
-```typescript
+```typescript copy
 function MedirTiempo(
   target: any,
   propertyKey: string,
@@ -778,7 +778,7 @@ class Calculadora {
 
 Permiten **definir tipos según una condición**.
 
-```typescript
+```typescript copy
 type EsString<T> = T extends string ? "Es texto" : "No es texto";
 
 type Caso1 = EsString<string>; // "Es texto"
@@ -791,7 +791,7 @@ Esto ayuda a **crear tipos dinámicos y reutilizables**.
 
 El tipo `never` se utiliza en funciones que **nunca retornan un valor**, como errores o loops infinitos.
 
-```typescript
+```typescript copy
 function lanzarError(mensaje: string): never {
   throw new Error(mensaje);
 }
@@ -819,7 +819,7 @@ Se usa para indicar que la función no tiene un punto de retorno.
 
 Usar **discriminated unions** para garantizar que todos los casos sean manejados.
 
-```typescript
+```typescript copy
 type RespuestaAPI =
   | { type: "usuario"; data: { id: number; nombre: string } }
   | { type: "producto"; data: { id: number; precio: number } };

@@ -136,7 +136,7 @@ aplicar buenas prácticas como separación de responsabilidades o modularidad.
 
 Fragmentos de código comunes en CI-DC:
 
-```javascript
+```javascript copy
 // Imprimir en consola
 console.log("Hola CI-DC!");
 
@@ -150,7 +150,7 @@ const numeros = [1, 2, 3];
 numeros.forEach((n) => console.log(n));
 ```
 
-```python
+```python copy
 # Imprimir en pantalla
 print("Hola CI-DC!")
 
@@ -170,58 +170,58 @@ for n in numeros:
 
 ### Impresión de salida:
 
-```javascript
+```javascript copy
 console.log("Texto");
 ```
 
-```python
+```python copy
 print("Texto")
 ```
 
 ### Declaración de variables:
 
-```javascript
+```javascript copy
 let x = 10; // Variable mutable
 const y = 20; // Constante
 ```
 
-```python
+```python copy
 x = 10  # Python no distingue entre let/const
 ```
 
 ### Estructuras de control:
 
-```javascript
+```javascript copy
 if (x > 5) {
   console.log("Mayor que 5");
 }
 ```
 
-```python
+```python copy
 if x > 5:
     print("Mayor que 5")
 ```
 
 ### Bucles básicos:
 
-```javascript
+```javascript copy
 for (let i = 0; i < 5; i++) {
   console.log(i);
 }
 ```
 
-```python
+```python copy
 for i in range(5):
     print(i)
 ```
 
 ### Funciones rápidas:
 
-```javascript
+```javascript copy
 const cuadrado = (n) => n * n;
 ```
 
-```python
+```python copy
 cuadrado = lambda n: n * n
 ```
 
@@ -324,13 +324,13 @@ Usando gestores de paquetes integrados (ej. `pip` en Python o `npm` en JavaScrip
 
 En **JavaScript:**
 
-```javascript
+```javascript copy
 console.log("Hola CI-DC");
 ```
 
 En **Python:**
 
-```python
+```python copy
 print("Hola CI-DC")
 ```
 

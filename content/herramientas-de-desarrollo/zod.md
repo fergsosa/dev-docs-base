@@ -141,7 +141,7 @@ Mejora la experiencia de autocompletado y resaltado de errores.
 
 Fragmentos de código comunes que se usan con frecuencia en Zod:
 
-```bash
+```bash copy
 import { z } from "zod";
 
 const nombre = z.string();                    # String básico
@@ -168,7 +168,7 @@ usuario.parse({                               # Validación de datos
 
 Lista de los métodos y funciones clave, con ejemplos cortos:
 
-```bash
+```bash copy
 
 z.string().min(3).max(20);              # string: String entre 3 y 20 caracteres
 z.number().int().positive();            # number: Número entero positivo
@@ -206,7 +206,7 @@ Zod es una librería de validación de datos para TypeScript y JavaScript que pe
 
 **2. ¿Cómo se define un esquema básico de un string obligatorio?**
 
-```ts
+```ts copy
 const nombre = z.string();
 ```
 
@@ -223,7 +223,7 @@ Permite inferir automáticamente el tipo TypeScript a partir de un esquema Zod, 
 
 **5. ¿Cómo se define un objeto con campos obligatorios y opcionales?**
 
-```ts
+```ts copy
 const usuario = z.object({
   nombre: z.string(),
   edad: z.number().optional(),
@@ -236,7 +236,7 @@ const usuario = z.object({
 
 **6. ¿Cómo se valida un array de strings no vacío?**
 
-```ts
+```ts copy
 const tags = z.array(z.string()).nonempty();
 ```
 
@@ -249,7 +249,7 @@ Se pueden combinar si se desea aceptar ambos.
 
 **8. ¿Cómo combinar esquemas usando `z.union()` y `z.intersection()`?**
 
-```ts
+```ts copy
 const esquemaUnion = z.union([z.string(), z.number()]);
 const esquemaInterseccion = z.intersection(
   z.object({ a: z.string() }),
@@ -261,7 +261,7 @@ const esquemaInterseccion = z.intersection(
 
 Permiten agregar validaciones personalizadas a un esquema, por ejemplo:
 
-```ts
+```ts copy
 z.string().refine((val) => val.length > 5, {
   message: "Mínimo 6 caracteres",
 });
@@ -269,7 +269,7 @@ z.string().refine((val) => val.length > 5, {
 
 **10. ¿Cómo extender un esquema existente?**
 
-```ts
+```ts copy
 const usuarioExtendido = usuario.extend({ email: z.string().email() });
 ```
 
@@ -279,7 +279,7 @@ const usuarioExtendido = usuario.extend({ email: z.string().email() });
 
 **11. ¿Cómo validar tipos literales o enums con Zod?**
 
-```ts
+```ts copy
 const rol = z.enum(["admin", "user", "guest"]);
 ```
 
@@ -289,7 +289,7 @@ Integración nativa con TypeScript, tipado automático, API declarativa y menos 
 
 **13. ¿Cómo se valida datos dinámicos o dependientes de otros campos?**
 
-```ts
+```ts copy
 z.object({ start: z.date(), end: z.date() }).refine(
   (data) => data.end > data.start,
   { message: "End debe ser mayor que Start" },

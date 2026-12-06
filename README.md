@@ -32,6 +32,8 @@ Convenciones:
 - Enlaces y assets siempre relativos a la página.
 - Bloques de código: si el fence lleva la palabra `copy` en el info string (por ejemplo
   `js copy`), se muestra una barra con el lenguaje y un botón para copiar el bloque.
+- Usar `copy` en bloques reutilizables (código, comandos, configuración, plantillas); no en
+  salidas, árboles de carpetas ni pseudocódigo.
 
 El slug de la URL es el nombre del archivo sin el prefijo numérico, en minúsculas y con
 guiones. `content/index.md` se publica como `dist/index.html`.

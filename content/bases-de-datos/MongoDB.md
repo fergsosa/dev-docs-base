@@ -130,7 +130,7 @@ Antes de trabajar con MongoDB, es importante entender los siguientes conceptos:
 - Se almacenan en formato **BSON** (Binary JSON).
 - Similar a un objeto en JavaScript.
 
-```json
+```json copy
 {
   "nombre": "Fernando",
   "edad": 28,
@@ -162,7 +162,7 @@ Antes de trabajar con MongoDB, es importante entender los siguientes conceptos:
 - Identificador único para cada documento.
 - Se genera automáticamente al insertar un documento.
 
-```json
+```json copy
 {
   "_id": "651c5f4b8d0f5e9d12345678",
   "nombre": "Producto 1",
@@ -188,7 +188,7 @@ Operaciones esenciales que se realizan en una base de datos:
 
 > Ejemplo: indexar el campo `email` en una colección de usuarios.
 
-```js
+```js copy
 db.usuarios.createIndex({ email: 1 });
 ```
 
@@ -199,7 +199,7 @@ db.usuarios.createIndex({ email: 1 });
 
 Ejemplo básico: contar usuarios por país.
 
-```js
+```js copy
 db.usuarios.aggregate([
   { $group: { _id: "$pais", totalUsuarios: { $sum: 1 } } },
 ]);
@@ -261,7 +261,7 @@ Librería para interactuar con MongoDB en proyectos de **Node.js**.
 - Validación automática.
 - Simplificación en consultas y operaciones complejas.
 
-```bash
+```bash copy
 npm install mongoose
 ```
 
@@ -278,7 +278,7 @@ MongoDB se integra perfectamente con **Node.js** y **Express** para construir AP
 
 > Paquete oficial de MongoDB para Node.js:
 
-```bash
+```bash copy
 npm install mongodb
 ```
 
@@ -286,7 +286,7 @@ npm install mongodb
 
 - Permite levantar un contenedor de MongoDB en segundos para desarrollo o pruebas.
 
-```bash
+```bash copy
 docker run -d -p 27017:27017 --name my-mongo mongo
 ```
 
@@ -319,7 +319,7 @@ Fragmentos de código para tareas comunes en **Node.js** con MongoDB.
 
 ### 1. Conexión básica con Mongoose
 
-```js
+```js copy
 import mongoose from "mongoose";
 
 mongoose
@@ -330,7 +330,7 @@ mongoose
 
 ### 2. Definir un modelo
 
-```js
+```js copy
 const usuarioSchema = new mongoose.Schema({
   nombre: String,
   email: { type: String, required: true },
@@ -342,7 +342,7 @@ const Usuario = mongoose.model("Usuario", usuarioSchema);
 
 ### 3. Crear un documento
 
-```js
+```js copy
 const nuevoUsuario = new Usuario({
   nombre: "Ana",
   email: "ana@example.com",
@@ -353,26 +353,26 @@ await nuevoUsuario.save();
 
 ### 4. Consultar documentos
 
-```js
+```js copy
 const usuarios = await Usuario.find(); // Todos los usuarios
 const ana = await Usuario.findOne({ nombre: "Ana" }); // Un usuario específico
 ```
 
 ### 5. Actualizar un documento
 
-```js
+```js copy
 await Usuario.updateOne({ nombre: "Ana" }, { edad: 26 });
 ```
 
 ### 6. Eliminar un documento
 
-```js
+```js copy
 await Usuario.deleteOne({ nombre: "Ana" });
 ```
 
 ### 7. Conexión nativa sin Mongoose
 
-```js
+```js copy
 import { MongoClient } from "mongodb";
 
 const cliente = new MongoClient("mongodb://localhost:27017");
@@ -392,37 +392,37 @@ Comandos básicos para trabajar desde **mongosh** o la terminal.
 
 ### 1. Conectarse a MongoDB
 
-```bash
+```bash copy
 mongosh
 ```
 
 > Si está en otro host/puerto:
 
-```bash
+```bash copy
 mongosh "mongodb://localhost:27017"
 ```
 
 ### 2. Mostrar bases de datos
 
-```bash
+```bash copy
 show dbs
 ```
 
 ### 3. Crear o usar una base de datos
 
-```bash
+```bash copy
 use mi_base
 ```
 
 ### 4. Mostrar colecciones
 
-```bash
+```bash copy
 show collections
 ```
 
 ### 5. Insertar documentos
 
-```js
+```js copy
 db.usuarios.insertOne({ nombre: "Ana", edad: 25 });
 db.usuarios.insertMany([
   { nombre: "Luis", edad: 30 },
@@ -432,7 +432,7 @@ db.usuarios.insertMany([
 
 ### 6. Consultar documentos
 
-```js
+```js copy
 db.usuarios.find(); // Todos
 db.usuarios.find({ edad: { $gt: 25 } }); // Condición
 db.usuarios.findOne({ nombre: "Ana" }); // Solo uno
@@ -440,7 +440,7 @@ db.usuarios.findOne({ nombre: "Ana" }); // Solo uno
 
 ### 7. Actualizar documentos
 
-```js
+```js copy
 db.usuarios.updateOne({ nombre: "Ana" }, { $set: { edad: 26 } });
 
 db.usuarios.updateMany({ edad: { $lt: 18 } }, { $set: { estado: "menor" } });
@@ -448,20 +448,20 @@ db.usuarios.updateMany({ edad: { $lt: 18 } }, { $set: { estado: "menor" } });
 
 ### 8. Eliminar documentos
 
-```js
+```js copy
 db.usuarios.deleteOne({ nombre: "Ana" });
 db.usuarios.deleteMany({ edad: { $lt: 18 } });
 ```
 
 ### 9. Crear índice
 
-```js
+```js copy
 db.usuarios.createIndex({ email: 1 });
 ```
 
 ### 10. Contar documentos
 
-```js
+```js copy
 db.usuarios.countDocuments();
 ```
 
@@ -469,7 +469,7 @@ db.usuarios.countDocuments();
 
 Contar usuarios por país:
 
-```js
+```js copy
 db.usuarios.aggregate([{ $group: { _id: "$pais", total: { $sum: 1 } } }]);
 ```
 
@@ -477,13 +477,13 @@ db.usuarios.aggregate([{ $group: { _id: "$pais", total: { $sum: 1 } } }]);
 
 Exportar colección:
 
-```bash
+```bash copy
 mongoexport --db mi_base --collection usuarios --out usuarios.json
 ```
 
 Importar colección:
 
-```bash
+```bash copy
 mongoimport --db mi_base --collection usuarios --file usuarios.json
 ```
 
@@ -517,7 +517,7 @@ mongoimport --db mi_base --collection usuarios --file usuarios.json
 
 **Ejemplo de documento:**
 
-```json
+```json copy
 {
   "nombre": "Ana",
   "edad": 25,
@@ -567,7 +567,7 @@ Esto asegura **unicidad global** sin necesidad de un servidor central.
 
 **5. Crear un índice**
 
-```js
+```js copy
 db.usuarios.createIndex({ email: 1 });
 ```
 
@@ -601,7 +601,7 @@ db.usuarios.createIndex({ email: 1 });
 
 **Ejemplo:**
 
-```json
+```json copy
 {
   "nombre": "Ana",
   "direccion": {
@@ -618,7 +618,7 @@ db.usuarios.createIndex({ email: 1 });
 
 **Ejemplo:**
 
-```json
+```json copy
 {
   "nombre": "Ana",
   "direccionId": ObjectId("64f83d2a8d9b4e7cbb123456")
@@ -670,7 +670,7 @@ Grupo de servidores que mantienen **copias sincronizadas** de los datos.
 
 **11. Join entre colecciones con $lookup**
 
-```js
+```js copy
 db.pedidos.aggregate([
   {
     $lookup: {
@@ -703,7 +703,7 @@ db.pedidos.aggregate([
 
 **Ejemplo básico:**
 
-```js
+```js copy
 const session = client.startSession();
 session.startTransaction();
 
@@ -727,11 +727,11 @@ try {
 **Estrategia:**
 
 1. _Crear un índice en el campo `fecha`:_
-   ```js
+   ```js copy
    db.posts.createIndex({ fecha: -1 });
    ```
 2. _Consulta optimizada:_
-   ```js
+   ```js copy
    db.posts.find().sort({ fecha: -1 }).limit(10);
    ```
 
@@ -741,7 +741,7 @@ Esto evita un **full collection scan** y utiliza el índice directamente.
 
 **Colección `usuarios`:**
 
-```json
+```json copy
 {
   "_id": ObjectId("..."),
   "nombre": "Ana",
@@ -751,7 +751,7 @@ Esto evita un **full collection scan** y utiliza el índice directamente.
 
 **Colección `posts`:**
 
-```json
+```json copy
 {
   "_id": ObjectId("..."),
   "usuarioId": ObjectId("..."),

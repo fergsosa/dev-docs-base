@@ -281,7 +281,7 @@ app.listen(PORT, () => {
 
 ### Lectura y escritura de archivos
 
-```js
+```js copy
 const fs = require("fs");
 
 // Leer archivo
@@ -299,7 +299,7 @@ fs.writeFile("archivo.txt", "Contenido nuevo", (err) => {
 
 ### Conexión a MongoDB con Mongoose
 
-```js
+```js copy
 const mongoose = require("mongoose");
 
 mongoose
@@ -315,7 +315,7 @@ mongoose
 
 ### Control de versiones de Node
 
-```bash
+```bash copy
 nvm                           # controlador de version de Node.js
 nvm install <v nroVersion>    # instala la version elegida
 nvm list                      # muestra la versiones instaladas
@@ -326,7 +326,7 @@ nvm alias default node        # usa la ultima version instalada
 
 ### Comandos Básicos
 
-```bash
+```bash copy
 node nomArch            # Ejecuta archivos JavaScript con Node.js.
 node -V                 # Muestra la versión actual de Node.js instalada.
 node --inspect nomArch  # Inicia la depuración de un archivo JavaScript.
@@ -336,7 +336,7 @@ comandos                # [ break, clear, editor, exit, help, load, sav ]
 
 ### Comandos de NPM (Node Package Manager)
 
-```bash
+```bash copy
 npm init                            # Crea un nuevo archivo package.json interactivo en el directorio actual.
 npm i/install                       # Instala todas las dependencias listadas en package.json.
 npm i/install <package>             # Instala un paquete específico y lo añade a package.json como DEPENDENCIA.
@@ -352,19 +352,19 @@ npm cache clean --forc              # Limpia la caché de npm.
 
 ### Paquete server
 
-```bash
+```bash copy
 npm -i --g serve   # Es como live-server para Node.js
 ```
 
 ### Comandos de NPX
 
-```bash
+```bash copy
 npx <command>   # Ejecuta comandos npm sin necesidad de instalarlos globalmente.
 ```
 
 ### Comandos de Control de Versiones
 
-```bash
+```bash copy
 nvm install 14.17.0   # instalar la versión n°
 nvm use 14.17.0       # usar la versión n°
 ```
@@ -382,7 +382,7 @@ En lugar de esperar la finalización de una tarea, Node.js utiliza **callbacks**
 
 **Ejemplo:**
 
-```js
+```js copy
 const fs = require("fs");
 fs.readFile("archivo.txt", "utf8", (err, data) => {
   if (err) throw err;
@@ -407,7 +407,7 @@ Leyendo archivo...
 - Se utiliza en versiones antiguas de Node.js.
 - No requiere configuración especial.
 
-```js
+```js copy
 const express = require("express");
 ```
 
@@ -417,7 +417,7 @@ const express = require("express");
 - Puede ser cargado de forma **asincrónica**.
 - Necesita `"type": "module"` en `package.json` o usar `.mjs`.
 
-```js
+```js copy
 import express from "express";
 ```
 
@@ -464,20 +464,20 @@ Permite que Node.js maneje múltiples operaciones concurrentes sin usar múltipl
 
 - **fs (File System):** Manipulación de archivos.
 
-  ```js
+  ```js copy
   const fs = require("fs");
   fs.readFileSync("archivo.txt", "utf8");
   ```
 
 - **http:** Crear servidores web.
 
-  ```js
+  ```js copy
   const http = require("http");
   http.createServer((req, res) => res.end("Hola mundo")).listen(3000);
   ```
 
 - **path:** Manejo de rutas de archivos y directorios.
-  ```js
+  ```js copy
   const path = require("path");
   console.log(path.join(__dirname, "archivo.txt"));
   ```
@@ -490,7 +490,7 @@ Permite que Node.js maneje múltiples operaciones concurrentes sin usar múltipl
 
 **Ejemplo:**
 
-```js
+```js copy
 const EventEmitter = require("events");
 const emisor = new EventEmitter();
 
@@ -510,7 +510,7 @@ emisor.emit("saludo", "Fernando");
 
 **Ejemplo asincrónico: Consulta a base de datos**
 
-```js
+```js copy
 db.query("SELECT * FROM usuarios", (err, data) => {
   console.log("Datos obtenidos");
 });
@@ -538,7 +538,7 @@ Se usan para manejar **grandes cantidades de datos**, como archivos o videos.
 
 **Ejemplo: Leer archivo línea por línea**
 
-```js
+```js copy
 const fs = require("fs");
 const stream = fs.createReadStream("archivo.txt", "utf8");
 stream.on("data", (chunk) => console.log(chunk));
@@ -547,12 +547,12 @@ stream.on("data", (chunk) => console.log(chunk));
 **9. Flujo de creación de una API REST sencilla con Express.**
 
 1. Instalar dependencias:
-   ```bash
+   ```bash copy
    npm install express
    ```
 2. Crear servidor y definir rutas:
 
-   ```js
+   ```js copy
    const express = require("express");
    const app = express();
    app.use(express.json());
@@ -565,7 +565,7 @@ stream.on("data", (chunk) => console.log(chunk));
    ```
 
 3. Probar con Postman o cURL:
-   ```bash
+   ```bash copy
    curl http://localhost:3000/api/usuarios
    ```
 
@@ -575,7 +575,7 @@ Son funciones que se ejecutan **antes de llegar a la ruta final**, ideales para 
 
 **Ejemplo: Middleware de validación**
 
-```js
+```js copy
 const validarNombre = (req, res, next) => {
   if (!req.body.nombre) return res.status(400).send("Falta el nombre");
   next();
@@ -598,7 +598,7 @@ Node.js usa **V8 Garbage Collector** para liberar memoria no utilizada.
 
 **Ejemplo de fuga:**
 
-```js
+```js copy
 let datos = [];
 setInterval(() => {
   datos.push(new Array(1000000).fill("x")); // No se libera
@@ -616,7 +616,7 @@ setInterval(() => {
 
 **13. Implementar clustering para múltiples núcleos.**
 
-```js
+```js copy
 const cluster = require("cluster");
 const http = require("http");
 const numCPUs = require("os").cpus().length;
@@ -634,7 +634,7 @@ if (cluster.isPrimary) {
 - Procesar en **chunks**.
 - Emplear **workers** para tareas pesadas.
 
-```js
+```js copy
 const fs = require("fs");
 const readStream = fs.createReadStream("archivo_grande.txt");
 readStream.pipe(fs.createWriteStream("nuevo_archivo.txt"));
@@ -646,7 +646,7 @@ Ideal para **chats**, **notificaciones en vivo**, **juegos multijugador**.
 
 **Configuración básica:**
 
-```js
+```js copy
 const { Server } = require("socket.io");
 const io = new Server(3000);
 
@@ -658,7 +658,7 @@ io.on("connection", (socket) => {
 
 **Cliente:**
 
-```js
+```js copy
 const socket = io("http://localhost:3000");
 socket.on("mensaje", (msg) => console.log(msg));
 socket.emit("mensaje", "Hola!");

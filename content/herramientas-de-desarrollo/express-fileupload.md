@@ -172,7 +172,7 @@ Fragmentos comunes para trabajar con **express-fileupload**:
 
 ### Configuración básica
 
-```javascript
+```javascript copy
 const express = require("express");
 const fileUpload = require("express-fileupload");
 const app = express();
@@ -182,7 +182,7 @@ app.use(fileUpload());
 
 ### Subir un archivo
 
-```javascript
+```javascript copy
 app.post("/upload", (req, res) => {
   if (!req.files) return res.status(400).send("No se subió ningún archivo");
 
@@ -196,7 +196,7 @@ app.post("/upload", (req, res) => {
 
 ### Validar tamaño máximo (ejemplo: 5MB)
 
-```javascript
+```javascript copy
 app.use(
   fileUpload({
     limits: { fileSize: 5 * 1024 * 1024 },
@@ -207,7 +207,7 @@ app.use(
 
 ### Subida múltiple de archivos
 
-```javascript
+```javascript copy
 app.post("/multiple", (req, res) => {
   if (!req.files) return res.status(400).send("No se subieron archivos");
 
@@ -223,38 +223,38 @@ app.post("/multiple", (req, res) => {
 
 ### 1. Acceder a archivos
 
-```javascript
+```javascript copy
 req.files; // Objeto con todos los archivos subidos
 req.files.file; // Un archivo en particular
 ```
 
 ### 2. Mover archivo al servidor
 
-```javascript
+```javascript copy
 req.files.file.mv("./uploads/nuevoNombre.png");
 ```
 
 ### 3. Configurar límites
 
-```javascript
+```javascript copy
 fileUpload({ limits: { fileSize: 10 * 1024 * 1024 } }); // 10 MB
 ```
 
 ### 4. Abortar si excede límite
 
-```javascript
+```javascript copy
 fileUpload({ abortOnLimit: true });
 ```
 
 ### 5. Crear carpetas automáticamente
 
-```javascript
+```javascript copy
 fileUpload({ createParentPath: true });
 ```
 
 ### 6. Archivos múltiples
 
-```javascript
+```javascript copy
 Array.isArray(req.files.files); // true si son múltiples
 ```
 
@@ -279,13 +279,13 @@ aplicaciones web y APIs.
 
 Se instala con el comando:
 
-```bash
+```bash copy
 npm install express-fileupload
 ```
 
 **3. ¿Cómo se integra express-fileupload en una aplicación de Express?**
 
-```javascript
+```javascript copy
 const express = require("express");
 const fileUpload = require("express-fileupload");
 const app = express();
@@ -302,7 +302,7 @@ corresponde al nombre del campo del formulario.
 
 Mediante el método `.mv()`:
 
-```javascript
+```javascript copy
 req.files.file.mv("./uploads/nombre.png");
 ```
 
@@ -314,7 +314,7 @@ req.files.file.mv("./uploads/nombre.png");
 
 `req.files` estará vacío o será `undefined`. Se debe validar con:
 
-```javascript
+```javascript copy
 if (!req.files) return res.status(400).send("No se subió ningún archivo");
 ```
 
@@ -322,7 +322,7 @@ if (!req.files) return res.status(400).send("No se subió ningún archivo");
 
 Usando la opción `limits`:
 
-```javascript
+```javascript copy
 app.use(fileUpload({ limits: { fileSize: 5 * 1024 * 1024 } })); // 5MB
 ```
 
@@ -334,7 +334,7 @@ app.use(fileUpload({ limits: { fileSize: 5 * 1024 * 1024 } })); // 5MB
 
 Los archivos estarán en un array dentro de `req.files`. Ejemplo:
 
-```javascript
+```javascript copy
 if (Array.isArray(req.files.files)) {
   req.files.files.forEach((file) => file.mv("./uploads/" + file.name));
 }
@@ -372,7 +372,7 @@ if (Array.isArray(req.files.files)) {
 
 Con la opción `createParentPath: true`
 
-```javascript
+```javascript copy
 app.use(fileUpload({ createParentPath: true }));
 ```
 

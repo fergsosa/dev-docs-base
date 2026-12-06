@@ -216,7 +216,7 @@ Para optimizar imágenes y reducir el tamaño de los archivos del sitio.
 
 ### 1. Crear un layout base (Nunjucks)
 
-```html
+```html copy
 <!-- _includes/layout.njk -->
 <!DOCTYPE html>
 <html lang="es">
@@ -232,7 +232,7 @@ Para optimizar imágenes y reducir el tamaño de los archivos del sitio.
 
 ### 2. Página usando layout y front matter
 
-```markdown
+```markdown copy
 ---
 title: Mi primera página
 layout: layout.njk
@@ -245,7 +245,7 @@ Este es un ejemplo de contenido en Eleventy.
 
 ### 3. Crear colección de posts
 
-```javascript
+```javascript copy
 // .eleventy.js
 module.exports = function (eleventyConfig) {
   eleventyConfig.addCollection("posts", function (collectionApi) {
@@ -256,7 +256,7 @@ module.exports = function (eleventyConfig) {
 
 ### 4. Insertar un include
 
-```html
+```html copy
 {% include "header.njk" %}
 <h1>Bienvenido</h1>
 {% include "footer.njk" %}
@@ -264,7 +264,7 @@ module.exports = function (eleventyConfig) {
 
 ### 5. Usar un filtro personalizado
 
-```javascript
+```javascript copy
 eleventyConfig.addFilter("upper", function (value) {
   return value.toUpperCase();
 });
@@ -276,34 +276,34 @@ eleventyConfig.addFilter("upper", function (value) {
 
 ### 1. Instalar Eleventy
 
-```bash
+```bash copy
 npm install @11ty/eleventy --save-dev
 ```
 
 ### 2. Crear proyecto y estructura inicial
 
-```bash
+```bash copy
 mkdir mi-proyecto && cd mi-proyecto
 npx @11ty/eleventy --init
 ```
 
 ### 3. Generar sitio localmente
 
-```bash
+```bash copy
 npx eleventy --serve
 # Levanta un servidor local con recarga automática
 ```
 
 ### 4. Generar los archivos estáticos
 
-```bash
+```bash copy
 npx eleventy
 # Crea la carpeta _site con todos los archivos finales
 ```
 
 ### 5. Configuración básica en `.eleventy.js`
 
-```javascript
+```javascript copy
 module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets"); // Copiar archivos estáticos
   return {
@@ -317,13 +317,13 @@ module.exports = function (eleventyConfig) {
 
 ### 6. Ignorar archivos o carpetas
 
-```javascript
+```javascript copy
 eleventyConfig.ignores.add("src/drafts/**/*");
 ```
 
 ### 7. Comando para despliegue rápido (ejemplo con Netlify CLI)
 
-```bash
+```bash copy
 netlify deploy --prod
 ```
 
@@ -393,7 +393,7 @@ Los **datos globales** se almacenan en la carpeta `_data/` y están disponibles 
 src/_data/site.json
 ```
 
-```json
+```json copy
 {
   "title": "Mi Blog",
   "author": "Fernando"
@@ -402,7 +402,7 @@ src/_data/site.json
 
 **Uso en plantilla Nunjucks:**
 
-```html
+```html copy
 <h1>{{ site.title }}</h1>
 <p>Autor: {{ site.author }}</p>
 ```
@@ -432,7 +432,7 @@ Las **collections** permiten agrupar contenido automáticamente según criterios
 
 **Ejemplo:**
 
-```javascript
+```javascript copy
 // .eleventy.js
 module.exports = function (eleventyConfig) {
   eleventyConfig.addCollection("posts", function (collectionApi) {
@@ -443,7 +443,7 @@ module.exports = function (eleventyConfig) {
 
 **Uso en plantilla:**
 
-```html
+```html copy
 <ul>
   {% for post in collections.posts %}
   <li><a href="{{ post.url }}">{{ post.data.title }}</a></li>
@@ -461,11 +461,11 @@ module.exports = function (eleventyConfig) {
   Transforman datos en plantillas.
   - Ejemplo: convertir texto a mayúsculas.
 
-```javascript
+```javascript copy
 eleventyConfig.addFilter("upper", (str) => str.toUpperCase());
 ```
 
-```html
+```html copy
 {{ "hola mundo" | upper }}
 <!-- Resultado: HOLA MUNDO -->
 ```
@@ -474,13 +474,13 @@ eleventyConfig.addFilter("upper", (str) => str.toUpperCase());
   Insertan bloques de contenido dinámico.
   - Ejemplo: generar una tarjeta de usuario.
 
-```javascript
+```javascript copy
 eleventyConfig.addShortcode("userCard", function (name, role) {
   return `<div class="card"><h2>${name}</h2><p>${role}</p></div>`;
 });
 ```
 
-```html
+```html copy
 {% userCard "Fernando", "Desarrollador" %}
 ```
 
@@ -496,7 +496,7 @@ eleventyConfig.addShortcode("userCard", function (name, role) {
 
 **Ejemplo con JSON:**
 
-```json
+```json copy
 // src/_data/team.json
 [
   { "name": "Ana", "role": "Diseñadora" },
@@ -506,7 +506,7 @@ eleventyConfig.addShortcode("userCard", function (name, role) {
 
 **Uso en plantilla:**
 
-```html
+```html copy
 <ul>
   {% for member in team %}
   <li>{{ member.name }} - {{ member.role }}</li>
@@ -530,7 +530,7 @@ Permite personalizar el comportamiento del proyecto, como:
 
 **Ejemplo básico:**
 
-```javascript
+```javascript copy
 module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   return {
@@ -577,7 +577,7 @@ src/
 
 **Ejemplo en `index.njk`:**
 
-```markdown
+```markdown copy
 ---
 pagination:
   data: collections.posts
@@ -611,7 +611,7 @@ layout: layout.njk
 
 **Ejemplo:**
 
-```markdown
+```markdown copy
 ---
 title: Post de diseño
 layout: layouts/design.njk
@@ -621,7 +621,7 @@ category: design
 
 O manejarlo en una plantilla con condicionales:
 
-```html
+```html copy
 {% if category == "design" %} {% include "layouts/design.njk" %} {% else %} {%
 include "layouts/default.njk" %} {% endif %}
 ```
@@ -639,7 +639,7 @@ include "layouts/default.njk" %} {% endif %}
 
 **Ejemplo en `_data/crypto.js`:**
 
-```
+```copy
 const fetch = require( " node-fetch " );
 
 module.exports = async function () {
@@ -655,7 +655,7 @@ module.exports = async function () {
 
 **1. Crear el plugin:**
 
-```javascript
+```javascript copy
 // plugins/saludo.js
 module.exports = function (eleventyConfig) {
   eleventyConfig.addShortcode("saludo", function (nombre) {
@@ -666,7 +666,7 @@ module.exports = function (eleventyConfig) {
 
 **2. Importarlo en `.eleventy.js`:**
 
-```javascript
+```javascript copy
 const saludo = require("./plugins/saludo");
 
 module.exports = function (eleventyConfig) {
@@ -676,7 +676,7 @@ module.exports = function (eleventyConfig) {
 
 **3. Usarlo en plantilla:**
 
-```html
+```html copy
 {% saludo "Fernando" %"}
 ```
 

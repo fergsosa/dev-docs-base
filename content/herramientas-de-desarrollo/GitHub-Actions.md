@@ -199,7 +199,7 @@ Permiten gestionar despliegues controlados por entorno (staging, producción, et
 
 {% raw %}
 
-```bash
+```bash copy
 1.  ${{ github.repository }}    # Repositorio actual completo
 2.  ${{ github.ref_name }}      # Rama o etiqueta
 3.  ${{ github.sha }}           # Commit ID único
@@ -279,7 +279,7 @@ Permiten gestionar despliegues controlados por entorno (staging, producción, et
 
 Estructura básica de un archivo de GitHub Action (`.yml`)
 
-```bash
+```bash copy
 # 🔻nombre del workflow (identificador general)
 name:       # "Identifica el flujo"
 
@@ -340,7 +340,7 @@ A continuación se muestran **fragmentos de código cortos y directos** para las
 
 ### 1. Definir un workflow básico
 
-```yaml
+```yaml copy
 name: CI Workflow
 on: [push, pull_request]
 
@@ -359,7 +359,7 @@ jobs:
 
 ### 2. Usar secretos
 
-```yaml
+```yaml copy
 - name: Usar token secreto
   run: echo "TOKEN=$SECRET_TOKEN"
   env:
@@ -368,7 +368,7 @@ jobs:
 
 ### 3. Ejecutar comandos de shell
 
-```yaml
+```yaml copy
 - name: Limpiar proyecto
   run: |
     rm -rf dist
@@ -377,7 +377,7 @@ jobs:
 
 ### 4. Matrices (matrix) para múltiples entornos
 
-```yaml
+```yaml copy
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -394,7 +394,7 @@ jobs:
 
 ### 5. Subir artefactos
 
-```yaml
+```yaml copy
 - name: Subir resultados de prueba
   uses: actions/upload-artifact@v3
   with:
@@ -404,7 +404,7 @@ jobs:
 
 ### 6. Descargar artefactos
 
-```yaml
+```yaml copy
 - name: Descargar resultados
   uses: actions/download-artifact@v3
   with:
@@ -414,7 +414,7 @@ jobs:
 
 ### 7. Condiciones (`if`)
 
-```yaml
+```yaml copy
 - name: Solo en main
   if: github.ref == 'refs/heads/main'
   run: echo "Deploy en rama principal"
@@ -422,7 +422,7 @@ jobs:
 
 ### 8. Notificaciones por Slack (ejemplo con acción existente)
 
-```yaml
+```yaml copy
 - name: Notificar Slack
   uses: slackapi/slack-github-action@v1.23.0
   with:
@@ -434,7 +434,7 @@ jobs:
 
 ### 9. Ejecutar en un cron schedule
 
-```yaml
+```yaml copy
 on:
   schedule:
     - cron: "0 0 * * *" # todos los días a medianoche
@@ -442,7 +442,7 @@ on:
 
 ### 10. Reutilizar workflows (`workflow_call`)
 
-```yaml
+```yaml copy
 on:
   workflow_call:
 
@@ -516,7 +516,7 @@ Ejemplo: `${{ github.ref }}` devuelve la rama que activó el workflow.
 Usando las acciones `upload-artifact` y `download-artifact`.
 Ejemplo:
 
-```yaml
+```yaml copy
 - uses: actions/upload-artifact@v3
   with:
     name: build-output
@@ -532,7 +532,7 @@ Ejemplo:
 Permite ejecutar un mismo job en múltiples combinaciones de entornos (por ejemplo, distintas versiones de Node.js o sistemas operativos).
 Ejemplo:
 
-```yaml
+```yaml copy
 strategy:
   matrix:
     node: [18, 20]
@@ -551,7 +551,7 @@ Son acciones personalizadas que agrupan varios pasos (`steps`) y pueden reutiliz
 Usando la propiedad `if:`.
 Ejemplo:
 
-```yaml
+```yaml copy
 if: github.ref == 'refs/heads/main'
 ```
 

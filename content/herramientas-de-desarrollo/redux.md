@@ -206,7 +206,7 @@ Estas son las herramientas más utilizadas y recomendadas para trabajar eficient
 
 Ejemplo de configuración básica con **Redux Toolkit** y **React-Redux**:
 
-```javascript
+```javascript copy
 import { configureStore, createSlice } from "@reduxjs/toolkit";
 import { Provider, useSelector, useDispatch } from "react-redux";
 
@@ -265,7 +265,7 @@ Fragmentos comunes al trabajar con Redux y React:
 
 ### Crear slice con Redux Toolkit
 
-```javascript
+```javascript copy
 const counterSlice = createSlice({
   name: "counter",
   initialState: { value: 0 },
@@ -288,7 +288,7 @@ export default counterSlice.reducer;
 
 ### Configurar store
 
-```javascript
+```javascript copy
 const store = configureStore({
   reducer: { counter: counterSlice.reducer },
 });
@@ -296,7 +296,7 @@ const store = configureStore({
 
 ### Usar en componente con React-Redux
 
-```javascript
+```javascript copy
 const value = useSelector((state) => state.counter.value);
 const dispatch = useDispatch();
 
@@ -312,14 +312,14 @@ const dispatch = useDispatch();
 
 ### Crear store
 
-```javascript
+```javascript copy
 import { configureStore } from "@reduxjs/toolkit";
 const store = configureStore({ reducer: rootReducer });
 ```
 
 ### Definir slice
 
-```javascript
+```javascript copy
 import { createSlice } from "@reduxjs/toolkit";
 const todoSlice = createSlice({
   name: "todos",
@@ -334,25 +334,25 @@ const todoSlice = createSlice({
 
 ### Obtener estado
 
-```javascript
+```javascript copy
 const todos = useSelector((state) => state.todos);
 ```
 
 ### Despachar acción
 
-```javascript
+```javascript copy
 dispatch(addTodo("Aprender Redux"));
 ```
 
 ### Suscribirse a cambios del store (JS puro)
 
-```javascript
+```javascript copy
 store.subscribe(() => console.log(store.getState()));
 ```
 
 ### Acciones asíncronas con Thunk
 
-```javascript
+```javascript copy
 export const fetchData = () => async (dispatch) => {
   const res = await fetch("/api/data");
   const data = await res.json();
@@ -362,7 +362,7 @@ export const fetchData = () => async (dispatch) => {
 
 ### Combinación de reducers
 
-```javascript
+```javascript copy
 import { combineReducers } from "@reduxjs/toolkit";
 const rootReducer = combineReducers({
   counter: counterReducer,
@@ -372,7 +372,7 @@ const rootReducer = combineReducers({
 
 ### Acceder al estado global
 
-```javascript
+```javascript copy
 console.log(store.getState());
 ```
 
@@ -398,7 +398,7 @@ El estado local se gestiona dentro de un componente (ej. `useState` en React) y 
 
 Una acción es un objeto JavaScript que describe un evento que quiere cambiar el estado. Siempre tiene una propiedad `type` y puede tener un `payload` con datos adicionales.
 
-```javascript
+```javascript copy
 {
   type: "INCREMENT";
 }
@@ -408,7 +408,7 @@ Una acción es un objeto JavaScript que describe un evento que quiere cambiar el
 
 Es una función pura que recibe el estado actual y una acción, y devuelve un nuevo estado. Nunca debe mutar directamente el estado.
 
-```javascript
+```javascript copy
 const reducer = (state = 0, action) => {
   switch (action.type) {
     case "INCREMENT":
@@ -431,7 +431,7 @@ Es el contenedor central del estado de la aplicación. Se crea usando `createSto
 
 Se utiliza `dispatch` para enviar una acción al store, que luego será procesada por los reducers.
 
-```javascript
+```javascript copy
 dispatch({ type: "INCREMENT" });
 ```
 
@@ -451,7 +451,7 @@ Funciones que extraen porciones del estado de forma encapsulada. Con librerías 
 
 Usando middlewares como Thunk o Saga para despachar acciones antes y después de la petición.
 
-```javascript
+```javascript copy
 export const fetchData = () => async (dispatch) => {
   const res = await fetch("/api/data");
   const data = await res.json();
@@ -471,7 +471,7 @@ Significa que nunca se modifica directamente el estado original. Se puede lograr
 
 Con `combineReducers`, se crean múltiples reducers especializados y se combinan en uno principal.
 
-```javascript
+```javascript copy
 const rootReducer = combineReducers({
   counter: counterReducer,
   todos: todoReducer,

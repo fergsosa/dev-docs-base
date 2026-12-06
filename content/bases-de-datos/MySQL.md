@@ -305,14 +305,14 @@ Fragmentos que se utilizan frecuentemente en el desarrollo con MySQL.
 
 ### 1. Crear Base de Datos y Usarla
 
-```sql
+```sql copy
 CREATE DATABASE tienda;
 USE tienda;
 ```
 
 ### 2. Crear Tabla con Clave Primaria
 
-```sql
+```sql copy
 CREATE TABLE usuarios (
   id INT AUTO_INCREMENT PRIMARY KEY,
   nombre VARCHAR(50),
@@ -322,14 +322,14 @@ CREATE TABLE usuarios (
 
 ### 3. Insertar Datos
 
-```sql
+```sql copy
 INSERT INTO usuarios (nombre, email)
 VALUES ('Ana Pérez', 'ana@email.com');
 ```
 
 ### 4. Consultar Datos
 
-```sql
+```sql copy
 SELECT * FROM usuarios;              -- Todos los registros
 SELECT nombre, email FROM usuarios;  -- Columnas específicas
 SELECT * FROM usuarios WHERE id = 1;
@@ -337,26 +337,26 @@ SELECT * FROM usuarios WHERE id = 1;
 
 ### 5. Actualizar Datos
 
-```sql
+```sql copy
 UPDATE usuarios SET nombre = 'Ana Gómez'
 WHERE id = 1;
 ```
 
 ### 6. Eliminar Datos
 
-```sql
+```sql copy
 DELETE FROM usuarios WHERE id = 1;
 ```
 
 ### 7. Crear Índice
 
-```sql
+```sql copy
 CREATE INDEX idx_email ON usuarios(email);
 ```
 
 ### 8. Relaciones entre Tablas (FK)
 
-```sql
+```sql copy
 CREATE TABLE pedidos (
   id INT AUTO_INCREMENT PRIMARY KEY,
   usuario_id INT,
@@ -367,7 +367,7 @@ CREATE TABLE pedidos (
 
 ### 9. Join Básico
 
-```sql
+```sql copy
 SELECT usuarios.nombre, pedidos.fecha
 FROM usuarios
 INNER JOIN pedidos ON usuarios.id = pedidos.usuario_id;
@@ -375,7 +375,7 @@ INNER JOIN pedidos ON usuarios.id = pedidos.usuario_id;
 
 ### 10. Respaldo y Restauración
 
-```bash
+```bash copy
 mysqldump -u root -p tienda > backup.sql    # Crear respaldo
 mysql -u root -p tienda < backup.sql        # Restaurar respaldo
 ```
@@ -404,7 +404,7 @@ Resumen de comandos clave con ejemplos **cortos y directos**.
 
 ### 🚀 Mini Cheat Sheet Visual
 
-```sql
+```sql copy
 -- Base de datos
 CREATE DATABASE nombre;   -- Crear base
 USE nombre;               -- Seleccionar base
@@ -448,7 +448,7 @@ SELECT * FROM A INNER JOIN B ON A.id = B.a_id;        -- Joins
   Elimina filas específicas de una tabla usando una condición `WHERE`. Mantiene la estructura y permite deshacer la operación si está dentro de una transacción.\
   **_Uso:_** Cuando necesitas borrar datos específicos.
 
-  ```sql
+  ```sql copy
   DELETE FROM usuarios WHERE id = 1;
   ```
 
@@ -456,14 +456,14 @@ SELECT * FROM A INNER JOIN B ON A.id = B.a_id;        -- Joins
   Elimina _todos los registros_ de una tabla de forma rápida y resetea el contador de auto incremento. No se puede usar con `WHERE`.\
   **_Uso:_** Cuando quieres limpiar completamente una tabla, pero mantener su estructura.
 
-  ```sql
+  ```sql copy
   TRUNCATE TABLE usuarios;
   ```
 
 - **DROP:**\
   Elimina por completo una tabla, incluyendo su estructura y datos.\
   **_Uso:_** Cuando ya no necesitas la tabla ni sus datos.
-  ```sql
+  ```sql copy
   DROP TABLE usuarios;
   ```
 
@@ -474,7 +474,7 @@ SELECT * FROM A INNER JOIN B ON A.id = B.a_id;        -- Joins
 - **FOREIGN KEY:**\
   Establece una relación entre dos tablas, garantizando la integridad referencial.
 
-```sql
+```sql copy
 CREATE TABLE usuarios (
   id INT PRIMARY KEY,
   nombre VARCHAR(50)
@@ -511,7 +511,7 @@ CREATE TABLE pedidos (
 
 **Ejemplo:**
 
-```sql
+```sql copy
 -- Mostrar productos con stock promedio mayor a 50
 SELECT categoria, AVG(stock) AS promedio_stock
 FROM productos
@@ -534,7 +534,7 @@ Tipos más comunes:
 - **FULL JOIN:**\
   Devuelve todos los registros coincidentes o no (no soportado nativamente en MySQL).
 
-```sql
+```sql copy
 SELECT u.nombre, p.fecha
 FROM usuarios u
 INNER JOIN pedidos p ON u.id = p.usuario_id;
@@ -553,7 +553,7 @@ INNER JOIN pedidos p ON u.id = p.usuario_id;
 - **Desventaja:**\
   Ocupan espacio y pueden ralentizar `INSERT`, `UPDATE` y `DELETE`.
 
-```sql
+```sql copy
 CREATE INDEX idx_email ON usuarios(email);
 ```
 
@@ -574,7 +574,7 @@ _Elección recomendada:_ **InnoDB**, especialmente en aplicaciones web con mucha
   - Atomicidad, Consistencia, Aislamiento y Durabilidad.
   - Garantizan que las operaciones en la base de datos sean **seguras y confiables**.
 
-```sql
+```sql copy
 START TRANSACTION;
 UPDATE cuentas SET saldo = saldo - 100 WHERE id = 1;
 UPDATE cuentas SET saldo = saldo + 100 WHERE id = 2;
@@ -588,7 +588,7 @@ COMMIT; -- o ROLLBACK si algo falla
 - **Uso:**\
   Automatizar procesos repetitivos o complejos.
 
-```sql
+```sql copy
 DELIMITER //
 CREATE PROCEDURE obtenerUsuarios()
 BEGIN
@@ -623,7 +623,7 @@ Proceso para **organizar datos** y evitar redundancia.
 
 **Ejemplo correlacionada:**
 
-```sql
+```sql copy
 SELECT nombre
 FROM usuarios u
 WHERE saldo > (SELECT AVG(saldo) FROM cuentas c WHERE c.usuario_id = u.id);
@@ -653,7 +653,7 @@ Permite que múltiples usuarios accedan a la base **sin conflictos**.
 
 **Solución en MySQL:** Bloqueos por fila (InnoDB) y niveles de aislamiento.
 
-```sql
+```sql copy
 SET TRANSACTION ISOLATION LEVEL SERIALIZABLE;
 ```
 
@@ -666,7 +666,7 @@ Divide una tabla grande en **partes más pequeñas** para mejorar rendimiento.
 - **Desventajas:**\
   Mayor complejidad en el diseño.
 
-```sql
+```sql copy
 CREATE TABLE ventas (
   id INT,
   fecha DATE
@@ -683,7 +683,7 @@ Bloque de código que se ejecuta **automáticamente** ante eventos `INSERT`, `UP
 
 **Ejemplo: Registro automático en tabla de auditoría**
 
-```sql
+```sql copy
 CREATE TRIGGER registro_insert
 AFTER INSERT ON usuarios
 FOR EACH ROW

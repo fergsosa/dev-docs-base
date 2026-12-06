@@ -175,7 +175,7 @@ Para trabajar con JWT de forma más eficiente y segura, se recomienda:
 - **Rotación de claves** para mitigar riesgos.
 - Configuración de **tiempos de expiración cortos** y uso de **refresh tokens**.
 
-```javascript
+```javascript copy
 // Ejemplo de middleware Express para validar JWT
 const jwt = require("jsonwebtoken");
 
@@ -203,7 +203,7 @@ Fragmentos de código comunes que se reutilizan con frecuencia:
 
 ### Generar un token con expiración
 
-```javascript
+```javascript copy
 const token = jwt.sign({ userId: 1 }, process.env.JWT_SECRET, {
   expiresIn: "1h",
 });
@@ -211,19 +211,19 @@ const token = jwt.sign({ userId: 1 }, process.env.JWT_SECRET, {
 
 ### Verificar y decodificar un token
 
-```javascript
+```javascript copy
 const decoded = jwt.verify(token, process.env.JWT_SECRET);
 ```
 
 ### Decodificar un token sin verificar la firma (útil solo para debug)
 
-```javascript
+```javascript copy
 const payload = jwt.decode(token);
 ```
 
 ### Middleware típico en Express
 
-```javascript
+```javascript copy
 app.use((req, res, next) => {
   const token = req.headers.authorization?.split(" ")[1];
   if (!token) return res.status(401).send("Token requerido");
@@ -243,25 +243,25 @@ app.use((req, res, next) => {
 
 ### 1. Generar un token
 
-```javascript
+```javascript copy
 jwt.sign(payload, secretOrPrivateKey, [options, callback]);
 ```
 
 Ejemplo:
 
-```javascript
+```javascript copy
 const token = jwt.sign({ id: 10 }, "mi_secreto", { expiresIn: "2h" });
 ```
 
 ### 2. Verificar un token
 
-```javascript
+```javascript copy
 jwt.verify(token, secretOrPublicKey, [options, callback]);
 ```
 
 Ejemplo:
 
-```javascript
+```javascript copy
 try {
   const decoded = jwt.verify(token, "mi_secreto");
   console.log(decoded);
@@ -272,13 +272,13 @@ try {
 
 ### 3. Decodificar un token (sin validar firma)
 
-```javascript
+```javascript copy
 jwt.decode(token, [options]);
 ```
 
 Ejemplo:
 
-```javascript
+```javascript copy
 const data = jwt.decode(token);
 console.log(data); // Solo payload, no verifica seguridad
 ```
@@ -292,7 +292,7 @@ console.log(data); // Solo payload, no verifica seguridad
 
 Ejemplo:
 
-```javascript
+```javascript copy
 const token = jwt.sign({ role: "admin" }, "mi_secreto", {
   expiresIn: "30m",
   issuer: "miApp",
@@ -335,7 +335,7 @@ Un **claim** es un dato dentro del payload. Puede ser:
 
 **5. ¿Cómo se genera un token en Node.js usando `jsonwebtoken`?**
 
-```javascript
+```javascript copy
 const jwt = require("jsonwebtoken");
 const token = jwt.sign({ userId: 1 }, "mi_secreto", { expiresIn: "1h" });
 ```
@@ -405,7 +405,7 @@ Es una vulnerabilidad donde un atacante manipula el header para establecer `alg:
 
 Ejemplo:
 
-```javascript
+```javascript copy
 if (req.user.role !== "admin") return res.status(403).send("Acceso denegado");
 ```
 

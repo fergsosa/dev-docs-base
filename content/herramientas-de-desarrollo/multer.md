@@ -59,7 +59,7 @@ Se usa principalmente para **subida de archivos** al servidor: imágenes, docume
   - Tamaño máximo permitido
 - Usar **nombres únicos** para evitar sobreescrituras:
 
-```javascript
+```javascript copy
 const storage = multer.diskStorage({
   destination: (req, file, cb) => cb(null, "uploads/"),
   filename: (req, file, cb) => cb(null, Date.now() + "-" + file.originalname),
@@ -184,14 +184,14 @@ Fragmentos de código prácticos que suelen usarse con Multer:
 
 ### 1. Configuración básica de Multer
 
-```javascript
+```javascript copy
 const multer = require("multer");
 const upload = multer({ dest: "uploads/" });
 ```
 
 ### 2. Subir un solo archivo
 
-```javascript
+```javascript copy
 app.post("/upload", upload.single("archivo"), (req, res) => {
   res.send("Archivo subido correctamente");
 });
@@ -199,7 +199,7 @@ app.post("/upload", upload.single("archivo"), (req, res) => {
 
 ### 3. Subir múltiples archivos (mismo campo)
 
-```javascript
+```javascript copy
 app.post("/uploads", upload.array("imagenes", 5), (req, res) => {
   res.send("Imágenes subidas correctamente");
 });
@@ -207,7 +207,7 @@ app.post("/uploads", upload.array("imagenes", 5), (req, res) => {
 
 ### 4. Subir múltiples campos
 
-```javascript
+```javascript copy
 app.post(
   "/profile",
   upload.fields([
@@ -222,7 +222,7 @@ app.post(
 
 ### 5. Almacenamiento personalizado con nombres únicos
 
-```javascript
+```javascript copy
 const storage = multer.diskStorage({
   destination: (req, file, cb) => cb(null, "uploads/"),
   filename: (req, file, cb) => cb(null, Date.now() + "-" + file.originalname),
@@ -238,31 +238,31 @@ const uploadCustom = multer({ storage });
 
 ### Configuración básica (destino directo en carpeta):
 
-```javascript
+```javascript copy
 const upload = multer({ dest: "uploads/" });
 ```
 
 ### Subida de un solo archivo:
 
-```javascript
+```javascript copy
 upload.single("campoDelArchivo");
 ```
 
 ### Subida de varios archivos (mismo campo):
 
-```javascript
+```javascript copy
 upload.array("campo", maxCantidad);
 ```
 
 ### Subida de varios campos diferentes:
 
-```javascript
+```javascript copy
 upload.fields([{ name: "campo1" }, { name: "campo2" }]);
 ```
 
 ### Almacenamiento en disco con configuración personalizada:
 
-```javascript
+```javascript copy
 const storage = multer.diskStorage({
   destination: (req, file, cb) => cb(null, "uploads/"),
   filename: (req, file, cb) => cb(null, Date.now() + "-" + file.originalname),
@@ -272,7 +272,7 @@ const upload = multer({ storage });
 
 ### Validación de tipo de archivo (ejemplo: solo imágenes):
 
-```javascript
+```javascript copy
 const upload = multer({
   storage,
   fileFilter: (req, file, cb) => {
@@ -284,7 +284,7 @@ const upload = multer({
 
 ### Límite de tamaño máximo (ejemplo: 2MB):
 
-```javascript
+```javascript copy
 const upload = multer({
   storage,
   limits: { fileSize: 2 * 1024 * 1024 },
@@ -316,7 +316,7 @@ Multer soporta almacenamiento en **disco** (`diskStorage`) y en **memoria** (`me
 
 Usando la opción `fileFilter` en la configuración de Multer. Por ejemplo, para aceptar solo imágenes:
 
-```javascript
+```javascript copy
 fileFilter: (req, file, cb) => {
   if (file.mimetype.startsWith("image/")) cb(null, true);
   else cb(new Error("Solo imágenes"));
@@ -327,7 +327,7 @@ fileFilter: (req, file, cb) => {
 
 Usando la opción `limits`:
 
-```javascript
+```javascript copy
 limits: {
   fileSize: 2 * 1024 * 1024;
 } // 2MB
@@ -339,7 +339,7 @@ limits: {
 
 **`diskStorage`** permite definir dónde se guardan los archivos y cómo se nombran:
 
-```javascript
+```javascript copy
 const storage = multer.diskStorage({
   destination: (req, file, cb) => cb(null, "uploads/"),
   filename: (req, file, cb) => cb(null, Date.now() + "-" + file.originalname),
@@ -354,7 +354,7 @@ Cuando se necesita procesar los archivos en memoria antes de enviarlos a un serv
 
 Capturando errores en middleware o rutas:
 
-```javascript
+```javascript copy
 app.post("/upload", upload.single("archivo"),
   (req, res) => {...},
   (err, req, res, next) => {res.status(400).send(err.message);
@@ -365,7 +365,7 @@ app.post("/upload", upload.single("archivo"),
 
 Usando `upload.fields()`:
 
-```javascript
+```javascript copy
 upload.fields([
   { name: "avatar", maxCount: 1 },
   { name: "docs", maxCount: 3 },
@@ -378,7 +378,7 @@ upload.fields([
 
 Sí, dentro de `diskStorage` usando la función `filename`:
 
-```javascript
+```javascript copy
 filename: (req, file, cb) => cb(null, Date.now() + "-" + file.originalname);
 ```
 

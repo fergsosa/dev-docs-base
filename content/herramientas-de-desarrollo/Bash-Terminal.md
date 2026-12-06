@@ -64,20 +64,20 @@ Con Bash puedes **crear herramientas y automatizaciones** para mejorar la produc
 Escribir scripts en Bash requiere **orden y claridad**. Algunas recomendaciones:
 
 - **Usar comentarios** para explicar secciones del script:
-  ```bash
+  ```bash copy
   # Este script limpia archivos temporales
   rm -rf /tmp/*
   ```
 - Validar entradas y salidas para evitar errores inesperados.
 - Utilizar variables descriptivas:
 
-  ```bash
+  ```bash copy
   LOG_DIR="/var/log/mi_app"
   ```
 
 - Controlar errores con if, &&, || o set -e:
 
-```bash
+```bash copy
 cp archivo.txt respaldo/ && echo "Copia exitosa"
 ```
 
@@ -238,7 +238,7 @@ Buscar archivos y directorios según criterios específicos.
 
 **Algunos fragmentos de código útiles que se usan frecuentemente:**
 
-```bash
+```bash copy
 ## Crear un directorio y moverse a él
 mkdir proyecto && cd proyecto
 
@@ -322,7 +322,7 @@ bash script.sh
 
 **Ejemplo:**
 
-```bash
+```bash copy
 cd ./documentos          # Relativa
 cd /home/usuario/documentos  # Absoluta
 ```
@@ -341,7 +341,7 @@ cd /home/usuario/documentos  # Absoluta
 - \***\*`r--`:\*\*** permisos de otros (solo lectura)
 - Cambiar permisos para que solo el propietario pueda leer y escribir:
 
-```bash
+```bash copy
 chmod 600 archivo.txt
 ```
 
@@ -354,7 +354,7 @@ chmod 600 archivo.txt
 
 **Ejemplos:**
 
-```bash
+```bash copy
 echo "Hola" > archivo.txt       # Sobrescribe
 echo "Más texto" >> archivo.txt # Agrega
 ls archivo_inexistente 2> error.log # Errores
@@ -366,7 +366,7 @@ comando &> salida.log           # Todo redirigido
 - **PATH**: Lista de directorios donde Bash busca comandos.
 - Agregar carpeta personalizada:
 
-```bash
+```bash copy
 export PATH=$PATH:/home/user/mis_comandos
 ```
 
@@ -382,7 +382,7 @@ export PATH=$PATH:/home/user/mis_comandos
 
 **Ejemplo:**
 
-```bash
+```bash copy
 echo "Inicio"; ls -l
 mkdir nueva && cd nueva
 comando_inexistente || echo "Falló"
@@ -398,7 +398,7 @@ comando_inexistente || echo "Falló"
 
 **Caso práctico:** Ejecutar un script largo en segundo plano:
 
-```bash
+```bash copy
 ./script_largo.sh &
 jobs
 fg %1
@@ -413,7 +413,7 @@ kill 1234
 
 **Ejemplo combinando grep y sed:**
 
-```bash
+```bash copy
 grep "ERROR" log.txt | sed 's/ERROR/ALERTA/g'
 ```
 
@@ -427,15 +427,15 @@ grep "ERROR" log.txt | sed 's/ERROR/ALERTA/g'
 **10. Expansiones en Bash**
 
 - **Llaves `{}`**: Expandir múltiples opciones.
-  ```bash
+  ```bash copy
   echo file{1,2,3}.txt  # file1.txt file2.txt file3.txt
   ```
 - **Globbing `*`**: Coincide con cualquier número de caracteres.
-  ```bash
+  ```bash copy
   ls *.txt
   ```
 - **Command substitution `$()`**: Ejecuta un comando y usa su salida.
-  ```bash
+  ```bash copy
   hoy=$(date)
   echo "Hoy es $hoy"
   ```
@@ -446,7 +446,7 @@ grep "ERROR" log.txt | sed 's/ERROR/ALERTA/g'
 
 **11. Scripting básico**
 
-```bash
+```bash copy
 #!/bin/bash
 archivo=$1
 wc $archivo
@@ -456,7 +456,7 @@ wc $archivo
 
 **12. Condicionales en Bash**
 
-```bash
+```bash copy
 if [ -r "$archivo" ]; then
   echo "El archivo existe y es legible"
 elif [ -e "$archivo" ]; then
@@ -468,7 +468,7 @@ fi
 
 **13. Bucles**
 
-```bash
+```bash copy
 for f in *.txt; do
   echo "Procesando $f"
 done
@@ -487,7 +487,7 @@ done
 
 **Ejemplo:**
 
-```bash
+```bash copy
 #!/bin/bash
 PS4='+ ${BASH_SOURCE}:${LINENO}:${FUNCNAME[0]}: '
 set -x

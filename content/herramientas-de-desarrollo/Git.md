@@ -238,7 +238,7 @@ Esta sección resume los comandos más comunes de Git, agrupados por categorías
 
 ### 1. Configuración inicial
 
-```bash
+```bash copy
 ## Configura Git antes de usarlo por primera vez:
 git config --global user.name "Tu Nombre"
 git config --global user.email "tuemail@example.com"
@@ -252,14 +252,14 @@ git config --global core.editor "code --wait"
 
 ### 2. Crear o clonar repositorios
 
-```bash
+```bash copy
 git init                          # Inicializar un repositorio nuevo.
 git clone <URL-del-repositorio>   # Clonar un repositorio existente.
 ```
 
 ### 3. Estados y seguimiento de cambios
 
-```bash
+```bash copy
 git status                    # Ver el estado actual del repositorio.
 git diff                      # Ver los cambios en archivos.
 git diff --staged             # Ver cambios en el staging area.
@@ -267,7 +267,7 @@ git diff --staged             # Ver cambios en el staging area.
 
 ### 4. Staging area y commits
 
-```bash
+```bash copy
 git add archivo.js                         # Agregar archivos al staging area.
 git add .                                  # Agregar todos los archivos modificados.
 git commit -m "feat: nueva funcionalidad"  # Confirmar cambios con un mensaje.
@@ -276,7 +276,7 @@ git commit --amend                         # Modificar el último commit (sin cr
 
 ### 5. Ramas (branches)
 
-```bash
+```bash copy
 git branch                      # Ver todas las ramas
 git branch nombre-rama          # Crear una nueva rama
 git branch -d nombre-rama       # Eliminar una rama local
@@ -290,7 +290,7 @@ git switch                      #
 
 ### 6. Sincronización con repositorio remoto
 
-```bash
+```bash copy
 git remote -v                                # Ver repositorios remotos
 git remote add origin <URL-del-repositorio>  # Agregar un repositorio remoto
 git fetch                                    # Descargar cambios sin fusionar
@@ -302,7 +302,7 @@ git push --all origin                        # Subir todas las ramas locales
 
 ### 7. Fusión e integración
 
-```bash
+```bash copy
 git merge nombre-rama        # Fusionar una rama en la actual
 git rebase main              # Rebase (reestructurar historial)
 git add archivo_conflicto.js # Resolver conflictos después de merge/rebase
@@ -311,7 +311,7 @@ git commit
 
 ### 8. Stash (guardar cambios temporalmente)
 
-```bash
+```bash copy
 git stash                       # Guardar cambios sin hacer commit
 git stash list                  # Ver lista de stashes guardados
 git stash pop                   # Recuperar y aplicar el último stash
@@ -320,7 +320,7 @@ git stash apply stash@{0}       # Aplicar un stash específico (sin borrarlo)
 
 ### 9. Logs e historial
 
-```bash
+```bash copy
 git log                         # Ver historial de commits
 git log --oneline               # Historial resumido
 git log --oneline --graph --all # Ver historial con gráfico
@@ -329,7 +329,7 @@ git log -- archivo.js           # Ver cambios en un archivo específico
 
 ### 10. Reset y revert
 
-```bash
+```bash copy
 git checkout -- archivo.js        # Deshacer cambios en archivos sin stage
 git reset archivo.js              # Quitar archivos del staging area (sin borrar cambios)
 git revert <ID-del-commit>        # Revertir un commit seguro (repositorio compartido)
@@ -338,7 +338,7 @@ git reset --hard <ID-del-commit>  # Reset para volver a un commit previo (destru
 
 ### 11. Limpiar archivos no rastreados
 
-```bash
+```bash copy
 git clean -f                         # Eliminar archivos no rastreados
 git clean -fd                        # Eliminar también carpetas
 ```
@@ -347,7 +347,7 @@ git clean -fd                        # Eliminar también carpetas
 
 ### 12. Tags (etiquetas)
 
-```bash
+```bash copy
 git tag v1.0.0                        # Crear un tag
 git tag -a v1.0.0 -m "Versión 1.0.0"  # Crear un tag con mensaje (annotated tag)
 git tag                               # Listar tags existentes
@@ -358,7 +358,7 @@ git push origin --tags                # Subir tags al remoto
 
 Aplicar un commit específico de otra rama:
 
-```bash
+```bash copy
 git cherry-pick <ID-del-commit>
 ```
 
@@ -366,7 +366,7 @@ git cherry-pick <ID-del-commit>
 
 Simplificar comandos con alias globales:
 
-```bash
+```bash copy
 git config --global alias.st status
 git config --global alias.cm "commit -m"
 git config --global alias.co checkout
@@ -376,7 +376,7 @@ git config --global alias.lg "log --oneline --graph --all"
 
 **Uso ejemplo:**
 
-```bash
+```bash copy
 git st    # en lugar de git status
 git cm "mensaje"
 git lg
@@ -384,7 +384,7 @@ git lg
 
 ### 15. Modifico commit
 
-```bash
+```bash copy
  git commit --amend     # vuelvo al ultimo commit y lo puedo modificar el NOMBRE/DESCRIPCIÓN
  git rebase -i head~3   # te muestra los ultimo commit a los que puedes volver / edit: para volver
 
@@ -436,19 +436,19 @@ Git es un **sistema de control de versiones distribuido** que permite a múltipl
 
 **5. Si accidentalmente borras un archivo en tu proyecto, ¿cómo lo recuperarías usando Git?**
 
-```bash
+```bash copy
 git checkout -- nombre_del_archivo
 ```
 
 O si el archivo estaba eliminado pero no has hecho commit:
 
-```bash
+```bash copy
 git restore nombre_del_archivo
 ```
 
 Si ya hiciste commit y lo subiste, puedes usar:
 
-```bash
+```bash copy
 git checkout commit_id -- nombre_del_archivo
 ```
 
@@ -468,23 +468,23 @@ git checkout commit_id -- nombre_del_archivo
 
 **7. Tienes un commit con un mensaje incorrecto y aún no lo has subido al repositorio remoto. ¿Cómo lo corregirías?**
 
-```bash
+```bash copy
 git commit --amend -m "Nuevo mensaje corregido"
 ```
 
 **8. Durante un git pull, encuentras un conflicto de merge. Describe el proceso paso a paso para resolverlo correctamente.**
 
 1. Identificar archivos en conflicto:
-   ```bash
+   ```bash copy
    git status
    ```
 2. Editar manualmente los archivos para resolver conflictos.
 3. Marcar los archivos como resueltos:
-   ```bash
+   ```bash copy
    git add archivo_resuelto
    ```
 4. Completar el merge:
-   ```bash
+   ```bash copy
    git commit
    ```
 
@@ -492,15 +492,15 @@ git commit --amend -m "Nuevo mensaje corregido"
 
 - **`git stash`** guarda cambios sin comprometerlos en un commit.
 - Para ver los stashes disponibles:
-  ```bash
+  ```bash copy
   git stash list
   ```
 - Para aplicar un stash específico:
-  ```bash
+  ```bash copy
   git stash apply stash@{n}
   ```
 - Para aplicar y eliminarlo:
-  ```bash
+  ```bash copy
   git stash pop stash@{n}
   ```
 
@@ -509,7 +509,7 @@ git commit --amend -m "Nuevo mensaje corregido"
 Un **detached HEAD** ocurre cuando revisas un commit directamente en lugar de una rama.  
 Para volver a una rama normal:
 
-```bash
+```bash copy
 git checkout nombre_de_rama
 ```
 
@@ -524,34 +524,34 @@ git checkout nombre_de_rama
 
 Para sincronizar:
 
-```bash
+```bash copy
 git fetch
 git merge origin/nombre_de_rama
 ```
 
 O directamente:
 
-```bash
+```bash copy
 git pull
 ```
 
 **12. ¿Cómo usarías git bisect para encontrar un commit que introdujo un bug en el proyecto?**
 
 1. Iniciar bisect:
-   ```bash
+   ```bash copy
    git bisect start
    ```
 2. Marcar commit bueno:
-   ```bash
+   ```bash copy
    git bisect good commit_id
    ```
 3. Marcar commit malo:
-   ```bash
+   ```bash copy
    git bisect bad commit_id
    ```
 4. Git va probando commits hasta encontrar el problemático.
 5. Finalizar:
-   ```bash
+   ```bash copy
    git bisect reset
    ```
 
@@ -583,13 +583,13 @@ Los **hooks** son scripts que se ejecutan automáticamente en ciertos eventos de
 
 1. Ubicación: `.git/hooks/`
 2. Crear un archivo como `pre-commit` y darle permisos de ejecución:
-   ```bash
+   ```bash copy
    chmod +x .git/hooks/pre-commit
    ```
 
 **Ejemplo práctico (validar lint antes de commit):**
 
-```bash
+```bash copy
 #!/bin/sh
 npm run lint
 if [ $? -ne 0 ]; then

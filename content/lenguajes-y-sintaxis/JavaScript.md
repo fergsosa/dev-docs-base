@@ -285,14 +285,14 @@ Fragmentos de código reutilizables que facilitan tareas comunes.
 
 ### 1. Declaración de variables
 
-```js
+```js copy
 const PI = 3.1416; // Constante (no cambia)
 let nombre = "Juan"; // Variable que puede cambiar
 ```
 
 ### 2. Funciones
 
-```js
+```js copy
 // Función tradicional
 function saludar(nombre) {
   return `Hola, ${nombre}`;
@@ -304,7 +304,7 @@ const despedir = (nombre) => `Adiós, ${nombre}`;
 
 ### 3. Condicional simple
 
-```js
+```js copy
 const edad = 18;
 
 if (edad >= 18) {
@@ -316,14 +316,14 @@ if (edad >= 18) {
 
 ### 4. Operador ternario
 
-```js
+```js copy
 const mensaje = edad >= 18 ? "Mayor de edad" : "Menor de edad";
 console.log(mensaje);
 ```
 
 ### 5. Bucles
 
-```js
+```js copy
 // For
 for (let i = 0; i < 5; i++) {
   console.log(i);
@@ -344,7 +344,7 @@ for (const fruta of frutas) {
 
 ### 6. Objetos y Arrays
 
-```js
+```js copy
 const persona = {
   nombre: "Ana",
   edad: 25,
@@ -357,7 +357,7 @@ console.log(colores[0]); // Acceder a elemento
 
 ### 7. Desestructuración
 
-```js
+```js copy
 // Objetos
 const { nombre, edad } = persona;
 console.log(nombre, edad);
@@ -369,7 +369,7 @@ console.log(primero, segundo);
 
 ### 8. Fetch API (peticiones HTTP)
 
-```js
+```js copy
 fetch("https://api.example.com/data")
   .then((res) => res.json())
   .then((data) => console.log(data))
@@ -378,7 +378,7 @@ fetch("https://api.example.com/data")
 
 ### 9. Async / Await
 
-```js
+```js copy
 async function obtenerDatos() {
   try {
     const res = await fetch("https://api.example.com/data");
@@ -392,7 +392,7 @@ async function obtenerDatos() {
 
 ### 10. Exportar e importar módulos
 
-```js
+```js copy
 // archivo.js
 export const saludar = (nombre) => `Hola, ${nombre}`;
 
@@ -409,14 +409,14 @@ Sintaxis y comandos básicos **cortos y directos** para uso diario.
 
 ### Variables y constantes
 
-```js
+```js copy
 let edad = 25; // Variable modificable
 const PI = 3.14; // Constante
 ```
 
 ### Tipos de datos
 
-```js
+```js copy
 let nombre = "Pedro"; // String
 let edad = 30; // Number
 let activo = true; // Boolean
@@ -428,7 +428,7 @@ let indefinido; // Undefined
 
 ### Operadores básicos
 
-```js
+```js copy
 // Aritméticos
 let suma = 5 + 3;
 let resta = 5 - 3;
@@ -448,7 +448,7 @@ console.log(!true); // false
 
 ### Funciones y callbacks
 
-```js
+```js copy
 // Función simple
 function sumar(a, b) {
   return a + b;
@@ -465,7 +465,7 @@ const multiplicar = (a, b) => a * b;
 
 ### Array Methods comunes
 
-```js
+```js copy
 const numeros = [1, 2, 3, 4, 5];
 
 numeros.forEach((n) => console.log(n)); // Recorrer
@@ -476,7 +476,7 @@ const sumaTotal = numeros.reduce((acc, n) => acc + n, 0); // Reducir
 
 ### Manejo de errores
 
-```js
+```js copy
 try {
   const resultado = dividir(10, 0);
 } catch (error) {
@@ -488,7 +488,7 @@ try {
 
 ### Clases y objetos
 
-```js
+```js copy
 class Persona {
   constructor(nombre, edad) {
     this.nombre = nombre;
@@ -506,7 +506,7 @@ console.log(ana.saludar());
 
 ### Promesas
 
-```js
+```js copy
 const promesa = new Promise((resolve, reject) => {
   let exito = true;
   exito ? resolve("Todo bien") : reject("Error");
@@ -519,7 +519,7 @@ promesa
 
 ### Console y depuración
 
-```js
+```js copy
 console.log("Información general");
 console.warn("Advertencia");
 console.error("Error crítico");
@@ -547,7 +547,7 @@ console.table([{ nombre: "Ana" }, { nombre: "Luis" }]); // Tabla
 - Los **primitivos** se pasan por _valor_, es decir, se copia el valor original.
 - Los **por referencia** se pasan por _referencia_, apuntando al mismo espacio en memoria.
 
-```js
+```js copy
 let a = 10;
 let b = a;
 b = 20;
@@ -576,7 +576,7 @@ console.log(obj1.nombre); // "Luis"
 
 - Igual que `let`, pero el valor no puede ser reasignado.
 
-```js
+```js copy
 var x = 1;
 let y = 2;
 const z = 3;
@@ -588,7 +588,7 @@ const z = 3;
 
 Es el comportamiento donde **declaraciones** se mueven al inicio del ámbito antes de ejecutar el código.
 
-```js
+```js copy
 console.log(x); // undefined
 var x = 5;
 
@@ -605,7 +605,7 @@ Con `let` y `const` el hoisting ocurre pero no permite acceder a la variable ant
 - **Funciones tradicionales:** `this` depende de cómo se llama la función.
 - **Funciones flecha:** heredan el `this` del contexto donde fueron definidas.
 
-```js
+```js copy
 function tradicional() {
   console.log(this);
 }
@@ -617,7 +617,7 @@ const flecha = () => {
 
 En un objeto:
 
-```js
+```js copy
 const obj = {
   nombre: "Ana",
   regular() {
@@ -637,7 +637,7 @@ Un closure ocurre cuando una función **recuerda** variables de su contexto incl
 
 **Ejemplo útil:**
 
-```js
+```js copy
 function contador() {
   let count = 0;
   return function () {
@@ -653,7 +653,7 @@ console.log(incrementar()); // 2
 
 **Problema: variables compartidas:**
 
-```js
+```js copy
 function crearFunciones() {
   let arr = [];
   for (var i = 0; i < 3; i++) {
@@ -675,7 +675,7 @@ Solución: usar `let` o crear un scope adicional.
 
 - **Promesas** representan operaciones asincrónicas.
 
-```js
+```js copy
 const promesa = new Promise((resolve, reject) => {
   setTimeout(() => resolve("Listo!"), 1000);
 });
@@ -686,7 +686,7 @@ promesa.then(console.log);
 - **Promise.all:** espera que todas las promesas se resuelvan.
 - **Promise.race:** devuelve el resultado de la primera promesa que se resuelva o rechace.
 
-```js
+```js copy
 Promise.all([p1, p2]).then((resultados) => console.log(resultados));
 Promise.race([p1, p2]).then((primero) => console.log(primero));
 ```
@@ -697,14 +697,14 @@ Promise.race([p1, p2]).then((primero) => console.log(primero));
 2. **Target:** el evento llega al elemento específico.
 3. **Bubbling:** el evento sube de regreso al `window`.
 
-```js
+```js copy
 element.addEventListener("click", handler, true); // Capturing
 element.addEventListener("click", handler, false); // Bubbling
 ```
 
 **Detener propagación:**
 
-```js
+```js copy
 event.stopPropagation();
 ```
 
@@ -721,7 +721,7 @@ Orden:
 2. Ejecutar todas las **microtasks** pendientes.
 3. Ejecutar la siguiente **macrotask**.
 
-```js
+```js copy
 console.log("Inicio");
 setTimeout(() => console.log("Macrotask"), 0);
 Promise.resolve().then(() => console.log("Microtask"));
@@ -741,7 +741,7 @@ Macrotask
 
 La inmutabilidad significa que los datos **no se modifican directamente**, sino que se crea una **copia nueva**.
 
-```js
+```js copy
 const original = { nombre: "Ana" };
 
 // ❌ Mutación
@@ -759,7 +759,7 @@ Métodos inmutables comunes en arrays:
 
 **10. Destructuring con valores por defecto y renombramiento**
 
-```js
+```js copy
 // Objetos
 const usuario = { nombre: "Ana", edad: 25 };
 const { nombre: n, edad = 18 } = usuario;
@@ -780,7 +780,7 @@ console.log(primero, segundo);
 - **Iterador:** objeto con método `next()` que devuelve `{ value, done }`.
 - **Generador:** función que usa `function*` y `yield`.
 
-```js
+```js copy
 function* numeros() {
   yield 1;
   yield 2;
@@ -797,7 +797,7 @@ console.log(it.next().value); // 1
 
 Cada objeto tiene un prototipo que define propiedades y métodos compartidos.
 
-```js
+```js copy
 function Persona(nombre) {
   this.nombre = nombre;
 }
@@ -815,7 +815,7 @@ console.log(ana.saludar());
 
 Con **promesas**:
 
-```js
+```js copy
 fetch("url")
   .then((res) => res.json())
   .catch((error) => console.error(error));
@@ -823,7 +823,7 @@ fetch("url")
 
 Con **async/await**:
 
-```js
+```js copy
 async function cargarDatos() {
   try {
     const res = await fetch("url");
@@ -843,7 +843,7 @@ async function cargarDatos() {
 - **Función regular:** depende de cómo se invoque.
 - **Arrow function:** hereda `this` del contexto donde se creó.
 
-```js
+```js copy
 const obj = {
   nombre: "Ana",
   regular: function () {

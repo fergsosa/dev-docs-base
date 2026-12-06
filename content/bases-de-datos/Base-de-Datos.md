@@ -313,7 +313,7 @@ Fragmentos de código que se usan con frecuencia en proyectos de bases de datos:
 
 ### 1. Conexión a MySQL (Node.js con `mysql2`)
 
-```js
+```js copy
 import mysql from "mysql2/promise";
 
 const db = await mysql.createConnection({
@@ -328,7 +328,7 @@ console.log("Conectado a la base de datos");
 
 ### 2. Conexión a MongoDB (Node.js con `mongoose`)
 
-```js
+```js copy
 import mongoose from "mongoose";
 
 mongoose
@@ -339,7 +339,7 @@ mongoose
 
 ### 3. Crear Modelo con Mongoose
 
-```js
+```js copy
 const Usuario = mongoose.model("Usuario", {
   nombre: String,
   email: { type: String, unique: true },
@@ -349,20 +349,20 @@ const Usuario = mongoose.model("Usuario", {
 
 ### 4. Insertar Registro SQL
 
-```sql
+```sql copy
 INSERT INTO usuarios (nombre, email)
 VALUES ('Ana López', 'ana@example.com');
 ```
 
 ### 5. Consulta Básica con Filtro SQL
 
-```sql
+```sql copy
 SELECT nombre, email FROM usuarios WHERE activo = 1;
 ```
 
 ### 6. Búsqueda de Documento en MongoDB
 
-```js
+```js copy
 const usuario = await Usuario.findOne({ email: "ana@example.com" });
 console.log(usuario);
 ```
@@ -375,7 +375,7 @@ Lista de comandos clave resumidos con ejemplos cortos.
 
 ### Gestión de Bases de Datos
 
-```sql
+```sql copy
 CREATE DATABASE mi_base;   -- Crear base de datos
 SHOW DATABASES;            -- Listar bases de datos
 USE mi_base;               -- Seleccionar base de datos
@@ -384,7 +384,7 @@ DROP DATABASE mi_base;     -- Eliminar base de datos
 
 ### Tablas
 
-```sql
+```sql copy
 CREATE TABLE productos (  -- Crear tabla
   id INT PRIMARY KEY AUTO_INCREMENT,
   nombre VARCHAR(100),
@@ -398,7 +398,7 @@ DROP TABLE productos;      -- Eliminar tabla
 
 ### CRUD Básico (Create, Read, Update, Delete)
 
-```sql
+```sql copy
 -- Crear
 INSERT INTO productos (nombre, precio) VALUES ('Teclado', 50.00);
 
@@ -415,7 +415,7 @@ DELETE FROM productos WHERE id = 1;
 
 ### Relaciones y Claves
 
-```sql
+```sql copy
 ALTER TABLE pedidos
 ADD FOREIGN KEY (producto_id) REFERENCES productos(id);  -- Clave foránea
 
@@ -425,7 +425,7 @@ DROP INDEX idx_precio ON productos;                      -- Eliminar índice
 
 ### Transacciones
 
-```sql
+```sql copy
 START TRANSACTION;
 UPDATE productos SET precio = precio - 5 WHERE id = 1;
 UPDATE productos SET precio = precio + 5 WHERE id = 2;
@@ -435,7 +435,7 @@ ROLLBACK; -- Deshacer cambios
 
 ### Backup y Restauración
 
-```bash
+```bash copy
 ## Exportar base de datos MySQL
 mysqldump -u root -p mi_base > backup.sql
 
@@ -445,7 +445,7 @@ mysql -u root -p mi_base < backup.sql
 
 ### Comandos Básicos de MongoDB (CLI)
 
-```bash
+```bash copy
 show dbs                     # Listar bases de datos
 use mi_base                  # Seleccionar base
 db.createCollection("users") # Crear colección
@@ -554,7 +554,7 @@ estudiante_curso (estudiante_id, curso_id)
 
 **Consulta SQL:**
 
-```sql
+```sql copy
 SELECT nombre, correo
 FROM clientes
 WHERE estado = 'Activo'
@@ -618,7 +618,7 @@ Las **transacciones** son conjuntos de operaciones que se ejecutan como una sola
 
 **Consulta: Pedidos con clientes (incluyendo clientes faltantes):**
 
-```sql
+```sql copy
 SELECT p.id_pedido, p.fecha, c.nombre
 FROM pedidos p
 LEFT JOIN clientes c ON p.cliente_id = c.id;
@@ -628,7 +628,7 @@ LEFT JOIN clientes c ON p.cliente_id = c.id;
 
 **Empleados con salario superior al promedio:**
 
-```sql
+```sql copy
 SELECT nombre
 FROM empleados
 WHERE salario > (SELECT AVG(salario) FROM empleados);
@@ -687,7 +687,7 @@ Garantiza que las relaciones entre tablas sean **coherentes**.
 
 **Ejemplo: Clientes y Pedidos**
 
-```sql
+```sql copy
 CREATE TABLE clientes (
   id INT PRIMARY KEY,
   nombre VARCHAR(100)

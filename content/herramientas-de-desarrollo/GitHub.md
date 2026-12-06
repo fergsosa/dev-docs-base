@@ -222,7 +222,7 @@ Para trabajar eficientemente con GitHub, estas herramientas y configuraciones so
 
 Instalar Git en tu computadora para ejecutar comandos básicos:
 
-```
+```copy
 git clone       # Clonar un repositorio.
 git add         # Agregar archivos al área de staging.
 git commit      # Guardar cambios con mensaje.
@@ -264,7 +264,7 @@ Clave segura para autenticarte con GitHub sin tener que escribir usuario y contr
 Pasos básicos:
 
 1. Generar clave SSH:
-   ```bash
+   ```bash copy
    ssh-keygen -t rsa -b 4096 -C "tu_email@ejemplo.com"
    ```
 2. Agregar la clave pública a GitHub.
@@ -276,7 +276,7 @@ Herramienta oficial de línea de comandos para gestionar GitHub directamente des
 
 Comandos útiles:
 
-```
+```copy
 gh repo create            # Crear repositorio en GitHub
 gh issue list             # Listar issues
 gh pr create              # Crear un pull request
@@ -320,7 +320,7 @@ Fragmentos de código y configuraciones que se utilizan con frecuencia en proyec
 
 Archivo principal para documentar un proyecto en GitHub.
 
-````markdown#
+````markdown# copy
 # Nombre del Proyecto
 
 Descripción breve de lo que hace el proyecto y su propósito.
@@ -336,7 +336,7 @@ npm install
 
 ### Uso
 
-```bash
+```bash copy
 npm run dev
 ```
 
@@ -356,7 +356,7 @@ Este proyecto está bajo la licencia MIT.
 
 Evitar subir archivos innecesarios al repositorio.
 
-```
+```copy
 node_modules/
 .env
 dist/
@@ -379,7 +379,7 @@ release     # Versión previa a producción
 
 Archivo `.github/ISSUE_TEMPLATE/bug_report.md`
 
-```markdown
+```markdown copy
 ## Descripción del bug
 
 Explica claramente el problema.
@@ -403,7 +403,7 @@ Capturas de pantalla, versiones, etc.
 
 Archivo `.github/PULL_REQUEST_TEMPLATE.md`
 
-```markdown
+```markdown copy
 ## Descripción
 
 Breve resumen de los cambios realizados.
@@ -430,7 +430,7 @@ Estos son los **comandos principales de Git y GitHub**, con ejemplos claros y di
 
 ### Configuración inicial
 
-```bash
+```bash copy
 git config --global user.name "Tu Nombre"       # Configurar nombre de usuario
 git config --global user.email "tu@email.com"   # Configurar email
 git config --list                               # Ver configuración actual
@@ -438,14 +438,14 @@ git config --list                               # Ver configuración actual
 
 ### Creación y clonación de repositorios
 
-```bash
+```bash copy
 git init                                         # Inicializar repositorio en carpeta actual
 git clone https://github.com/usuario/repo.git    # Clonar repositorio remoto
 ```
 
 ### Ciclo básico de trabajo
 
-```bash
+```bash copy
 git status                            # Ver estado de archivos
 git add archivo.js                    # Agregar archivo específico
 git add .                             # Agregar todos los cambios
@@ -456,7 +456,7 @@ git pull origin main                  # Descargar cambios desde GitHub
 
 ### Ramas (Branch)
 
-```bash
+```bash copy
 git branch                          # Listar ramas
 git branch nueva-rama               # Crear nueva rama
 git checkout nueva-rama             # Cambiar a otra rama
@@ -467,7 +467,7 @@ git branch -d rama-obsoleta         # Eliminar rama local
 
 ### Historial y commits
 
-```bash
+```bash copy
 git log                      # Ver historial completo
 git log --oneline            # Historial resumido
 git diff                     # Ver cambios no confirmados
@@ -476,7 +476,7 @@ git show commit_id           # Ver detalles de un commit específico
 
 ### Revertir y deshacer cambios
 
-```bash
+```bash copy
 git reset archivo.js                   # Quitar archivo del staging
 git checkout -- archivo.js             # Deshacer cambios no guardados
 git reset --hard HEAD~1                # Deshacer último commit y cambios
@@ -484,7 +484,7 @@ git reset --hard HEAD~1                # Deshacer último commit y cambios
 
 ### Trabajar con remotos
 
-```bash
+```bash copy
 git remote -v                          # Ver repositorios remotos
 git remote add origin URL_REPO         # Vincular repositorio remoto
 git push -u origin main                # Subir cambios y establecer remoto por defecto
@@ -494,7 +494,7 @@ git push -u origin main                # Subir cambios y establecer remoto por d
 
 Si tienes instalada la [GitHub CLI](https://cli.github.com/):
 
-```bash
+```bash copy
 gh auth login                           # Autenticarse en GitHub
 gh repo create                          # Crear un nuevo repositorio en GitHub
 gh pr create                            # Crear Pull Request
@@ -506,7 +506,7 @@ gh pr merge                             # Fusionar Pull Request
 
 Publicar un sitio web desde una rama:
 
-```bash
+```bash copy
 git branch -M main                      # Renombrar rama principal a main
 git push -u origin main                 # Subir cambios
 # Luego habilitar GitHub Pages desde la configuración del repositorio
@@ -537,12 +537,12 @@ Un _pull request_ (PR) es una solicitud para fusionar cambios de una rama a otra
 **Proceso:**
 
 1. Crear una rama para los cambios:
-   ```bash
+   ```bash copy
    git checkout -b feature/nueva-funcion
    ```
 2. Hacer commits con las modificaciones.
 3. Subir la rama al repositorio remoto:
-   ```bash
+   ```bash copy
    git push origin feature/nueva-funcion
    ```
 4. En GitHub, crear un _Pull Request_ desde la rama hacia `main` o `develop`.
@@ -552,7 +552,7 @@ Un _pull request_ (PR) es una solicitud para fusionar cambios de una rama a otra
 
 Para clonar un repositorio:
 
-```bash
+```bash copy
 git clone https://github.com/usuario/repo.git
 cd repo
 ```
@@ -577,7 +577,7 @@ El archivo `.gitignore` especifica qué archivos o carpetas **no deben ser rastr
 
 **Ejemplo:**
 
-```
+```copy
 node_modules/
 .env
 dist/
@@ -600,7 +600,7 @@ dist/
 
 **Ejemplo:**
 
-```bash
+```bash copy
 git checkout feature
 git rebase main
 ```
@@ -612,7 +612,7 @@ git rebase main
 
 **Proceso para sincronizar:**
 
-```bash
+```bash copy
 git remote add upstream https://github.com/original/repo.git
 git fetch upstream
 git checkout main
@@ -637,7 +637,7 @@ git push origin main
 
 **Ejemplo:**
 
-```bash
+```bash copy
 git tag -a v1.0.0 -m "Versión estable inicial"
 git push origin v1.0.0
 ```
@@ -676,7 +676,7 @@ En GitHub se puede proteger una rama mediante la sección **Branch Protection Ru
 
 **Ejemplo:**
 
-```bash
+```bash copy
 git submodule add https://github.com/usuario/lib.git libs/lib
 ```
 
@@ -690,15 +690,15 @@ git submodule add https://github.com/usuario/lib.git libs/lib
 **14. Explica cómo auditar el historial de cambios de un repositorio grande para identificar cuándo se introdujo un bug o una característica específica.**
 
 - Usar `git log` para inspeccionar cambios:
-  ```bash
+  ```bash copy
   git log --oneline --grep="mensaje relacionado"
   ```
 - Usar `git blame` para ver quién modificó una línea específica:
-  ```bash
+  ```bash copy
   git blame archivo.js
   ```
 - Usar `git bisect` para encontrar el commit exacto que introdujo un bug:
-  ```bash
+  ```bash copy
   git bisect start
   git bisect bad
   git bisect good commit_id
@@ -716,7 +716,7 @@ git submodule add https://github.com/usuario/lib.git libs/lib
 
 Archivo `.github/workflows/ci.yml`:
 
-```yaml
+```yaml copy
 name: CI Pipeline
 on:
   push:

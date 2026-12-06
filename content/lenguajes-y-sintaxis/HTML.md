@@ -227,7 +227,7 @@ Todo elemento en HTML se representa como una caja compuesta por:
 Indica al navegador qué **versión de HTML** se está utilizando.\
 En HTML5 se usa simplemente:
 
-```html
+```html copy
 <!DOCTYPE html>
 ```
 
@@ -251,7 +251,7 @@ Esto mejora la **accesibilidad**, **SEO** y la comprensión del código.
 
 Etiqueta básica:
 
-```html
+```html copy
 <img src="imagen.jpg" alt="Descripción de la imagen" />
 ```
 
@@ -267,7 +267,7 @@ Etiqueta básica:
 - El atributo **`charset`** indica la codificación de caracteres,
   normalmente UTF-8:
 
-```html
+```html copy
 <meta charset="UTF-8" />
 ```
 
@@ -277,7 +277,7 @@ Etiqueta básica:
 
 **Principales etiquetas:**
 
-```html
+```html copy
 <table>
   <thead>
     <tr>
@@ -318,7 +318,7 @@ Se utiliza para **agregar JavaScript** a la página.
   - Justo antes de `</body>`. Mejor rendimiento porque carga el HTML primero.
   - En `<head>` con el atributo `defer`:
 
-```html
+```html copy
 <script src="app.js" defer></script>
 ```
 
@@ -329,7 +329,7 @@ Se utiliza para **agregar JavaScript** a la página.
 - **`<strong>` y `<em>`:**
   - Dan **énfasis semántico**, usados por lectores de pantalla y SEO.
 
-```html
+```html copy
 <b>Texto importante visualmente</b>
 <strong>Texto importante semánticamente</strong>
 ```
@@ -356,7 +356,7 @@ HTML5 incluye atributos que validan datos sin JavaScript:
 
 > **Ejemplo:**
 
-```html
+```html copy
 <input type="email" required />
 ```
 
@@ -371,7 +371,7 @@ HTML5 incluye atributos que validan datos sin JavaScript:
 
 Un **iframe** inserta contenido externo dentro de una página.
 
-```html
+```html copy
 <iframe src="https://example.com"></iframe>
 ```
 
@@ -404,7 +404,7 @@ Son etiquetas que no se muestran en el cuerpo de la página, pero que configuran
 
 Estructura básica:
 
-```html
+```html copy
 <head>
   <title>Mi sitio web</title>
   <meta charset="UTF-8" />
@@ -415,7 +415,7 @@ Estructura básica:
 
 Define el **título de la página**, visible en la pestaña del navegador.
 
-```html
+```html copy
 <title>Documentación de HTML5</title>
 ```
 
@@ -423,7 +423,7 @@ Define el **título de la página**, visible en la pestaña del navegador.
 
 Establece una URL base para todas las rutas relativas del documento.
 
-```html
+```html copy
 <base href="https://example.com/" />
 ```
 
@@ -433,7 +433,7 @@ Establece una URL base para todas las rutas relativas del documento.
 
 Se usa para definir **información adicional** como codificación, descripción y viewport.
 
-```html
+```html copy
 <meta charset="UTF-8" />
 <meta name="description" content="Curso completo de HTML5" />
 <meta name="keywords" content="HTML, tutorial, curso" />
@@ -443,7 +443,7 @@ Se usa para definir **información adicional** como codificación, descripción 
 
 Para mejorar la vista previa en redes sociales:
 
-```html
+```html copy
 <meta property="og:title" content="Mi sitio web" />
 <meta property="og:image" content="imagen.jpg" />
 <meta property="og:description" content="Descripción del sitio" />
@@ -451,7 +451,7 @@ Para mejorar la vista previa en redes sociales:
 
 **3. Etiquetas para SEO / Google**
 
-```html
+```html copy
 <meta name="robots" content="index, follow" />
 ```
 
@@ -459,7 +459,7 @@ Para mejorar la vista previa en redes sociales:
 
 Permite que la página se adapte a móviles.
 
-```html
+```html copy
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 ```
 
@@ -469,19 +469,19 @@ Permite que la página se adapte a móviles.
 
 Sirve para enlazar recursos como hojas de estilo o íconos.
 
-```html
+```html copy
 <link rel="stylesheet" href="styles.css" />
 ```
 
 **2. Stylesheet: Hojas de estilo externas**
 
-```html
+```html copy
 <link rel="stylesheet" href="css/estilos.css" />
 ```
 
 **3. Favicon: El ícono de las pestañas**
 
-```html
+```html copy
 <link rel="icon" href="favicon.ico" type="image/x-icon" />
 ```
 
@@ -489,7 +489,7 @@ Sirve para enlazar recursos como hojas de estilo o íconos.
 
 Mejoran la performance cargando recursos antes de necesitarlos.
 
-```html
+```html copy
 <link rel="preload" href="video.mp4" as="video" />
 ```
 
@@ -509,7 +509,7 @@ Se usan para **organizar contenido** en bloques lógicos.
 
 Elemento genérico de bloque:
 
-```html
+```html copy
 <div class="contenedor">Contenido aquí</div>
 ```
 
@@ -517,7 +517,7 @@ Elemento genérico de bloque:
 
 Define un párrafo:
 
-```html
+```html copy
 <p>Este es un párrafo de texto.</p>
 ```
 
@@ -525,7 +525,7 @@ Define un párrafo:
 
 Para citas extensas:
 
-```html
+```html copy
 <blockquote>"El aprendizaje nunca se detiene."</blockquote>
 ```
 
@@ -533,7 +533,7 @@ Para citas extensas:
 
 Muestra texto con formato preservado:
 
-```html
+```html copy
 <pre>
 Texto con
 espacios y saltos de línea
@@ -545,7 +545,7 @@ tal como se escribe
 
 Listas descriptivas:
 
-```html
+```html copy
 <dl>
   <dt>HTML</dt>
   <dd>Lenguaje de marcado de hipertexto</dd>
@@ -556,7 +556,7 @@ Listas descriptivas:
 
 Se usa para imágenes y contenido asociado:
 
-```html
+```html copy
 <figure>
   <img src="foto.jpg" alt="Paisaje" />
   <figcaption>Paisaje de montaña</figcaption>
@@ -567,7 +567,7 @@ Se usa para imágenes y contenido asociado:
 
 **1. La etiqueta `<img>`**
 
-```html
+```html copy
 <img src="imagen.jpg" alt="Descripción de la imagen" />
 ```
 
@@ -575,7 +575,7 @@ Se usa para imágenes y contenido asociado:
 
 Permite imágenes adaptativas:
 
-```html
+```html copy
 <picture>
   <source srcset="imagen.webp" type="image/webp" />
   <img src="imagen.jpg" alt="Imagen adaptable" />
@@ -584,7 +584,7 @@ Permite imágenes adaptativas:
 
 **3. La etiqueta `<video>`**
 
-```html
+```html copy
 <video controls>
   <source src="video.mp4" type="video/mp4" />
   Tu navegador no soporta video.
@@ -601,7 +601,7 @@ Permite imágenes adaptativas:
 
 Subtítulos para videos:
 
-```html
+```html copy
 <track src="subtitulos.vtt" kind="subtitles" srclang="es" label="Español" />
 ```
 
@@ -609,7 +609,7 @@ Subtítulos para videos:
 
 Insertar contenido externo:
 
-```html
+```html copy
 <iframe src="https://example.com" title="Contenido externo"></iframe>
 ```
 
@@ -634,7 +634,7 @@ Incluye etiquetas para dar estilo y significado al texto, como `<strong>`, `<em>
 
 Para estilizar texto en línea:
 
-```html
+```html copy
 <p>Hola <span class="resaltado">mundo</span></p>
 ```
 
@@ -642,13 +642,13 @@ Para estilizar texto en línea:
 
 Salto de línea forzado:
 
-```html
+```html copy
 Hola<br />Mundo
 ```
 
 Salto condicional (`<wbr>`) en palabras largas:
 
-```html
+```html copy
 supercalifragilistico<wbr />espialidoso
 ```
 
@@ -656,7 +656,7 @@ supercalifragilistico<wbr />espialidoso
 
 **1. Enlaces o hipervínculos**
 
-```html
+```html copy
 <a href="https://example.com">Ir a ejemplo</a>
 ```
 
@@ -676,20 +676,20 @@ supercalifragilistico<wbr />espialidoso
 | `<kbd>`  | Entrada de teclado.    |
 | `<samp>` | Salida de un programa. |
 
-```html
+```html copy
 Presiona <kbd>Ctrl</kbd> + <kbd>C</kbd>
 ```
 
 **2. `<time>` y `<data>`**
 
-```html
+```html copy
 <time datetime="2025-09-09">9 de septiembre de 2025</time>
 <data value="12345">Producto 12345</data>
 ```
 
 **3. `<code>`**
 
-```html
+```html copy
 <code>console.log("Hola mundo");</code>
 ```
 
@@ -709,7 +709,7 @@ Son etiquetas que dan sentido al contenido, como `<header>`, `<footer>`, `<secti
 
 **2. Ejemplo:**
 
-```html
+```html copy
 <article>
   <h2>Noticia</h2>
   <p>Contenido de la noticia...</p>
@@ -734,7 +734,7 @@ Siempre debe existir un solo `<h1>` por página.
 
 Estructura básica:
 
-```html
+```html copy
 <table>
   <tr>
     <th>Nombre</th>
@@ -768,7 +768,7 @@ Permiten recoger información del usuario con `<form>`, `<input>`, `<textarea>`,
 
 Ejemplo `<input>` con tipos:
 
-```html
+```html copy
 <input type="number" placeholder="Edad" />
 <input type="date" />
 <input type="checkbox" /> Acepto términos
@@ -780,19 +780,19 @@ Ejemplo `<input>` con tipos:
 
 - Botón tradicional:
 
-```html
+```html copy
 <input type="submit" value="Enviar" />
 ```
 
 - Botón personalizado:
 
-```html
+```html copy
 <button>Enviar</button>
 ```
 
 ### Validaciones básicas
 
-```html
+```html copy
 <input type="email" required /> <input type="text" pattern="[A-Za-z]{3,}" />
 ```
 
@@ -808,7 +808,7 @@ Se usan para hacer la página dinámica, con `<script>` para JavaScript y etique
 
 **1. `<script>`**
 
-```html
+```html copy
 <script src="app.js" defer></script>
 ```
 
@@ -821,7 +821,7 @@ Se usan para hacer la página dinámica, con `<script>` para JavaScript y etique
 
 - `<details>` y `<summary>`:
 
-```html
+```html copy
 <details>
   <summary>Más información</summary>
   <p>Texto oculto que se despliega al hacer clic.</p>
@@ -830,13 +830,13 @@ Se usan para hacer la página dinámica, con `<script>` para JavaScript y etique
 
 - `<dialog>`:
 
-```html
+```html copy
 <dialog open>Este es un diálogo</dialog>
 ```
 
 - `<template>` para contenido dinámico:
 
-```html
+```html copy
 <template>
   <p>Contenido dinámico</p>
 </template>

@@ -188,7 +188,7 @@ app.get("/usuarios", (req, res) => {
 
 - Formato estándar para enviar y recibir datos.
 - Express permite procesar JSON fácilmente:
-  ```javascript
+  ```javascript copy
   app.use(express.json());
   ```
 
@@ -595,7 +595,7 @@ app.get("/search", (req, res) => {
 
 **8. Estructura de proyecto con Express**
 
-```bash copy
+```bash
 project/
 ├── controllers/             # Lógica de negocio.
 │   └── userController.js

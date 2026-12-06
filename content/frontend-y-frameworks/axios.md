@@ -150,7 +150,7 @@ Para trabajar de manera **eficiente y profesional** con Axios, estas son herrami
 
 Permite crear una instancia personalizada con configuraciones predeterminadas como `baseURL` o `headers`.
 
-```javascript
+```javascript copy
 const api = axios.create({
   baseURL: "https://api.miservicio.com",
   timeout: 5000,
@@ -162,7 +162,7 @@ const api = axios.create({
 
 Middleware para modificar peticiones o respuestas antes de que lleguen al código principal. Útil para **tokens de autenticación**, logging o manejo centralizado de errores.
 
-```javascript
+```javascript copy
 api.interceptors.request.use((config) => {
   console.log("Petición enviada:", config.url);
   return config;
@@ -177,7 +177,7 @@ Mecanismo para **cancelar solicitudes** en curso, muy útil en aplicaciones con 
 
 Definir headers, baseURL y timeouts de forma global para no repetir en cada llamada.
 
-```javascript
+```javascript copy
 axios.defaults.baseURL = "https://api.global.com";
 axios.defaults.headers.common["Authorization"] = "Bearer globalToken";
 ```
@@ -205,7 +205,7 @@ Permite capturar respuestas erróneas y actuar según el estado devuelto.
 
 **Obtener datos**
 
-```javascript
+```javascript copy
 axios
   .get("/users")
   .then((res) => console.log(res.data))
@@ -216,7 +216,7 @@ axios
 
 **Enviar datos**
 
-```javascript
+```javascript copy
 axios
   .post("/users", { name: "Juan", age: 25 })
   .then((res) => console.log(res.data));
@@ -226,7 +226,7 @@ axios
 
 **Reemplazar un recurso**
 
-```javascript
+```javascript copy
 axios
   .put("/users/1", { name: "Pedro", age: 30 })
   .then((res) => console.log(res.data));
@@ -236,7 +236,7 @@ axios
 
 **Actualizar parcialmente**
 
-```javascript
+```javascript copy
 axios.patch("/users/1", { age: 31 }).then((res) => console.log(res.data));
 ```
 
@@ -244,13 +244,13 @@ axios.patch("/users/1", { age: 31 }).then((res) => console.log(res.data));
 
 **Eliminar un recurso**
 
-```javascript
+```javascript copy
 axios.delete("/users/1").then((res) => console.log("Usuario eliminado"));
 ```
 
 ### 6. Configuración con parámetros
 
-```javascript
+```javascript copy
 axios
   .get("/users", { params: { page: 2, limit: 5 } })
   .then((res) => console.log(res.data));
@@ -258,7 +258,7 @@ axios
 
 ### 7. Headers personalizados
 
-```javascript
+```javascript copy
 axios.get("/profile", {
   headers: { Authorization: "Bearer token123" },
 });
@@ -266,14 +266,14 @@ axios.get("/profile", {
 
 ### 8. Instancia personalizada (`axios.create`)
 
-```javascript
+```javascript copy
 const api = axios.create({ baseURL: "https://api.miapp.com" });
 api.get("/status").then((res) => console.log(res.data));
 ```
 
 ### 9. Interceptor de peticiones
 
-```javascript
+```javascript copy
 axios.interceptors.request.use((config) => {
   config.headers["Authorization"] = "Bearer token123";
   return config;
@@ -282,7 +282,7 @@ axios.interceptors.request.use((config) => {
 
 ### 10. Manejo de errores
 
-```javascript
+```javascript copy
 try {
   const res = await axios.get("/users/99");
 } catch (err) {
@@ -308,7 +308,7 @@ Axios es una librería basada en Promesas para realizar solicitudes HTTP desde e
 
 **3. ¿Cómo se realiza una petición GET básica con Axios?**
 
-```javascript
+```javascript copy
 axios
   .get("/users")
   .then((res) => console.log(res.data))
@@ -317,7 +317,7 @@ axios
 
 **4. ¿Cómo se envía información con un POST en Axios?**
 
-```javascript
+```javascript copy
 axios
   .post("/users", { name: "Ana", age: 28 })
   .then((res) => console.log(res.data));
@@ -344,7 +344,7 @@ Devuelve un **objeto de respuesta** con varias propiedades:
 
 Son funciones que se ejecutan **antes de enviar una petición o recibir una respuesta**. Se usan para agregar tokens de autenticación, logs, manejo de errores global o modificar datos.
 
-```javascript
+```javascript copy
 axios.interceptors.request.use((config) => {
   config.headers["Authorization"] = "Bearer token123";
   return config;
@@ -353,7 +353,7 @@ axios.interceptors.request.use((config) => {
 
 **7. ¿Cómo se configuran headers personalizados en Axios?**
 
-```javascript
+```javascript copy
 axios.get("/profile", {
   headers: { Authorization: "Bearer token123" },
 });
@@ -367,7 +367,7 @@ Permite crear una **instancia personalizada** con configuración global (baseURL
 
 Con `try/catch` o `.catch()`. El error incluye información útil como `error.response`, `error.request` y `error.message`.
 
-```javascript
+```javascript copy
 try {
   const res = await axios.get("/no-existe");
 } catch (err) {
@@ -377,7 +377,7 @@ try {
 
 **10. ¿Cómo enviar parámetros en una petición GET?**
 
-```javascript
+```javascript copy
 axios.get("/users", { params: { page: 2, limit: 10 } });
 ```
 
@@ -389,7 +389,7 @@ axios.get("/users", { params: { page: 2, limit: 10 } });
 
 Mediante `AbortController` (versión moderna) o `CancelToken` (antigua).
 
-```javascript
+```javascript copy
 const controller = new AbortController();
 axios.get("/search", { signal: controller.signal });
 // Cancelar
@@ -400,7 +400,7 @@ controller.abort();
 
 Se recomienda usarlo dentro de `useEffect` o crear servicios externos. Ejemplo:
 
-```javascript
+```javascript copy
 useEffect(() => {
   axios.get("/users").then((res) => setUsers(res.data));
 }, []);
@@ -410,7 +410,7 @@ useEffect(() => {
 
 Es el tiempo máximo de espera para una respuesta antes de cancelar la petición.
 
-```javascript
+```javascript copy
 axios.get("/slow", { timeout: 5000 });
 ```
 
@@ -418,7 +418,7 @@ axios.get("/slow", { timeout: 5000 });
 
 Usando `Promise.all`.
 
-```javascript
+```javascript copy
 const [res1, res2] = await Promise.all([
   axios.get("/users"),
   axios.get("/posts"),
