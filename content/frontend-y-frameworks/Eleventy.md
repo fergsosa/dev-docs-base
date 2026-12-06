@@ -1,15 +1,7 @@
-<!-- ---
-layout: layout-post.njk
-title: Eleventy
-img: ../../src/img/portada/eleventy.avif
-description: Generador rápido de sitios web estáticos.
-tags: ["blog", "frameworks"]
-date: "2024-02-22"
---- -->
 
 # Eleventy
 
-![Eleventy](../../src/img/portada/eleventy.avif)
+![Eleventy](../img/portada/eleventy.avif)
 
 Eleventy, conocido también como **11ty**, es un generador de sitios estáticos (SSG - _Static Site Generator_) que se enfoca en la **simplicidad**, la **flexibilidad** y la **velocidad**. Es ideal para desarrolladores que desean crear sitios web rápidos y optimizados sin la complejidad de frameworks más grandes.
 

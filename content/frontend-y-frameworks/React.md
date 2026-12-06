@@ -1,15 +1,7 @@
-<!-- ---
-layout: layout-post.njk
-title: React
-img: ../../src/img/portada/react.avif
-description: Librería para crear interfaces dinámicas con componentes.
-tags: ["blog", "frameworks"]
-date: "2023-10-01"
---- -->
 
 # React
 
-![React](../../src/img/portada/react.avif)
+![React](../img/portada/react.avif)
 
 React es una de las bibliotecas más populares para construir interfaces de usuario dinámicas y reactivas. Fue desarrollada por **Facebook (Meta)** y actualmente es mantenida por la comunidad y la empresa. Su principal objetivo es **facilitar la creación de interfaces escalables, reutilizables y fáciles de mantener**.
 

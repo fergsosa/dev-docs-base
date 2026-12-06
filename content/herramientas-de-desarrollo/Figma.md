@@ -1,15 +1,7 @@
-<!-- ---
-layout: layout-post.njk
-title: Figma
-img: ../../src/img/portada/figma.avif
-description: Diseña interfaces y prototipos colaborativos.
-tags: ["blog", "herramientas"]
-date: "2020-12-11"
---- -->
 
 ## Figma
 
-![Figma](../../src/img/portada/figma.avif)
+![Figma](../img/portada/figma.avif)
 
 Figma es una herramienta muy conocida en el mundo del diseño y desarrollo de interfaces. Si bien nació como un editor de diseño colaborativo en la nube, en los últimos años se ha consolidado como un recurso valioso también para programadores, ya que permite **documentar, prototipar y generar especificaciones de interfaces** de manera clara y compartida con equipos de desarrollo.
 

@@ -1,6 +1,6 @@
 # Node.js
 
-![Node.js](../../src/img/portada/node.avif)
+![Node.js](../img/portada/node.avif)
 
 ## ¿Qué es Node.js?
 

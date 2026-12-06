@@ -1,6 +1,6 @@
 # CI-DC
 
-![CI-DC](../../src/img/portada/ci-dc.avif)
+![CI-DC](../img/portada/ci-dc.avif)
 
 ## ¿Qué es CI-DC?
 

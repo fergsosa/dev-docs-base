@@ -1,15 +1,7 @@
-<!-- ---
-layout: layout-post.njk
-title: Base de Datos
-img: ../../src/img/portada/base_de_datos.avif
-description: Almacena y organiza información estructurada.
-tags: ["blog", "bases_de_datos"]
-date: "2024-08-01"
---- -->
 
 # Base de Datos
 
-![Base de Datos](../../src/img/portada/base_de_datos.avif)
+![Base de Datos](../img/portada/base_de_datos.avif)
 
 ## ¿Qué es Base de Datos?
 

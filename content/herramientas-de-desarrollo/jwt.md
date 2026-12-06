@@ -1,6 +1,6 @@
 # jsonwebtoken
 
-![jsonwebtoken](../../src/img/portada/jsonwebtoken.avif)
+![jsonwebtoken](../img/portada/jsonwebtoken.avif)
 
 ## ¿Qué es jsonwebtoken??
 

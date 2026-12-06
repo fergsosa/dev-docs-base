@@ -1,6 +1,6 @@
 # JavaScript
 
-![JavaScript](../../src/img/portada/javascript.avif)
+![JavaScript](../img/portada/javascript.avif)
 
 JavaScript es uno de los lenguajes de programación más populares y fundamentales en el desarrollo web moderno. Su versatilidad y gran comunidad lo convierten en una herramienta clave para programadores de todos los niveles.
 

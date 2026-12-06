@@ -1,15 +1,6 @@
-<!-- ---
-layout: layout-post.njk
-title: Axios
-img: ../../src/img/portada/axios.avif
-description: Cliente HTTP para peticiones en JavaScript
-tags: ["blog", "herramienta_front"]
-date: "2020-12-11"
---- -->
-
 # Axios
 
-![Axios](../../src/img/portada/axios.avif)
+![Axios](../img/portada/axios.avif)
 
 ## ¿Qué es Axios?
 

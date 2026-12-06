@@ -1,15 +1,6 @@
-<!-- ---
-layout: layout-post.njk
-title: Markdown
-img: ../../src/img/portada/markdown.avif
-description: Formatea texto con sintaxis ligera.
-tags: ["blog", "lenguajes"]
-date: "2023-07-01"
---- -->
-
 # Markdown
 
-![Markdown](../../src/img/portada/markdown.avif)
+![Markdown](../img/portada/markdown.avif)
 
 ## ¿Qué es Markdown?
 

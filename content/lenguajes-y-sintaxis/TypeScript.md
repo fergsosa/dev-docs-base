@@ -1,6 +1,6 @@
 # TypeScript
 
-![TypeScript](../../src/img/portada/typescript.avif)
+![TypeScript](../img/portada/typescript.avif)
 
 ## ¿Qué es TypeScript?
 

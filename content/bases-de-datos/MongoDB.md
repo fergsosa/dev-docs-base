@@ -1,6 +1,6 @@
 # MongoDB
 
-![MongoDB](../../src/img/portada/mongodb.avif)
+![MongoDB](../img/portada/mongodb.avif)
 
 ## ¿Qué es MongoDB?
 

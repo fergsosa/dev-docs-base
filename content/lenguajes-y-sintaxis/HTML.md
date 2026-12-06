@@ -1,6 +1,6 @@
 # HTML
 
-![HTML](../../src/img/portada/html.avif)
+![HTML](../img/portada/html.avif)
 
 ## ¿Qué es HTML?
 

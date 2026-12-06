@@ -1,6 +1,6 @@
 # Multer
 
-![Multer](../../src/img/portada/multer.avif)
+![Multer](../img/portada/multer.avif)
 
 ## ¿Qué es Multer?
 

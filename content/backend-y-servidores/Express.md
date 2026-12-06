@@ -1,15 +1,7 @@
-<!-- ---
-layout: layout-post.njk
-title: Express
-img: ../../src/img/portada/express.avif
-description: Framework NodeJS para servidores y APIs rápidas.
-tags: ["blog", "backend"]
-date: "2024-07-02"
---- -->
 
 # Express
 
-![Express](../../src/img/portada/express.avif)
+![Express](../img/portada/express.avif)
 
 > Express.js es uno de los frameworks más populares para construir aplicaciones web y APIs en Node.js. Es conocido por su **simplicidad, flexibilidad y rapidez**, lo que lo convierte en una herramienta ideal tanto para desarrolladores principiantes como para proyectos de gran escala.
 

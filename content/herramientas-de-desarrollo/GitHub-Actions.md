@@ -1,6 +1,6 @@
 # GitHub Actions
 
-![GitHub Actions](../../src/img/portada/github-actions.avif)
+![GitHub Actions](../img/portada/github-actions.avif)
 
 ## ¿Qué es GitHub Actions?
 

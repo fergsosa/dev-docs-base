@@ -1,6 +1,6 @@
 # Terminal Bash
 
-![Terminal Bash](../../src/img/portada/terminal-bash.avif)
+![Terminal Bash](../img/portada/terminal-bash.avif)
 
 ## ¿Qué es Terminal Bash?
 

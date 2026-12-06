@@ -1,6 +1,6 @@
 # Git
 
-![Git](../../src/img/portada/git.avif)
+![Git](../img/portada/git.avif)
 
 ## ¿Qué es Git?
 

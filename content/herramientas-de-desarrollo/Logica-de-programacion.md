@@ -1,6 +1,6 @@
 # Lógica de programación
 
-![Lógica de programación](../../src/img/portada/logica-de-programacion.avif)
+![Lógica de programación](../img/portada/logica-de-programacion.avif)
 
 La **lógica de programación** es la base sobre la cual se construye cualquier aplicación o sistema informático. No se trata de un lenguaje específico, sino de un conjunto de principios, estructuras y métodos que permiten a una persona **resolver problemas de manera ordenada y eficiente a través del código**.
 

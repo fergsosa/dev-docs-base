@@ -1,6 +1,6 @@
 # MySQL
 
-![MySQL](../../src/img/portada/mysql.avif)
+![MySQL](../img/portada/mysql.avif)
 
 ## ¿Qué es MySQL?
 

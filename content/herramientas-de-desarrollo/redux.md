@@ -1,6 +1,6 @@
 # Redux
 
-![Redux](../../src/img/portada/redux.avif)
+![Redux](../img/portada/redux.avif)
 
 ## Inicio
 

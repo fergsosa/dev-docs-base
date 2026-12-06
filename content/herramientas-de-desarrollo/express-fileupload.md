@@ -1,6 +1,6 @@
 # express-fileupload
 
-![express-fileupload](../../src/img/portada/express-fileupload.avif)
+![express-fileupload](../img/portada/express-fileupload.avif)
 
 ## ¿Qué es express-fileupload?
 

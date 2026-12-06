@@ -1,6 +1,6 @@
 # Zod
 
-![Zod](../../src/img/portada/zod.avif)
+![Zod](../img/portada/zod.avif)
 
 Zod es una librería de validación y definición de esquemas para **TypeScript y JavaScript**. Permite describir la forma de datos (objetos, arrays, strings, números, etc.) y validarlos de manera **segura, tipada y declarativa**.  
 A diferencia de otras alternativas, Zod no solo valida en tiempo de ejecución, sino que también **infiera automáticamente los tipos de TypeScript** a partir de los esquemas.

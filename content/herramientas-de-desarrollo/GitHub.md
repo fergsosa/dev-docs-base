@@ -1,6 +1,6 @@
 # GitHub
 
-![GitHub](../../src/img/portada/github.avif)
+![GitHub](../img/portada/github.avif)
 
 ## ¿Qué es GitHub?
 

@@ -1,15 +1,6 @@
-<!-- ---
-layout: layout-post.njk
-title: Bcrypt
-img: ../../src/img/portada/bcrypt.avif
-description: Cifra contraseñas mediante hashing seguro.
-tags: ["blog", "herramienta_back"]
-date: "2020-12-11"
---- -->
-
 # Bcrypt
 
-![Bcrypt](../../src/img/portada/bcrypt.avif)
+![Bcrypt](../img/portada/bcrypt.avif)
 
 ## ¿Qué es Bcrypt?
 
