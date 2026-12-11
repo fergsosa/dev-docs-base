@@ -60,8 +60,6 @@ Con HTML puedes construir:
 
 > **Pro tip:** Mantén siempre el enfoque en la **semántica y accesibilidad**.
 
----
-
 ## Resumen rápido.
 
 **✅ Fortalezas principales:**
@@ -86,36 +84,34 @@ Con HTML puedes construir:
 - Si buscas construir **solo con HTML** una aplicación compleja.
 - Si necesitas lógica avanzada sin otros lenguajes.
 
----
-
 ## Conceptos relacionados
 
 Para trabajar con HTML de manera efectiva, es importante conocer algunos conceptos relacionados que te ayudarán a entender cómo se integra en el desarrollo web.
 
 ### 1. CSS (Cascading Style Sheets)
 
-CSS se utiliza para **dar estilo y diseño visual** a las páginas creadas con HTML.  
+CSS se utiliza para **dar estilo y diseño visual** a las páginas creadas con HTML.
 Mientras que HTML define la **estructura**, CSS se encarga de cómo se **ve** el contenido.
 
 > Ejemplo: cambiar colores, fuentes, tamaños, distribución en pantalla, etc.
 
 ### 2. JavaScript
 
-JavaScript es el lenguaje que agrega **interactividad y lógica** a la web.  
+JavaScript es el lenguaje que agrega **interactividad y lógica** a la web.
 Con HTML defines la estructura, con CSS el diseño, y con JS haces que la página **reaccione a eventos** como clics, formularios o animaciones.
 
 > Ejemplo: validación de formularios, menús dinámicos, sliders.
 
 ### 3. DOM (Document Object Model)
 
-El **DOM** es la representación estructurada de tu documento HTML en memoria.  
+El **DOM** es la representación estructurada de tu documento HTML en memoria.
 Permite que JavaScript **acceda y modifique** elementos HTML en tiempo real.
 
 > Ejemplo: cambiar el texto de un `<p>` o mostrar un popup al presionar un botón.
 
 ### 4. SEO (Search Engine Optimization)
 
-El SEO consiste en optimizar el contenido HTML para que **motores de búsqueda** como Google puedan indexarlo correctamente.  
+El SEO consiste en optimizar el contenido HTML para que **motores de búsqueda** como Google puedan indexarlo correctamente.
 Esto incluye el uso de **etiquetas semánticas**, meta descripciones y títulos jerárquicos.
 
 > Ejemplo: usar `<article>` para contenido principal, `<h1>` para el título principal y `<meta>` para información descriptiva.
@@ -141,8 +137,6 @@ Ejemplos:
 - **`<main>`**: Contenido principal.
 - **`<article>`**: Contenido independiente.
 - **`<footer>`**: Pie de página.
-
----
 
 ## Herramientas recomendadas
 
@@ -202,8 +196,6 @@ Si quieres optimizar tu flujo de trabajo con HTML, puedes usar herramientas que 
   Basado en Material Design.
 
 > Aunque no reemplazan el HTML, te permiten trabajar más rápido con interfaces modernas.
-
----
 
 ## Conceptos Claves
 
@@ -382,15 +374,11 @@ Un **iframe** inserta contenido externo dentro de una página.
   - Vulnerable a ataques.
   - Se recomienda usar atributos como: " `sandbox`, `allowfullscreen` o `loading="lazy"` "
 
----
-
 ## Comandos
 
 ## HTML y la semántica web
 
 La semántica web implica usar **etiquetas con significado**, de modo que el contenido sea comprensible tanto para humanos como para máquinas (navegadores, buscadores, lectores de pantalla).
-
----
 
 ## Cabecera
 
@@ -492,8 +480,6 @@ Mejoran la performance cargando recursos antes de necesitarlos.
 ```html copy
 <link rel="preload" href="video.mp4" as="video" />
 ```
-
----
 
 ## Agrupación
 
@@ -613,8 +599,6 @@ Insertar contenido externo:
 <iframe src="https://example.com" title="Contenido externo"></iframe>
 ```
 
----
-
 ## Texto y formato
 
 Incluye etiquetas para dar estilo y significado al texto, como `<strong>`, `<em>` o `<a>` para enlaces, y también para mostrar código o saltos de línea.
@@ -693,8 +677,6 @@ Presiona <kbd>Ctrl</kbd> + <kbd>C</kbd>
 <code>console.log("Hola mundo");</code>
 ```
 
----
-
 ## Semántica
 
 Son etiquetas que dan sentido al contenido, como `<header>`, `<footer>`, `<section>` o `<table>`. Ayudan a la accesibilidad y al SEO.
@@ -747,10 +729,6 @@ Estructura básica:
 </table>
 ```
 
----
-
----
-
 ## Formularios
 
 Permiten recoger información del usuario con `<form>`, `<input>`, `<textarea>`, `<select>` y botones, incluyendo validaciones y tipos especiales.
@@ -795,10 +773,6 @@ Ejemplo `<input>` con tipos:
 ```html copy
 <input type="email" required /> <input type="text" pattern="[A-Za-z]{3,}" />
 ```
-
----
-
----
 
 ## Interactividad
 

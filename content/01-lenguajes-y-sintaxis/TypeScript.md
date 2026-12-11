@@ -1,8 +1,10 @@
 # TypeScript
 
+![TypeScript](../img/portada/typescript.avif)
+
 ## ¿Qué es TypeScript?
 
-TypeScript es un **superset de JavaScript** desarrollado por **Microsoft** que agrega **tipado estático** y **características avanzadas** al lenguaje.  
+TypeScript es un **superset de JavaScript** desarrollado por **Microsoft** que agrega **tipado estático** y **características avanzadas** al lenguaje.
 Esto significa que todo código JavaScript válido también es válido en TypeScript, pero con la ventaja de **detectar errores antes de ejecutar el programa** gracias a su sistema de tipos.
 
 **Diferencias clave respecto a JavaScript:**
@@ -62,8 +64,6 @@ TypeScript es especialmente útil en situaciones donde:
 - **Inyección de dependencias** en proyectos grandes.
 - Aplicar **principios SOLID** para mejorar la arquitectura.
 
----
-
 ## Resumen rápido
 
 **✅ Fortalezas principales:**
@@ -90,8 +90,6 @@ TypeScript es especialmente útil en situaciones donde:
 - Prototipos rápidos o pruebas pequeñas.
 - Scripts sencillos donde el tipado no aporta valor.
 
----
-
 ## Conceptos relacionados
 
 Antes de comenzar a trabajar con TypeScript, es importante comprender algunos conceptos clave que te ayudarán a sacarle el máximo provecho al lenguaje.
@@ -110,7 +108,7 @@ TypeScript es un **superset de JavaScript**, por lo que debes conocer:
 
 ### 2. Tipado Estático
 
-El **tipado estático** es la base de TypeScript.  
+El **tipado estático** es la base de TypeScript.
 Permite definir y **validar el tipo de datos** en tiempo de desarrollo.
 
 Ejemplo:
@@ -178,7 +176,7 @@ miPerro.hacerSonido();
 
 ### 5. Compilación y Transpilación
 
-TypeScript **no se ejecuta directamente** en el navegador o Node.js.  
+TypeScript **no se ejecuta directamente** en el navegador o Node.js.
 Debe **compilarse a JavaScript** mediante el comando:
 
 ```bash copy
@@ -208,8 +206,6 @@ import { saludar } from "./saludo";
 
 console.log(saludar("Fernando"));
 ```
-
----
 
 ## Herramientas recomendadas
 
@@ -297,11 +293,9 @@ git push origin main
 - **TypeORM / Prisma**\
   Manejo tipado de bases de datos.
 
----
-
 ## Snippets rápidos
 
-Fragmentos de código que se usan **frecuentemente** al trabajar con TypeScript.  
+Fragmentos de código que se usan **frecuentemente** al trabajar con TypeScript.
 Ideales para copiar y pegar en proyectos.
 
 ### 1. Declaración de variables con tipos
@@ -399,8 +393,6 @@ export function sumar(a: number, b: number): number {
 import { sumar } from "./operaciones";
 console.log(sumar(5, 3));
 ```
-
----
 
 ## Comandos
 
@@ -536,15 +528,13 @@ npm install ts-node -D
 npx nodemon --exec ts-node src/index.ts
 ```
 
----
-
 ## Conceptos Claves
 
 ### 🟢 Básico
 
 **1. ¿Qué es TypeScript y en qué se diferencia de JavaScript?**
 
-TypeScript es un **superset de JavaScript** desarrollado por Microsoft que agrega **tipado estático** y características avanzadas al lenguaje.  
+TypeScript es un **superset de JavaScript** desarrollado por Microsoft que agrega **tipado estático** y características avanzadas al lenguaje.
 La diferencia principal es que TypeScript permite detectar errores en tiempo de desarrollo y debe **compilarse a JavaScript** antes de ejecutarse.
 
 **Resumen:**
@@ -650,7 +640,7 @@ const resultado = encontrarElemento(numeros, (num) => num > 2); // 3
 
 **Utility Types** son tipos predefinidos que ayudan a manipular otros tipos.
 
-**Ejemplo con `Partial`:**  
+**Ejemplo con `Partial`:**
 Hace que todas las propiedades de un tipo sean opcionales.
 
 ```typescript copy
@@ -669,7 +659,7 @@ actualizarUsuario(1, { nombre: "Carlos" });
 
 **8. Significado de noImplicitAny**
 
-Habilitar `noImplicitAny` en `tsconfig.json` obliga a **definir explícitamente los tipos**.  
+Habilitar `noImplicitAny` en `tsconfig.json` obliga a **definir explícitamente los tipos**.
 Esto evita que TypeScript asigne automáticamente `any` cuando no se especifica el tipo.
 
 ```typescript copy

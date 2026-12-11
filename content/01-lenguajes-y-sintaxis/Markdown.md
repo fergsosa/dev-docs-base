@@ -4,14 +4,14 @@
 
 ## ¿Qué es Markdown?
 
-Markdown es un **lenguaje de marcado ligero** que permite dar formato a texto de manera sencilla y legible.  
+Markdown es un **lenguaje de marcado ligero** que permite dar formato a texto de manera sencilla y legible.
 Se basa en una sintaxis muy simple, utilizando caracteres comunes como `#`, `*` o `-`, lo que hace que el texto sea fácil de leer incluso sin ser procesado.
 
 > _En otras palabras, un archivo `.md` se puede entender como texto plano, pero al renderizarlo se convierte en contenido con estilo como títulos, listas, enlaces o imágenes._
 
 ### ¿Para qué sirve?
 
-Markdown se utiliza para **crear documentos con formato** sin necesidad de herramientas complejas.  
+Markdown se utiliza para **crear documentos con formato** sin necesidad de herramientas complejas.
 Es ideal para:
 
 - **Documentación** técnica y manuales.
@@ -43,8 +43,6 @@ Algunas ventajas clave de Markdown:
   No necesita software pesado, solo un editor de texto.
 
 > En resumen, Markdown es ideal cuando quieres **crear contenido estructurado y limpio**, sin complicarte con herramientas avanzadas de edición.
-
----
 
 ## Sintaxis Básica
 
@@ -144,8 +142,6 @@ Se crean con tres o más `* `,` -` o` _` en una línea para separar secciones de
 | :---: | :---: | :---: |
 | `***` | `---` | `___` |
 
----
-
 ## links
 
 Los enlaces se crean con la siguiente sintaxis:\
@@ -221,7 +217,7 @@ Markdown estándar no incluye formularios nativos, pero puedes usar HTML dentro 
 <form>
   <label for="nombre">Nombre:</label><br>
   <input type="text" id="nombre" name="nombre"><br><br>
-  
+
   <label for="email">Email:</label><br>
   <input type="email" id="email" name="email"><br><br>
 

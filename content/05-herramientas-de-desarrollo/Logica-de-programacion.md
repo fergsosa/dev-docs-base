@@ -10,8 +10,6 @@ La **lógica de programación** es la base sobre la cual se construye cualquier 
 - A diferencia de un **lenguaje de programación** (como JavaScript, Python o C++), la lógica no depende de una sintaxis particular, sino de **cómo se organizan los pasos para resolver un problema**.
 - En otras palabras: la lógica es el **qué** y el **cómo**, mientras que el lenguaje es el **medio**.
 
----
-
 ## 1. ¿Para qué se usa?
 
 **Se utiliza para:**
@@ -26,8 +24,6 @@ La **lógica de programación** es la base sobre la cual se construye cualquier 
 - El diseño previo a la implementación de software.
 - La resolución de **problemas complejos** que requieren pasos claros y ordenados.
 
----
-
 ## 2. ¿Qué puedo construir con Lógica de programación?
 
 - Algoritmos de todo tipo: búsqueda, ordenamiento, cálculos matemáticos.
@@ -37,16 +33,12 @@ La **lógica de programación** es la base sobre la cual se construye cualquier 
   - _¿Cómo calcular el cambio de una compra?_
 - Aunque no genera productos finales por sí sola, es la **base necesaria** para luego construir aplicaciones, videojuegos, páginas web y sistemas completos.
 
----
-
 ## 3. ¿Cuándo es más conveniente usarlo?
 
 - Cuando estás **aprendiendo a programar** y aún no dominas un lenguaje.
 - Cuando necesitas **estructurar un problema complejo** antes de escribir código real.
 - Al trabajar en equipo, como paso previo para diseñar diagramas de flujo, pseudocódigo o documentación.
 - Cuando buscas **maximizar la claridad** en la resolución de problemas.
-
----
 
 ## Buenas prácticas recomendadas
 
@@ -65,8 +57,6 @@ Inicio
    Escribir "La suma es:", suma
 Fin
 ```
-
----
 
 ## Resumen rápido
 
@@ -91,8 +81,6 @@ Fin
 
 - Cuando ya se necesita implementar directamente en un lenguaje específico.
 - Si se requiere desarrollar un sistema real y funcional, más allá de la teoría.
-
----
 
 ## Conceptos Fundamentales
 
@@ -283,8 +271,6 @@ comunicación de procesos complejos.
 
 > Representación gráfica de un proceso usando símbolos estandarizados (inicio, proceso, decisión, etc.).
 
----
-
 ## Herramientas recomendadas
 
 Aunque la lógica puede practicarse con papel y lápiz, existen herramientas que facilitan su aprendizaje y práctica:
@@ -322,8 +308,6 @@ Aunque la lógica puede practicarse con papel y lápiz, existen herramientas que
   simular manualmente un algoritmo paso a paso.
 - **Diagramas UML básicos**\
   representar estructuras y flujos de manera clara.
-
----
 
 ## Snippets rápidos
 
@@ -377,8 +361,6 @@ Funcion Sumar(x, y)
    devolver x + y
 FinFuncion
 ```
-
----
 
 ## Comandos
 
@@ -448,8 +430,6 @@ Procedimiento Saludar()
    Escribir "Hola!"
 FinProcedimiento
 ```
-
----
 
 ## Conceptos Claves
 

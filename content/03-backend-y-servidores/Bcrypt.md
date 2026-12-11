@@ -4,7 +4,7 @@
 
 ## ¿Qué es Bcrypt?
 
-**Bcrypt** es una función de _hashing_ diseñada para proteger contraseñas de manera segura.  
+**Bcrypt** es una función de _hashing_ diseñada para proteger contraseñas de manera segura.
 Se diferencia de otros algoritmos como **MD5** o **SHA-1** porque:
 
 - **Incluye un salt único** por cada hash, evitando ataques de tablas rainbow.
@@ -80,8 +80,6 @@ Se diferencia de otros algoritmos como **MD5** o **SHA-1** porque:
 - En proyectos que requieren velocidad extrema en el procesamiento.
 - Cuando tu organización ya ha adoptado Argon2 como estándar.
 
----
-
 ## Conceptos relacionados
 
 Antes de usar **Bcrypt**, es importante conocer algunos conceptos clave
@@ -114,8 +112,6 @@ corresponde al hash almacenado.
 Método de ataque donde un sistema prueba múltiples combinaciones
 posibles hasta encontrar la contraseña correcta. Bcrypt ayuda a
 mitigarlo al ser computacionalmente costoso.
-
----
 
 ## Herramientas recomendadas
 
@@ -151,8 +147,6 @@ npm install bcryptjs
 const bcrypt = require("bcryptjs");
 const hash = await bcrypt.hash("miClave123", 10);
 ```
-
----
 
 ## Snippets rápidos
 
@@ -194,8 +188,6 @@ if (await bcrypt.compare("otraClave456", hash)) {
 }
 ```
 
----
-
 ## Comandos
 
 ### 1. **Generar hash con número de salt rounds**
@@ -235,8 +227,6 @@ const isMatch = bcrypt.compareSync("password", hash);
 ```
 
 Útil en scripts pequeños o sin operaciones asíncronas.
-
----
 
 ## Conceptos Claves
 

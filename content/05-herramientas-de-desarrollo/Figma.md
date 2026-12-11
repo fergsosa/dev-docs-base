@@ -1,11 +1,8 @@
-
-## Figma
+# Figma
 
 ![Figma](../img/portada/figma.avif)
 
 Figma es una herramienta muy conocida en el mundo del diseño y desarrollo de interfaces. Si bien nació como un editor de diseño colaborativo en la nube, en los últimos años se ha consolidado como un recurso valioso también para programadores, ya que permite **documentar, prototipar y generar especificaciones de interfaces** de manera clara y compartida con equipos de desarrollo.
-
----
 
 ## ¿Qué es Figma?
 
@@ -58,8 +55,6 @@ Aunque Figma no es un entorno de programación como tal, sí requiere organizaci
 - **Aplicar principios de modularidad**\
   tal como en programación, para que los cambios sean escalables.
 
----
-
 ## Resumen rápido
 
 **✅ Fortalezas principales:**
@@ -85,8 +80,6 @@ Aunque Figma no es un entorno de programación como tal, sí requiere organizaci
 - Si se busca directamente generar código sin pasar por el diseño
 - En proyectos que no requieran prototipos visuales
 - Cuando se necesita trabajar sin conexión de forma prolongada
-
----
 
 ## Conceptos relacionados
 
@@ -128,8 +121,6 @@ Proceso de generar imágenes, íconos o vectores listos para usar en un proyecto
 
 Funcionalidad que permite ver propiedades CSS, Swift o XML directamente desde los elementos diseñados.
 
----
-
 ## Herramientas recomendadas
 
 Para un programador, no basta con manejar el editor de diseño: también es importante apoyarse en herramientas clave que facilitan el **puente entre diseño y código**.
@@ -159,8 +150,6 @@ Permite a los desarrolladores inspeccionar, copiar propiedades CSS, exportar ass
 ### FigJam:
 
 Herramienta de Figma para trabajo colaborativo en brainstorming, mapas de flujo y documentación ligera antes del diseño.
-
----
 
 ## Conceptos Claves
 

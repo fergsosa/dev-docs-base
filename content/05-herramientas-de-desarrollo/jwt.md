@@ -4,7 +4,7 @@
 
 ## ¿Qué es jsonwebtoken??
 
-**jsonwebtoken (JWT)** es una librería que implementa el estándar [JSON Web Token](https://jwt.io/).  
+**jsonwebtoken (JWT)** es una librería que implementa el estándar [JSON Web Token](https://jwt.io/).
 Un JWT es un **formato de token seguro, compacto y auto-contenido**, que permite transmitir información entre partes de forma confiable.
 
 **Se diferencia de otras soluciones como **cookies de sesión** o **tokens opacos** porque:**
@@ -73,8 +73,6 @@ Es conveniente usar JWT cuando:
 - **Dividir responsabilidades:**\
   un servicio emite tokens (auth service) y otros servicios los verifican.
 
----
-
 ## Resumen rápido
 
 **✅ Fortalezas principales:**
@@ -101,8 +99,6 @@ Es conveniente usar JWT cuando:
 - Cuando necesitas invalidación inmediata de tokens sin infraestructura extra.
 - Si no cuentas con experiencia en manejo de seguridad de tokens.
 
----
-
 ## Conceptos relacionados
 
 Antes de trabajar con **jsonwebtoken (JWT)**, conviene entender los siguientes conceptos:
@@ -117,12 +113,12 @@ Contiene el algoritmo de firma (ejemplo: `HS256`, `RS256`) y el tipo de token (`
 
 ### Payload (Cuerpo o claims):
 
-Datos que el token transporta, como `userId`, `role`, `exp` (expiración), entre otros.  
+Datos que el token transporta, como `userId`, `role`, `exp` (expiración), entre otros.
  _Importante: no almacenar información sensible aquí._
 
 ### Signature (Firma):
 
-Se genera a partir del header, payload y una clave secreta/privada.  
+Se genera a partir del header, payload y una clave secreta/privada.
  Sirve para verificar que el token no fue manipulado.
 
 ### Claims:
@@ -143,8 +139,6 @@ Clave usada para firmar y verificar el token. Puede ser simétrica (`HS256`) o a
 ### Expiración (`exp`):
 
 Tiempo límite de validez del token. Control esencial para la seguridad.
-
----
 
 ## Herramientas recomendadas
 
@@ -195,8 +189,6 @@ function authMiddleware(req, res, next) {
 module.exports = authMiddleware;
 ```
 
----
-
 ## Snippets rápidos
 
 Fragmentos de código comunes que se reutilizan con frecuencia:
@@ -236,8 +228,6 @@ app.use((req, res, next) => {
   }
 });
 ```
-
----
 
 ## Comandos
 
@@ -298,8 +288,6 @@ const token = jwt.sign({ role: "admin" }, "mi_secreto", {
   issuer: "miApp",
 });
 ```
-
----
 
 ## Conceptos Claves
 
@@ -373,7 +361,7 @@ JWT por sí mismo es **stateless**, no puede invalidarse. Para hacerlo se necesi
 Es la duración de validez del token. Importante porque:
 
 - Reduce riesgos si el token es robado.
-- Permite balancear seguridad y experiencia de usuario.  
+- Permite balancear seguridad y experiencia de usuario.
   Ejemplo: `{ expiresIn: "1h" }`.
 
 ---
@@ -384,12 +372,12 @@ Es la duración de validez del token. Importante porque:
 
 - Escalabilidad (no requiere almacenar sesiones).
 - Interoperabilidad entre sistemas.
-- Menor carga en memoria del servidor.  
+- Menor carga en memoria del servidor.
   Pero sacrifica la capacidad de invalidación inmediata.
 
 **12. ¿Qué problemas de seguridad pueden ocurrir si guardas datos sensibles en el payload de un JWT?**
 
-El payload no está cifrado, solo codificado en Base64.  
+El payload no está cifrado, solo codificado en Base64.
 Cualquiera que tenga el token puede leerlo, por lo tanto **no deben incluirse contraseñas, tarjetas o datos privados**.
 
 **13. ¿Qué es el ataque “alg=none” en JWT?**
@@ -411,5 +399,5 @@ if (req.user.role !== "admin") return res.status(403).send("Acceso denegado");
 
 **15. ¿Qué son los Refresh Tokens y por qué se usan con JWT?**
 
-Un **refresh token** es un token de larga duración que sirve para **obtener nuevos JWT de acceso** sin que el usuario deba loguearse otra vez.  
+Un **refresh token** es un token de larga duración que sirve para **obtener nuevos JWT de acceso** sin que el usuario deba loguearse otra vez.
 Se usan porque los JWT de acceso deben tener corta expiración por seguridad, y el refresh token permite renovar sin perder usabilidad.

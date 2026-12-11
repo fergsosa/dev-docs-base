@@ -4,7 +4,7 @@
 
 ## ¿Qué es MySQL?
 
-**MySQL** es un RDBMS **open source** que utiliza el **lenguaje SQL (Structured Query Language)** para gestionar y manipular datos.  
+**MySQL** es un RDBMS **open source** que utiliza el **lenguaje SQL (Structured Query Language)** para gestionar y manipular datos.
 Se destaca por su **velocidad, estabilidad y facilidad de uso**, lo que lo convierte en una opción sólida tanto para proyectos pequeños como para aplicaciones empresariales.
 
 **Diferencias clave frente a otros sistemas:**
@@ -21,7 +21,7 @@ Se destaca por su **velocidad, estabilidad y facilidad de uso**, lo que lo convi
 
 ## 2. ¿Para qué se usa?
 
-MySQL se utiliza principalmente para **almacenar, organizar y gestionar datos estructurados**.  
+MySQL se utiliza principalmente para **almacenar, organizar y gestionar datos estructurados**.
 Es especialmente útil en proyectos donde la **integridad de datos y las relaciones entre ellos son fundamentales**.
 
 **Contextos ideales:**
@@ -95,8 +95,6 @@ Para escribir buen código en MySQL y mantener una base de datos escalable y seg
 - Monitorea el **rendimiento y uso de recursos**.
 - Documenta la base de datos y su esquema.
 
----
-
 ## Resumen rápido
 
 **✅ Fortalezas principales:**
@@ -123,8 +121,6 @@ Para escribir buen código en MySQL y mantener una base de datos escalable y seg
 - Aplicaciones muy pequeñas o locales (SQLite es más simple).
 - Cuando necesitas funcionalidades avanzadas de PostgreSQL.
 
----
-
 ## Conceptos relacionados
 
 Antes de comenzar a trabajar con MySQL, es importante familiarizarse con ciertos conceptos fundamentales que facilitarán el diseño y manejo de bases de datos.
@@ -137,7 +133,7 @@ Un contenedor que organiza y almacena datos relacionados.
 
 ### 2. Tabla (Table)
 
-Estructura que almacena datos en **filas (rows)** y **columnas (columns)**.  
+Estructura que almacena datos en **filas (rows)** y **columnas (columns)**.
 Cada fila es un registro y cada columna representa un atributo.
 
 > **Ejemplo:** una tabla `usuarios` con columnas como `id`, `nombre`, `email`.\_
@@ -161,7 +157,7 @@ Representa un tipo de dato específico en la tabla.
 
 ### 5. Llave Primaria (Primary Key)
 
-Columna o conjunto de columnas que **identifican de forma única** a cada registro en una tabla.  
+Columna o conjunto de columnas que **identifican de forma única** a cada registro en una tabla.
 Generalmente se llama `id`.
 
 > _Ejemplo: `id` en la tabla `usuarios`._
@@ -185,7 +181,7 @@ Definen el tipo de valor que se puede almacenar en una columna. Algunos tipos co
 
 ### 8. Consultas SQL (Queries)
 
-Instrucciones para interactuar con la base de datos.  
+Instrucciones para interactuar con la base de datos.
 Los principales tipos son:
 
 - **DDL (Data Definition Language):** \
@@ -220,8 +216,6 @@ Combinan datos de varias tablas basadas en una relación común:
   inverso del LEFT JOIN.
 - **FULL JOIN:**\
   devuelve todos los registros de ambas tablas (no soportado directamente en MySQL).
-
----
 
 ## Herramientas recomendadas
 
@@ -296,8 +290,6 @@ Para trabajar de forma eficiente con MySQL, estas son las herramientas clave que
 | CLI MySQL         | Terminal         | Administración avanzada y scripting          |
 | VS Code + Plugins | Editor de código | Consultas y edición de scripts SQL           |
 | Docker            | Virtualización   | Entornos de desarrollo aislados              |
-
----
 
 ## Snippets rápidos
 
@@ -380,8 +372,6 @@ mysqldump -u root -p tienda > backup.sql    # Crear respaldo
 mysql -u root -p tienda < backup.sql        # Restaurar respaldo
 ```
 
----
-
 ## Comandos
 
 Resumen de comandos clave con ejemplos **cortos y directos**.
@@ -436,8 +426,6 @@ SELECT * FROM A INNER JOIN B ON A.id = B.a_id;        -- Joins
 > SELECT * FROM usuarios LIMIT 5;
 > ```
 
----
-
 ## Conceptos Claves
 
 ### 🟢 Básico
@@ -490,11 +478,11 @@ CREATE TABLE pedidos (
 **3. Diferencia entre VARCHAR y CHAR**
 
 - **CHAR(n):**\
-  Guarda cadenas con longitud fija. Completa con espacios si el valor es más corto.  
+  Guarda cadenas con longitud fija. Completa con espacios si el valor es más corto.
   **_Uso:_** Ideal para campos con longitud constante (códigos, abreviaturas).
 
 - **VARCHAR(n):**\
-  Guarda cadenas con longitud variable. Solo utiliza el espacio necesario.  
+  Guarda cadenas con longitud variable. Solo utiliza el espacio necesario.
   **_Uso:_** Ideal para campos como nombres, correos o direcciones.
 
 | Tipo        | Tamaño fijo | Tamaño variable |

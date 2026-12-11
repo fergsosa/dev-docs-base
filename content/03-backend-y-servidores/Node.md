@@ -4,7 +4,7 @@
 
 ## ¿Qué es Node.js?
 
-Node.js es un **entorno de ejecución de JavaScript** que se ejecuta **fuera del navegador**, construido sobre el motor V8 de Google Chrome.  
+Node.js es un **entorno de ejecución de JavaScript** que se ejecuta **fuera del navegador**, construido sobre el motor V8 de Google Chrome.
 Permite usar JavaScript en el **lado del servidor** para crear aplicaciones escalables y rápidas.
 
 **Diferencias clave:**
@@ -375,9 +375,9 @@ nvm use 14.17.0       # usar la versión n°
 
 **1. Explica qué es Node.js y describe cómo maneja las operaciones de entrada y salida de manera no bloqueante.**
 
-Node.js es un entorno de ejecución de JavaScript del lado del servidor construido sobre el motor V8 de Google Chrome.  
-Se caracteriza por ser **event-driven** (basado en eventos) y **non-blocking** (no bloqueante).  
-Esto significa que las operaciones de entrada/salida (E/S) como lecturas de archivos, consultas a bases de datos o peticiones HTTP **no detienen la ejecución del programa**.  
+Node.js es un entorno de ejecución de JavaScript del lado del servidor construido sobre el motor V8 de Google Chrome.
+Se caracteriza por ser **event-driven** (basado en eventos) y **non-blocking** (no bloqueante).
+Esto significa que las operaciones de entrada/salida (E/S) como lecturas de archivos, consultas a bases de datos o peticiones HTTP **no detienen la ejecución del programa**.
 En lugar de esperar la finalización de una tarea, Node.js utiliza **callbacks**, **promesas** o `async/await` para manejar los resultados cuando están listos.
 
 **Ejemplo:**
@@ -430,7 +430,7 @@ import express from "express";
 
 **3. Describe la función del Event Loop en Node.js y cómo se relaciona con la concurrencia.**
 
-El **Event Loop** es el núcleo de Node.js encargado de gestionar tareas **asincrónicas**.  
+El **Event Loop** es el núcleo de Node.js encargado de gestionar tareas **asincrónicas**.
 Permite que Node.js maneje múltiples operaciones concurrentes sin usar múltiples hilos directamente.
 
 **Flujo básico:**
@@ -526,7 +526,7 @@ Datos obtenidos
 
 **8. ¿Qué son los streams en Node.js y en qué casos se recomienda utilizarlos?**
 
-Los **streams** permiten procesar datos de manera **fragmentada**, sin cargar todo en memoria.  
+Los **streams** permiten procesar datos de manera **fragmentada**, sin cargar todo en memoria.
 Se usan para manejar **grandes cantidades de datos**, como archivos o videos.
 
 **Tipos de streams:**
@@ -588,7 +588,7 @@ app.post("/usuarios", validarNombre, (req, res) => res.send("Usuario creado"));
 
 **11. Gestión de memoria y fugas en Node.js.**
 
-Node.js usa **V8 Garbage Collector** para liberar memoria no utilizada.  
+Node.js usa **V8 Garbage Collector** para liberar memoria no utilizada.
 **Memory leaks** ocurren cuando variables no se liberan adecuadamente.
 
 **Herramientas para detectarlos:**

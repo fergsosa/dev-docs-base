@@ -5,8 +5,6 @@
 
 Eleventy, conocido también como **11ty**, es un generador de sitios estáticos (SSG - _Static Site Generator_) que se enfoca en la **simplicidad**, la **flexibilidad** y la **velocidad**. Es ideal para desarrolladores que desean crear sitios web rápidos y optimizados sin la complejidad de frameworks más grandes.
 
----
-
 ## ¿Qué es Eleventy?
 
 Eleventy es una herramienta que convierte archivos de contenido como **Markdown**, **HTML**, **Nunjucks**, **Liquid**, entre otros, en un sitio web estático listo para desplegar.
@@ -82,8 +80,6 @@ Eleventy se utiliza principalmente para crear sitios web donde el contenido es e
 - **Automatizar el deploy** con servicios como Netlify o Vercel.
 - **Comentar y documentar** el código para futuros mantenimientos.
 
----
-
 ## Resumen rápido
 
 **✅ Fortalezas principales:**
@@ -110,8 +106,6 @@ Eleventy se utiliza principalmente para crear sitios web donde el contenido es e
 - Aplicaciones con datos en tiempo real.
 - Proyectos con lógica compleja de backend.
 - Sistemas que requieren muchas integraciones dinámicas.
-
----
 
 ## Conceptos relacionados
 
@@ -158,8 +152,6 @@ Lenguaje de marcado ligero usado para escribir contenido fácilmente, que Eleven
 
 Proceso de generar los archivos estáticos y subirlos a un servidor o servicio de hosting.
 
----
-
 ## Herramientas recomendadas
 
 Estas herramientas y servicios facilitan la creación, gestión y despliegue de proyectos Eleventy:
@@ -201,8 +193,6 @@ Para control de versiones y colaboración en proyectos.
 Para optimizar imágenes y reducir el tamaño de los archivos del sitio.
 
 > Combinando estos conceptos y herramientas, podrás construir sitios web **eficientes, rápidos y fáciles de mantener** con Eleventy.
-
----
 
 ## Snippets rápidos
 
@@ -262,8 +252,6 @@ eleventyConfig.addFilter("upper", function (value) {
 });
 ```
 
----
-
 ## Comandos
 
 ### 1. Instalar Eleventy
@@ -321,8 +309,6 @@ netlify deploy --prod
 
 > Estos snippets y comandos cubren la mayoría de las necesidades iniciales para desarrollar un proyecto con Eleventy de manera rápida y organizada.
 
----
-
 ## Conceptos Claves
 
 ### 🟢 Básico
@@ -362,7 +348,7 @@ mi-proyecto/
 
 **3. ¿Qué son los templates en Eleventy y cuáles tipos de plantillas soporta?**
 
-Los **templates** (plantillas) definen la **estructura y el diseño** de las páginas.  
+Los **templates** (plantillas) definen la **estructura y el diseño** de las páginas.
 Eleventy soporta varios lenguajes de plantillas, incluyendo:
 
 - **Markdown** (`.md`)
@@ -476,7 +462,7 @@ eleventyConfig.addShortcode("userCard", function (name, role) {
 {% userCard "Fernando", "Desarrollador" %}
 ```
 
-> **Regla general:**  
+> **Regla general:**
 > Usa **filters** para modificar datos y **shortcodes** para generar bloques HTML.
 
 ---
@@ -510,7 +496,7 @@ eleventyConfig.addShortcode("userCard", function (name, role) {
 
 **9. ¿Qué es el archivo `.eleventy.js` y qué tipo de configuraciones se pueden definir allí?**
 
-Es el **archivo principal de configuración** de Eleventy.  
+Es el **archivo principal de configuración** de Eleventy.
 Permite personalizar el comportamiento del proyecto, como:
 
 - Directorios de entrada y salida.
@@ -538,7 +524,7 @@ module.exports = function (eleventyConfig) {
 
 **10. Menciona buenas prácticas para organizar archivos y carpetas en un proyecto Eleventy de mediana escala.**
 
-- **Separar contenido de plantillas:**  
+- **Separar contenido de plantillas:**
   `posts/` para contenido y `_includes/` para layouts.
 - **Usar `_data/`** para datos globales y centralizados.
 - **Crear subcarpetas temáticas** si el sitio tiene muchas secciones.

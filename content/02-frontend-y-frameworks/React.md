@@ -5,11 +5,9 @@
 
 React es una de las bibliotecas más populares para construir interfaces de usuario dinámicas y reactivas. Fue desarrollada por **Facebook (Meta)** y actualmente es mantenida por la comunidad y la empresa. Su principal objetivo es **facilitar la creación de interfaces escalables, reutilizables y fáciles de mantener**.
 
----
-
 ## ¿Qué es React?
 
-React es una **biblioteca de JavaScript** enfocada exclusivamente en la **capa de la vista (UI)** de una aplicación.  
+React es una **biblioteca de JavaScript** enfocada exclusivamente en la **capa de la vista (UI)** de una aplicación.
 A diferencia de frameworks completos como Angular o Vue, React **no impone una estructura estricta**, permitiendo mayor flexibilidad para integrar librerías externas según las necesidades del proyecto.
 
 **Diferencias clave frente a otros:**
@@ -83,8 +81,6 @@ src/
 - Implementar **testing** (ej. Jest, React Testing Library).
 - Documentar los componentes y funciones clave.
 
----
-
 ## Resumen rápido
 
 **✅ Fortalezas principales:**
@@ -111,8 +107,6 @@ src/
 - Páginas estáticas simples.
 - Proyectos con recursos limitados donde la complejidad de React no es necesaria.
 - Cuando se busca una solución "todo en uno" sin depender de librerías externas.
-
----
 
 ## Conceptos relacionados
 
@@ -179,8 +173,6 @@ Empaquetadores y servidores de desarrollo para optimizar el proyecto.
 Métodos para consumir datos externos dentro de una aplicación React.
 
 > 💡 **Consejo:** Tener bases sólidas en **JavaScript moderno** es esencial antes de aprender React.
-
----
 
 ## Herramientas recomendadas
 
@@ -250,8 +242,6 @@ React por sí solo no incluye todo lo necesario para un proyecto completo. Estas
 
 > 🚀 Con estas herramientas y conceptos, podrás crear aplicaciones React escalables, rápidas y listas para producción.
 
----
-
 ## Flujo básico de un proyecto React
 
 ### 1. Inicializar proyecto:
@@ -302,8 +292,6 @@ function App() {
 
 export default App;
 ```
-
----
 
 ## Snippets rápidos
 
@@ -468,8 +456,6 @@ function App() {
 }
 ```
 
----
-
 ## Comandos
 
 ### Referencia rápida de comandos
@@ -563,8 +549,6 @@ git commit -m "feat: inicialización proyecto React"
 git remote add origin <URL_REPOSITORIO>
 git push -u origin main
 ```
-
----
 
 ## Conceptos Claves
 
@@ -820,12 +804,12 @@ return (
 
 **15. Estrategias de optimización de rendimiento**
 
-1. **React.memo:**  
+1. **React.memo:**
    Memoriza componentes para evitar renderizados innecesarios.
 
 2. **useCallback y useMemo:**
    - `useCallback` → Memoriza funciones.
    - `useMemo` → Memoriza cálculos costosos.
 
-3. **Code splitting:**  
+3. **Code splitting:**
    Carga diferida de componentes con `React.lazy`.

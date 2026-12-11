@@ -64,8 +64,6 @@ Usar GitHub Actions es más conveniente cuando:
 - **Documentar los workflows**\
   y mantener versiones actualizadas de las dependencias.
 
----
-
 ## Resumen rápido
 
 **✅ Fortalezas principales:**
@@ -92,8 +90,6 @@ Usar GitHub Actions es más conveniente cuando:
 - Si se requiere infraestructura dedicada o privada.
 - Cuando el código no está en GitHub.
 - Si los pipelines son altamente personalizados o demandan control avanzado.
-
----
 
 ## Conceptos relacionados
 
@@ -143,8 +139,6 @@ archivos generados por un workflow que pueden almacenarse o compartirse entre jo
 
 técnica que permite ejecutar el mismo job en múltiples combinaciones de versiones o entornos (por ejemplo, distintas versiones de Node.js).
 
----
-
 ## Herramientas recomendadas
 
 Estas herramientas y servicios complementan o mejoran el desarrollo, depuración y mantenimiento de workflows:
@@ -190,8 +184,6 @@ Para extender la automatización e integrar GitHub Actions con otros sistemas.
 Permiten gestionar despliegues controlados por entorno (staging, producción, etc.).
 
 > Esta referencia técnica te proporciona los fundamentos y herramientas esenciales para **entender, crear y mantener** flujos de trabajo eficientes en GitHub Actions.
-
----
 
 ## Variables más utilizadas
 
@@ -273,8 +265,6 @@ Permiten gestionar despliegues controlados por entorno (staging, producción, et
 | `PATH`   | Variable PATH estándar del sistema.               |
 | `PWD`    | Directorio actual de trabajo.                     |
 
----
-
 ## Estructura básica
 
 Estructura básica de un archivo de GitHub Action (`.yml`)
@@ -331,8 +321,6 @@ jobs:       # "Define los trabajos"
 | `run`     | `npm install`             | Ejecuta comandos       |
 | `with`    | parámetros opcionales     | Define configuraciones |
 | `env`     | variables globales        | Configura entorno      |
-
----
 
 ## Comandos
 
@@ -454,8 +442,6 @@ jobs:
 ```
 
 > Estos snippets proporcionan una **referencia rápida y práctica** para la mayoría de tareas comunes en GitHub Actions, desde la ejecución básica hasta la automatización avanzada.
-
----
 
 ## Conceptos Claves
 

@@ -4,8 +4,6 @@
 
 JavaScript es uno de los lenguajes de programación más populares y fundamentales en el desarrollo web moderno. Su versatilidad y gran comunidad lo convierten en una herramienta clave para programadores de todos los niveles.
 
----
-
 ## ¿Qué es JavaScript?
 
 JavaScript (JS) es un **lenguaje de programación interpretado**, **orientado a objetos** y **basado en eventos**, diseñado inicialmente para dotar de interactividad a las páginas web.
@@ -89,8 +87,6 @@ JavaScript es la mejor elección en los siguientes escenarios:
 - **MVC/MVVM:**\
   Separar la lógica de negocio de la interfaz de usuario.
 
----
-
 ## Resumen rápido
 
 **✅ Fortalezas principales:**
@@ -118,8 +114,6 @@ JavaScript es la mejor elección en los siguientes escenarios:
 - Aplicaciones que requieren cálculos complejos y alto rendimiento.
 - Sistemas embebidos o de bajo nivel.
 - Proyectos donde la seguridad extrema es la prioridad principal.
-
----
 
 ## Conceptos relacionados
 
@@ -203,8 +197,6 @@ JavaScript es **_single-threaded_** pero puede manejar tareas asíncronas.
 - **Clean Code:**\
   Código limpio, legible y mantenible.
 
----
-
 ## Herramientas recomendadas
 
 Estas herramientas te ayudarán a **desarrollar, depurar y optimizar** proyectos en JavaScript de manera profesional.
@@ -276,8 +268,6 @@ Estas herramientas te ayudarán a **desarrollar, depurar y optimizar** proyectos
   Probar APIs y endpoints.
 - **Docker:**\
   Contenerizar aplicaciones y entornos.
-
----
 
 ## Snippets rápidos
 
@@ -401,8 +391,6 @@ import { saludar } from "./archivo.js";
 console.log(saludar("Carlos"));
 ```
 
----
-
 ## Comandos
 
 Sintaxis y comandos básicos **cortos y directos** para uso diario.
@@ -525,8 +513,6 @@ console.warn("Advertencia");
 console.error("Error crítico");
 console.table([{ nombre: "Ana" }, { nombre: "Luis" }]); // Tabla
 ```
-
----
 
 ## Conceptos Claves
 

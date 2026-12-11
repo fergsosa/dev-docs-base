@@ -5,8 +5,6 @@
 
 > Express.js es uno de los frameworks más populares para construir aplicaciones web y APIs en Node.js. Es conocido por su **simplicidad, flexibilidad y rapidez**, lo que lo convierte en una herramienta ideal tanto para desarrolladores principiantes como para proyectos de gran escala.
 
----
-
 ## ¿Qué es Express?
 
 **Express.js** es un _framework minimalista_ para Node.js que proporciona herramientas para gestionar el enrutamiento, solicitudes HTTP, middleware y la creación de APIs.
@@ -20,7 +18,7 @@
 
 ## 2. ¿Para qué se usa?
 
-Express se utiliza principalmente para desarrollar aplicaciones que requieren un **backend basado en JavaScript**.  
+Express se utiliza principalmente para desarrollar aplicaciones que requieren un **backend basado en JavaScript**.
 Algunos contextos donde se aplica mejor:
 
 - **APIs REST** para aplicaciones web o móviles.
@@ -91,8 +89,6 @@ Para escribir buen código en Express, considera lo siguiente:
   - Usar `helmet` y `cors` para proteger la API.
   - Configurar HTTPS cuando sea necesario.
 
----
-
 ## Resumen rápido
 
 **✅ Fortalezas principales:**
@@ -118,8 +114,6 @@ Para escribir buen código en Express, considera lo siguiente:
 
 - Proyectos muy grandes donde se necesita un framework con reglas y convenciones claras.
 - Cuando se prefiere un framework más completo y con soporte integrado, como _NestJS_, _Django_ o _Rails_.
-
----
 
 ## Conceptos relacionados
 
@@ -234,8 +228,6 @@ mongoose
   .catch((err) => console.error(err));
 ```
 
----
-
 ## Herramientas recomendadas
 
 Estas herramientas facilitan el desarrollo, pruebas y despliegue de aplicaciones con Express:
@@ -337,8 +329,6 @@ git push origin main
 - Plataformas para **desplegar aplicaciones Express** en la nube.
 - Beneficios: fácil integración con GitHub, escalabilidad automática y configuración mínima.
 
----
-
 ## Snippets rápidos
 
 **Servidor básico:**
@@ -411,8 +401,6 @@ import dotenv from "dotenv";
 dotenv.config();
 console.log(process.env.PORT);
 ```
-
----
 
 ## Comandos
 
@@ -498,8 +486,6 @@ const express = require("express");
 ```javascript copy
 app.listen(3000, () => console.log("Servidor corriendo"));
 ```
-
----
 
 ## Conceptos Claves
 

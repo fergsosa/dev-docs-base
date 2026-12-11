@@ -2,10 +2,8 @@
 
 ![Zod](../img/portada/zod.avif)
 
-Zod es una librería de validación y definición de esquemas para **TypeScript y JavaScript**. Permite describir la forma de datos (objetos, arrays, strings, números, etc.) y validarlos de manera **segura, tipada y declarativa**.  
+Zod es una librería de validación y definición de esquemas para **TypeScript y JavaScript**. Permite describir la forma de datos (objetos, arrays, strings, números, etc.) y validarlos de manera **segura, tipada y declarativa**.
 A diferencia de otras alternativas, Zod no solo valida en tiempo de ejecución, sino que también **infiera automáticamente los tipos de TypeScript** a partir de los esquemas.
-
----
 
 ## 1. ¿Qué es Zod?
 
@@ -48,8 +46,6 @@ Con Zod se pueden construir:
 - **Usar inferencias de tipos** (`z.infer<typeof esquema>`) para evitar inconsistencias.
 - **Componer esquemas complejos** usando objetos anidados y uniones (`z.union`, `z.intersection`).
 
----
-
 ## Resumen rápido
 
 **✅ Fortalezas principales:**
@@ -77,8 +73,6 @@ Con Zod se pueden construir:
 - Si ya existe una librería de validación consolidada en el stack del proyecto.
 - En casos donde se necesita un ecosistema más amplio de plugins y soporte.
 
----
-
 ## Conceptos relacionados
 
 Antes de trabajar con Zod, conviene tener claros algunos conceptos básicos:
@@ -102,8 +96,6 @@ Mientras que TypeScript solo valida en tiempo de compilación, Zod valida datos 
 ### Composición de esquemas:
 
 Zod permite combinar, extender o refinar esquemas para crear estructuras más complejas (objetos anidados, uniones, intersecciones, etc.).
-
----
 
 ## Herramientas recomendadas
 
@@ -135,8 +127,6 @@ Mejora la experiencia de autocompletado y resaltado de errores.
 
 > ⚡ Consejo: La combinación **Zod + TypeScript + tRPC/React Hook Form** es considerada una de las más poderosas para desarrollar aplicaciones seguras y con validación tipada extremo a extremo.
 
----
-
 ## Snippets rápidos
 
 Fragmentos de código comunes que se usan con frecuencia en Zod:
@@ -161,8 +151,6 @@ usuario.parse({                               # Validación de datos
   password: "123456",
 });
 ```
-
----
 
 ## Comandos
 
@@ -193,8 +181,6 @@ type Usuario = z.infer<typeof usuario>; # Inferencia de tipos (TypeScript)
 ```
 
 > ✅ Con estos snippets y comandos ya podés cubrir **80% de los casos comunes en Zod** de manera rápida y segura.
-
----
 
 ## Conceptos Claves
 

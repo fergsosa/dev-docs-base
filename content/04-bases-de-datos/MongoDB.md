@@ -8,14 +8,14 @@ MongoDB es un **sistema de gestión de bases de datos NoSQL** que almacena la in
 
 **Se diferencia de bases de datos relacionales como **MySQL** o **PostgreSQL** en varios aspectos clave:**
 
-- **Estructura flexible:**  
-  No requiere un esquema fijo como las tablas en SQL.  
+- **Estructura flexible:**
+  No requiere un esquema fijo como las tablas en SQL.
   Cada documento puede tener campos distintos y anidados.
-- **Alta escalabilidad horizontal:**  
+- **Alta escalabilidad horizontal:**
   Permite distribuir datos en múltiples servidores (**sharding**) para manejar grandes volúmenes.
-- **Consultas potentes:**  
+- **Consultas potentes:**
   Uso de operadores avanzados para búsquedas complejas sin necesidad de `JOIN`.
-- **Velocidad en datos no estructurados:**  
+- **Velocidad en datos no estructurados:**
   Ideal para datos que cambian con frecuencia o no tienen una estructura definida.
 
 ## ¿Para qué se usa?
@@ -32,18 +32,18 @@ MongoDB es ideal para proyectos que requieren **agilidad** y **flexibilidad en e
 
 ## ¿Qué puedo construir con MongoDB?
 
-Con MongoDB puedes crear desde **aplicaciones simples** hasta **sistemas empresariales complejos**.  
+Con MongoDB puedes crear desde **aplicaciones simples** hasta **sistemas empresariales complejos**.
 Algunos ejemplos incluyen:
 
-- **E-commerce:**  
+- **E-commerce:**
   Gestión de productos, carritos de compra y pedidos.
-- **Sistemas de mensajería:**  
+- **Sistemas de mensajería:**
   Chats en tiempo real con datos no estructurados.
-- **Plataformas de análisis:**  
+- **Plataformas de análisis:**
   Procesamiento de datos de sensores o transacciones.
-- **APIs modernas:**  
+- **APIs modernas:**
   Backends escalables para apps móviles y web.
-- **Sistemas de recomendación:**  
+- **Sistemas de recomendación:**
   Basados en datos de usuarios y patrones de uso.
 
 ## ¿Cuándo es más conveniente usarlo?
@@ -87,8 +87,6 @@ Para trabajar eficientemente con MongoDB, sigue estas recomendaciones:
 - Habilita **autenticación y cifrado** de datos.
 - Nunca expongas la base de datos directamente a internet sin protección.
 
----
-
 ## Resumen rápido
 
 > Síntesis rápida de lo aprendido sobre MongoDB.
@@ -117,8 +115,6 @@ Para trabajar eficientemente con MongoDB, sigue estas recomendaciones:
 - Sistemas financieros o con **alta integridad transaccional**.
 - Proyectos con **relaciones complejas** y normalización estricta.
 - Cuando la estructura de datos es muy estable y no requiere flexibilidad.
-
----
 
 ## Conceptos relacionados
 
@@ -215,8 +211,6 @@ db.usuarios.aggregate([
 - Técnica de **escalamiento horizontal**.
 - Distribuye datos en múltiples servidores para manejar grandes volúmenes.
 
----
-
 ## Herramientas recomendadas
 
 Para trabajar con MongoDB de forma eficiente, estas son las herramientas más importantes:
@@ -240,7 +234,7 @@ Plataforma en la nube para gestionar bases de datos MongoDB.
 - Alta disponibilidad global.
 - Seguridad integrada.
 
-> Uso recomendado: hosting de bases de datos para producción y pruebas.  
+> Uso recomendado: hosting de bases de datos para producción y pruebas.
 > Registro gratuito: [https://www.mongodb.com/cloud/atlas](https://www.mongodb.com/cloud/atlas)
 
 ### 3. Extensión MongoDB for VS Code
@@ -248,7 +242,7 @@ Plataforma en la nube para gestionar bases de datos MongoDB.
 - Permite **conectarse a bases de datos** directamente desde Visual Studio Code.
 - Ejecuta consultas y explora colecciones sin salir del editor.
 
-> Instalar desde el Marketplace de VS Code:  
+> Instalar desde el Marketplace de VS Code:
 > `MongoDB for VS Code`
 
 ### 4. Mongoose (ODM para Node.js)
@@ -310,8 +304,6 @@ docker run -d -p 27017:27017 --name my-mongo mongo
 | **Robo 3T**           | Cliente ligero de MongoDB           | GUI            |
 | **Docker**            | MongoDB en contenedor               | Virtualización |
 | **Mongosh**           | Interacción con MongoDB en terminal | CLI            |
-
----
 
 ## Snippets rápidos
 
@@ -383,8 +375,6 @@ const coleccion = db.collection("usuarios");
 
 await coleccion.insertOne({ nombre: "Carlos", edad: 30 });
 ```
-
----
 
 ## Comandos
 
@@ -502,8 +492,6 @@ mongoimport --db mi_base --collection usuarios --file usuarios.json
 | Contar documentos  | `db.usuarios.countDocuments()`                |
 | Agregar datos      | `db.usuarios.aggregate([...])`                |
 
----
-
 ## Conceptos Claves
 
 ### 🟢 Básico
@@ -562,7 +550,7 @@ Es el identificador único que MongoDB asigna automáticamente a cada documento 
 
 Esto asegura **unicidad global** sin necesidad de un servidor central.
 
-> **Ejemplo:**  
+> **Ejemplo:**
 > `64f83d2a8d9b4e7cbb123456`
 
 **5. Crear un índice**
@@ -574,7 +562,7 @@ db.usuarios.createIndex({ email: 1 });
 - **`1`** = Orden ascendente.
 - **`-1`** = Orden descendente.
 
-> **Importancia:**  
+> **Importancia:**
 > Los índices aceleran la búsqueda de documentos, evitando que MongoDB recorra toda la colección (**full collection scan**).
 
 ---

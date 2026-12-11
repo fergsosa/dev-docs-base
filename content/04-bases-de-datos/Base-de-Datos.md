@@ -5,14 +5,14 @@
 
 ## ¿Qué es Base de Datos?
 
-Una **base de datos** es un sistema que **almacena información de manera estructurada** para que pueda ser consultada, actualizada y administrada fácilmente.  
+Una **base de datos** es un sistema que **almacena información de manera estructurada** para que pueda ser consultada, actualizada y administrada fácilmente.
 Su objetivo principal es **centralizar datos** y permitir que múltiples usuarios o sistemas accedan a ellos de forma **segura y coherente**.
 
 > Ejemplo: Una tienda en línea utiliza una base de datos para guardar información de usuarios, productos, pedidos y pagos.
 
 ### 2. ¿Para qué se usa?
 
-Las bases de datos se usan para **gestionar información crítica** en diferentes entornos.  
+Las bases de datos se usan para **gestionar información crítica** en diferentes entornos.
 Son especialmente útiles cuando se requiere:
 
 - **Almacenamiento centralizado y persistente** de datos.
@@ -32,7 +32,7 @@ Son especialmente útiles cuando se requiere:
 
 ### 3. ¿Qué puedo construir con Base de Datos?
 
-Con bases de datos se pueden construir aplicaciones que **gestionen información dinámica**.  
+Con bases de datos se pueden construir aplicaciones que **gestionen información dinámica**.
 Algunos ejemplos prácticos:
 
 - **Gestión de usuarios:**\
@@ -67,7 +67,7 @@ Algunos ejemplos prácticos:
 - **APIs externas:**\
   Cuando no es necesario gestionar datos internamente.
 
-> **Regla general:**  
+> **Regla general:**
 > Si tu aplicación depende de datos que deben **perdurar y mantenerse organizados**, utiliza una base de datos.
 
 ### Buenas prácticas recomendadas
@@ -135,8 +135,6 @@ Para trabajar con bases de datos de forma eficiente y segura, se recomienda segu
 - Para **prototipos simples** que no requieren persistencia.
 - Cuando se manejan **datos estáticos** que no cambian con frecuencia.
 - En proyectos pequeños donde un archivo JSON o CSV es suficiente.
-
----
 
 ## Conceptos relacionados
 
@@ -209,8 +207,6 @@ Copia de seguridad de los datos para prevenir pérdidas.
 ### Motor de Base de Datos (DBMS
 
 Software que gestiona la base de datos, como MySQL, PostgreSQL o MongoDB.
-
----
 
 ## Herramientas recomendadas
 
@@ -297,8 +293,6 @@ Facilitan la integración del desarrollo con la base de datos:
 - **Prisma Extension:**\
    Integración para trabajar con Prisma ORM.
 
----
-
 ## Snippets rápidos
 
 Fragmentos de código que se usan con frecuencia en proyectos de bases de datos:
@@ -358,8 +352,6 @@ SELECT nombre, email FROM usuarios WHERE activo = 1;
 const usuario = await Usuario.findOne({ email: "ana@example.com" });
 console.log(usuario);
 ```
-
----
 
 ## Comandos
 
@@ -447,8 +439,6 @@ db.users.updateOne({nombre: "Ana"}, {$set: {edad: 31}})  # Actualizar
 db.users.deleteOne({nombre: "Ana"})  # Eliminar
 ```
 
----
-
 ## Conceptos Claves
 
 ### 🟢 Básico
@@ -469,8 +459,8 @@ db.users.deleteOne({nombre: "Ana"})  # Eliminar
 - No requiere un esquema fijo.
 - Ejemplo: MongoDB, Redis, Cassandra.
 
-> **Resumen:**  
-> SQL → Datos estructurados y relaciones complejas.  
+> **Resumen:**
+> SQL → Datos estructurados y relaciones complejas.
 > NoSQL → Datos flexibles y escalabilidad horizontal.
 
 ### 2. Normalización
@@ -492,7 +482,7 @@ La **normalización** es el proceso de **organizar datos** para minimizar la red
 
 - Cumple la 2FN y **no tiene dependencias transitivas**, es decir, que un campo no dependa de otro campo no clave.
 
-> **Importancia:**  
+> **Importancia:**
 > Reduce redundancia, evita inconsistencias y mejora el rendimiento.
 
 ### 3. Tipos de relaciones
@@ -518,7 +508,7 @@ clientes.id = pedidos.cliente_id
 **Muchos a muchos (N:M):**
 
 - Varios registros de una tabla se relacionan con **varios registros** de otra.
-- _Ejemplo:_ Estudiantes y cursos (un estudiante puede inscribirse en muchos cursos y viceversa).  
+- _Ejemplo:_ Estudiantes y cursos (un estudiante puede inscribirse en muchos cursos y viceversa).
   Se necesita una **tabla intermedia**:
 
 ```sql
@@ -570,7 +560,7 @@ Un **índice** es una estructura que **acelera la búsqueda de datos** en una ta
 - Consume espacio adicional en disco.
 - Puede **ralentizar operaciones de escritura** (`INSERT`, `UPDATE`, `DELETE`).
 
-> **Consejo:**  
+> **Consejo:**
 > Usa índices en columnas que se consulten frecuentemente, pero no abuses de ellos.
 
 ### 7. Transacciones y Propiedades ACID

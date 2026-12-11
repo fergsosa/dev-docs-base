@@ -119,8 +119,6 @@ Parámetros configurables para evitar subidas de archivos demasiado grandes que 
 
 Peticiones sin archivo, extensiones no válidas, archivos demasiado pesados, rutas inexistentes, etc.
 
----
-
 ## Herramientas recomendadas
 
 Para trabajar de manera más productiva y segura con express-fileupload, se recomienda apoyarse en un conjunto de herramientas y librerías:
@@ -163,8 +161,6 @@ Middleware para reforzar la seguridad de las rutas de subida.
 - _Multer_ (alternativa) si el proyecto crece y se necesita más control.
 
 > Con estas bases y herramientas, se puede implementar un sistema de subida de archivos robusto, escalable y seguro usando express-fileupload.
-
----
 
 ## Snippets rápidos
 
@@ -217,8 +213,6 @@ app.post("/multiple", (req, res) => {
 });
 ```
 
----
-
 ## Comandos
 
 ### 1. Acceder a archivos
@@ -261,8 +255,6 @@ Array.isArray(req.files.files); // true si son múltiples
 > ✅ Estos comandos cubren la mayoría de los casos prácticos al usar
 > **express-fileupload**: configuración, acceso, validación y guardado de
 > archivos.
-
----
 
 ## Conceptos Claves
 

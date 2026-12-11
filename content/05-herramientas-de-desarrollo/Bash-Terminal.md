@@ -114,8 +114,6 @@ cp archivo.txt respaldo/ && echo "Copia exitosa"
 - Sistemas que requieren cálculos complejos o programación orientada a objetos.
 - Proyectos donde la legibilidad del código sea prioritaria.
 
----
-
 ## Conceptos relacionados
 
 Antes de usar Bash de forma efectiva, es importante comprender algunos conceptos esenciales:
@@ -167,8 +165,6 @@ Programas que se ejecutan en el sistema; se pueden controlar con `ps`, `kill`, `
 ### Comodines / Wildcards:
 
 Símbolos que representan uno o varios caracteres (`*`, `?`) en nombres de archivos.
-
----
 
 ## Herramientas recomendadas
 
@@ -232,8 +228,6 @@ Buscar archivos y directorios según criterios específicos.
 
 > Estas herramientas permiten **maximizar la eficiencia en la línea de comandos**, automatizar tareas y trabajar en entornos de desarrollo y administración de sistemas de forma profesional.
 
----
-
 ## Snippets rápidos
 
 **Algunos fragmentos de código útiles que se usan frecuentemente:**
@@ -277,8 +271,6 @@ saludo Fernando
 bash script.sh
 ```
 
----
-
 ## Comandos
 
 | Comando   | Función               | Ejemplo                        |
@@ -299,8 +291,6 @@ bash script.sh
 | `history` | Ver historial         | `history`                      |
 | `alias`   | Crear atajos          | `alias ll='ls -la'`            |
 
----
-
 ## Conceptos Claves
 
 ### 🟢 Básico
@@ -309,7 +299,7 @@ bash script.sh
 
 - **`ls`**: Lista los archivos y carpetas del directorio actual.
 - **`ls -l`**: Lista con detalles como permisos, propietario, tamaño y fecha.
-- **`ls -a`**: Lista todos los archivos, incluidos los ocultos (que comienzan con `.`).  
+- **`ls -a`**: Lista todos los archivos, incluidos los ocultos (que comienzan con `.`).
   **Uso:**
 - `ls` para ver rápidamente contenido.
 - `ls -l` para inspeccionar propiedades de archivos.

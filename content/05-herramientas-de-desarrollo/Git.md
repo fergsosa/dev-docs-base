@@ -4,7 +4,7 @@
 
 ## ¿Qué es Git?
 
-**Git** es un **sistema de control de versiones distribuido** que permite gestionar y rastrear los cambios realizados en archivos y proyectos a lo largo del tiempo.  
+**Git** es un **sistema de control de versiones distribuido** que permite gestionar y rastrear los cambios realizados en archivos y proyectos a lo largo del tiempo.
 Fue creado por **Linus Torvalds** en 2005 para el desarrollo del kernel de Linux.
 
 **Diferencias con otros sistemas de control de versiones:**
@@ -42,7 +42,7 @@ Fue creado por **Linus Torvalds** en 2005 para el desarrollo del kernel de Linux
 
 ### ¿Qué puedo construir con Git?
 
-Aunque Git no es un lenguaje de programación ni una herramienta de construcción de software, **sirve como base para organizar cualquier proyecto**.  
+Aunque Git no es un lenguaje de programación ni una herramienta de construcción de software, **sirve como base para organizar cualquier proyecto**.
 Con Git puedes estructurar y versionar proyectos como:
 
 - **Aplicaciones web** y móviles.
@@ -123,15 +123,13 @@ Para mantener un flujo de trabajo eficiente y limpio, sigue estas prácticas:
 - Proyectos muy pequeños o temporales.
 - Situaciones donde la complejidad de Git no justifica su uso.
 
----
-
 ## Conceptos relacionados
 
 Al trabajar con Git, es importante conocer algunos conceptos clave que forman la base del control de versiones:
 
 ### Repositorio (Repository):
 
-Espacio donde se almacena el historial completo de un proyecto, incluyendo archivos, commits, ramas y etiquetas.  
+Espacio donde se almacena el historial completo de un proyecto, incluyendo archivos, commits, ramas y etiquetas.
  Puede ser:
 
 - **Local:** Guardado en tu computadora.
@@ -139,7 +137,7 @@ Espacio donde se almacena el historial completo de un proyecto, incluyendo archi
 
 ### Commit:
 
-Un "snapshot" o captura del estado de los archivos en un momento específico.  
+Un "snapshot" o captura del estado de los archivos en un momento específico.
  Cada commit incluye un mensaje descriptivo y un identificador único.
 
 ### Branch (Rama):
@@ -175,19 +173,17 @@ Marca utilizada para señalar puntos importantes en el historial, como versiones
 
 Archivo que define qué elementos no deben ser rastreados por Git, como dependencias o archivos temporales.
 
----
-
 ## Herramientas recomendadas
 
 Existen diversas herramientas que facilitan el uso de Git y mejoran la productividad, tanto en entornos gráficos como en línea de comandos:
 
 ### Plataformas en la nube
 
-- **GitHub:**  
+- **GitHub:**
   La plataforma más popular para alojar repositorios y colaborar en proyectos open source y privados.
-- **GitLab:**  
+- **GitLab:**
   Ofrece repositorios privados gratuitos, herramientas de CI/CD integradas y mayor control sobre la privacidad.
-- **Bitbucket:**  
+- **Bitbucket:**
   Integración nativa con herramientas de Atlassian como Jira y Trello.
 
 ### Clientes de escritorio
@@ -201,11 +197,11 @@ Existen diversas herramientas que facilitan el uso de Git y mejoran la productiv
 
 ### CLI y terminal
 
-- **Git CLI:**  
+- **Git CLI:**
   El cliente oficial de línea de comandos, fundamental para tareas avanzadas y automatización.
-- **Oh My Zsh con plugin de Git:**  
+- **Oh My Zsh con plugin de Git:**
   Mejora la experiencia en la terminal con autocompletado, alias y atajos.
-- **Git Bash (Windows):**  
+- **Git Bash (Windows):**
   Proporciona una terminal similar a Linux para trabajar con Git en sistemas Windows.
 
 ### Complementos para editores y entornos de desarrollo (IDE)
@@ -229,8 +225,6 @@ Integración de Git nativa con soporte visual y herramientas avanzadas.
   Pipelines integrados directamente con tus repositorios en GitLab.
 - **Jenkins:**\
   Integración continua para equipos que requieren mayor personalización.
-
----
 
 ## Comandos
 
@@ -395,8 +389,6 @@ git lg
  git rebase --continue      # inicializar
 ```
 
----
-
 ## Conceptos Claves
 
 ### 🟢 Básico
@@ -506,7 +498,7 @@ git commit --amend -m "Nuevo mensaje corregido"
 
 **10. Explica qué es un detached HEAD en Git y cómo volver al flujo normal de trabajo después de estar en ese estado.**
 
-Un **detached HEAD** ocurre cuando revisas un commit directamente en lugar de una rama.  
+Un **detached HEAD** ocurre cuando revisas un commit directamente en lugar de una rama.
 Para volver a una rama normal:
 
 ```bash copy

@@ -4,7 +4,7 @@
 
 ## ¿Qué es GitHub?
 
-**GitHub** es una plataforma basada en la nube para el control de versiones y la colaboración en proyectos de software.  
+**GitHub** es una plataforma basada en la nube para el control de versiones y la colaboración en proyectos de software.
 Está construida sobre **Git**, un sistema de control de versiones distribuido, y añade funcionalidades como:
 
 - **Interfaz web** para gestionar repositorios.
@@ -17,8 +17,6 @@ Está construida sobre **Git**, un sistema de control de versiones distribuido, 
 
 - GitHub vs **GitLab**: GitLab tiene más herramientas integradas (DevOps completo), mientras que GitHub destaca por su comunidad y ecosistema.
 - GitHub vs **Bitbucket**: Bitbucket se integra mejor con el ecosistema Atlassian (Jira, Trello), GitHub es más universal y popular.
-
----
 
 ## 2. ¿Para qué se usa?
 
@@ -80,8 +78,6 @@ Con GitHub puedes crear y gestionar prácticamente cualquier tipo de proyecto:
 - Usar **Issues y Projects** para gestionar tareas y bugs.
 - Integrar **pruebas automáticas** y despliegues continuos cuando sea posible.
 
----
-
 ## Resumen rápido
 
 **✅ Fortalezas principales:**
@@ -108,8 +104,6 @@ Con GitHub puedes crear y gestionar prácticamente cualquier tipo de proyecto:
 - Proyectos ultra confidenciales sin conexión a internet.
 - Empresas que prefieren soluciones auto hospedadas.
 - Casos donde se requiera un sistema DevOps más integrado.
-
----
 
 ## Conceptos relacionados
 
@@ -139,7 +133,7 @@ Registro puntual de cambios realizados en el proyecto.
 - Incluye un **mensaje descriptivo** sobre qué se modificó.
 - Funciona como un _checkpoint_ en la evolución del código.
 
-> Ejemplo de mensaje de commit:  
+> Ejemplo de mensaje de commit:
 > `feat: agregar formulario de registro`
 
 ### 4. Branch (Rama)
@@ -211,8 +205,6 @@ Ejemplo:
 
 - `MIT`: Libre uso con atribución.
 - `GPL`: Uso libre, pero derivados deben ser open source.
-
----
 
 ## Herramientas recomendadas
 
@@ -309,8 +301,6 @@ gh pr merge               # Fusionar pull request
   Información extensa y organizada.
 - **Plantillas para Issues y PRs:**\
   Estandarizar contribuciones.
-
----
 
 ## Snippets rápidos
 
@@ -422,8 +412,6 @@ Breve resumen de los cambios realizados.
 - [ ] La documentación se ha actualizado si es necesario.
 ```
 
----
-
 ## Comandos
 
 Estos son los **comandos principales de Git y GitHub**, con ejemplos claros y directos.
@@ -512,12 +500,10 @@ git push -u origin main                 # Subir cambios
 # Luego habilitar GitHub Pages desde la configuración del repositorio
 ```
 
-> **Tip:**  
-> Memoriza el flujo básico:  
-> `git add` → `git commit` → `git push`  
+> **Tip:**
+> Memoriza el flujo básico:
+> `git add` → `git commit` → `git push`
 > Este ciclo es la base del trabajo diario con Git y GitHub.
-
----
 
 ## Conceptos Claves
 

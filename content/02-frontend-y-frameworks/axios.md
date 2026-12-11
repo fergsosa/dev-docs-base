@@ -4,7 +4,7 @@
 
 ## ¿Qué es Axios?
 
-Axios es una **librería basada en Promesas para realizar solicitudes HTTP** desde el navegador o Node.js.  
+Axios es una **librería basada en Promesas para realizar solicitudes HTTP** desde el navegador o Node.js.
 A diferencia de usar directamente `fetch` (nativo en los navegadores), Axios proporciona una interfaz más **amigable, concisa y robusta**, con soporte integrado para:
 
 - **Transformación automática de JSON** (no se requiere `response.json()`).
@@ -15,7 +15,7 @@ A diferencia de usar directamente `fetch` (nativo en los navegadores), Axios pro
 
 ### 1. ¿Para qué se usa?
 
-Axios se utiliza para **comunicar aplicaciones frontend con APIs** o para hacer **peticiones desde servidores Node.js a otros servicios externos**.  
+Axios se utiliza para **comunicar aplicaciones frontend con APIs** o para hacer **peticiones desde servidores Node.js a otros servicios externos**.
 Se aplica especialmente en:
 
 - **Frontend web y móvil**\
@@ -92,15 +92,13 @@ Es recomendable usar Axios cuando:
 - Cuando se busca minimizar dependencias externas.
 - Si necesitas máxima compatibilidad con navegadores muy modernos (donde fetch ya es estándar).
 
----
-
 ## Conceptos relacionados
 
 Antes o junto a Axios es recomendable conocer algunos **conceptos clave** que te ayudarán a sacarle mayor provecho:
 
 ### HTTP y sus métodos:
 
-`GET`, `POST`, `PUT`, `PATCH`, `DELETE`.  
+`GET`, `POST`, `PUT`, `PATCH`, `DELETE`.
  _Axios simplifica su uso, pero es importante entender qué hace cada uno._
 
 ### Promesas y `async/await`:
@@ -130,8 +128,6 @@ Cómo capturar y tratar excepciones en caso de fallas de red o respuestas invál
 ### Cancelación de solicitudes:
 
 Evitar llamadas innecesarias cuando el usuario cambia de vista o componente.
-
----
 
 ## Herramientas recomendadas
 
@@ -185,10 +181,8 @@ Permite capturar respuestas erróneas y actuar según el estado devuelto.
 
 ### 7. Documentación oficial:
 
-[https://axios-http.com](https://axios-http.com)  
+[https://axios-http.com](https://axios-http.com)
  Recurso clave para aprender funciones avanzadas, configuraciones y casos de uso.
-
----
 
 ## Comandos
 
@@ -280,8 +274,6 @@ try {
   console.error(err.response.status); // Ej: 404
 }
 ```
-
----
 
 ## Conceptos Claves
 

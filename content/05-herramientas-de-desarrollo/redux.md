@@ -6,7 +6,7 @@
 
 ## ¿Qué es Redux?
 
-Redux es una **biblioteca de gestión de estado predecible** para aplicaciones JavaScript.  
+Redux es una **biblioteca de gestión de estado predecible** para aplicaciones JavaScript.
 Se basa en tres principios clave:
 
 - **Un único store**:\
@@ -17,8 +17,6 @@ Se basa en tres principios clave:
   la lógica de actualización se concentra en funciones deterministas.
 
 A diferencia de otros sistemas de manejo de estado como **Context API** o librerías reactivas, Redux se centra en la **previsibilidad, trazabilidad y escalabilidad** del flujo de datos.
-
----
 
 ## 1. ¿Para qué se usa?
 
@@ -38,8 +36,6 @@ A diferencia de otros sistemas de manejo de estado como **Context API** o librer
 - Aplicaciones con muchos componentes que necesitan acceder al mismo estado.
 - Casos donde el estado cambia con frecuencia y debe ser **consistente y predecible**.
 
----
-
 ## 2. ¿Qué puedo construir con Redux?
 
 Con Redux se pueden construir:
@@ -53,8 +49,6 @@ Con Redux se pueden construir:
 - **Sistemas en tiempo real**\
   como chats o paneles colaborativos, siempre que se combine con middlewares adecuados.
 
----
-
 ## 3. ¿Cuándo es más conveniente usarlo?
 
 Es recomendable usar Redux cuando:
@@ -65,8 +59,6 @@ Es recomendable usar Redux cuando:
 - Se requiere trabajar con **middlewares** (ejemplo: `redux-thunk`, `redux-saga`) para manejar lógica asíncrona.
 
 Frente a otras opciones más simples como **useState** o **Context API**, Redux aporta **estructura, escalabilidad y herramientas avanzadas de depuración**.
-
----
 
 ## Buenas prácticas recomendadas
 
@@ -111,8 +103,6 @@ Frente a otras opciones más simples como **useState** o **Context API**, Redux 
 - Aplicaciones pequeñas o con estados locales simples.
 - Proyectos rápidos donde Context API o useState son suficientes.
 - Casos en los que el manejo del estado no es un problema central.
-
----
 
 ## Conceptos relacionados
 
@@ -159,10 +149,6 @@ Funciones que interceptan las acciones antes de llegar al reducer, útiles para 
 ### Redux Toolkit (RTK)
 
 Una capa oficial de abstracción sobre Redux que simplifica la creación de stores, reducers y acciones con menos código repetitivo.
-
----
-
----
 
 ## Herramientas recomendadas
 
@@ -257,8 +243,6 @@ function App() {
 }
 ```
 
----
-
 ## Snippets rápidos
 
 Fragmentos comunes al trabajar con Redux y React:
@@ -303,10 +287,6 @@ const dispatch = useDispatch();
 <button onClick={() => dispatch(increment())}>+</button>
 <button onClick={() => dispatch(decrement())}>-</button>
 ```
-
----
-
----
 
 ## Comandos
 
@@ -375,8 +355,6 @@ const rootReducer = combineReducers({
 ```javascript copy
 console.log(store.getState());
 ```
-
----
 
 ## Conceptos Claves
 

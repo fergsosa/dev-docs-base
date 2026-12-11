@@ -96,8 +96,6 @@ const storage = multer.diskStorage({
 - Situaciones donde se necesita streaming avanzado de archivos sin pasar por el servidor.
 - Proyectos fuera del ecosistema Express o Node.js.
 
----
-
 ## Conceptos relacionados
 
 Antes de trabajar con **Multer**, es importante conocer algunos conceptos clave que te ayudarán a entender su funcionamiento e integración:
@@ -133,8 +131,6 @@ Manejo de excepciones cuando un archivo excede los límites o no cumple con las 
 ### 8. Integración con servicios externos:
 
 Como Amazon S3, Cloudinary o Firebase, cuando no se quiere almacenar en el servidor.
-
----
 
 ## Herramientas recomendadas
 
@@ -175,8 +171,6 @@ Herramientas para probar rutas de subida de archivos de manera sencilla.
 ### Mongoose / Sequelize:
 
 Si se requiere asociar los archivos subidos con registros en bases de datos MongoDB o SQL.
-
----
 
 ## Snippets rápidos
 
@@ -229,10 +223,6 @@ const storage = multer.diskStorage({
 });
 const uploadCustom = multer({ storage });
 ```
-
----
-
----
 
 ## Comandos
 
@@ -290,8 +280,6 @@ const upload = multer({
   limits: { fileSize: 2 * 1024 * 1024 },
 });
 ```
-
----
 
 ## Conceptos Claves
 

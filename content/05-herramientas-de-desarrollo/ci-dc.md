@@ -60,8 +60,6 @@ Al usar CI-DC se recomienda:
 - **Seguir estándares de estilo:**\
   nombrado consistente y legible.
 
----
-
 ## Resumen rápido
 
 **✅ Fortalezas principales:**
@@ -85,8 +83,6 @@ Al usar CI-DC se recomienda:
 
 - Desarrollo de software empresarial a gran escala
 - Cuando se necesita control estricto de infraestructura y rendimiento
-
----
 
 ## Conceptos relacionados
 
@@ -116,8 +112,6 @@ combinar explicaciones con código ejecutable dentro del mismo documento.
 
 aplicar buenas prácticas como separación de responsabilidades o modularidad.
 
----
-
 ## Herramientas recomendadas
 
 ### 1. Jupyter Notebook / JupyterLab
@@ -129,8 +123,6 @@ aplicar buenas prácticas como separación de responsabilidades o modularidad.
 
 - Entorno gratuito y en la nube para ejecutar código colaborativo.
 - Permite compartir, comentar y trabajar en proyectos de forma remota.
-
----
 
 ## Snippets rápidos
 
@@ -163,8 +155,6 @@ numeros = [1, 2, 3]
 for n in numeros:
     print(n)
 ```
-
----
 
 ## Comandos
 
@@ -224,8 +214,6 @@ const cuadrado = (n) => n * n;
 ```python copy
 cuadrado = lambda n: n * n
 ```
-
----
 
 ## Conceptos Claves
 
