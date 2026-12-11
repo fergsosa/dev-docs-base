@@ -5,12 +5,16 @@ blockquote {
   margin-top: 1rem;
   padding: 0.5rem 1rem;
   border-radius: var(--radius-s);
-  /* color: #fff; */
-  /* border: 1px solid var(--color-primary); */
-  border: 1px solid #08f3;
-  background-color: #f5f5f7;
-  background-color: var(--color-primary);
-  background-color: #08f1;
+  border: 1px solid var(--color-blockquote-border);
+  background-color: var(--color-blockquote-background);
+
+  p > em {
+    line-height: 1.1;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 14px;
+  }
 }
 
 /* ********** Components UI ********** */
