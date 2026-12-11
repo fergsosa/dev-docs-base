@@ -10,7 +10,8 @@ const TEMPLATE_FILE = path.join(ROOT, "src/templates/page.html");
 const DIST_DIR = path.join(ROOT, "dist");
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === SCRIPT_FILE;
 
-const EXTERNAL_LINK_ICON = '<span class="icon-external" aria-hidden="true"></span>';
+const EXTERNAL_LINK_ICON =
+  '<span class="icon-external" aria-hidden="true"></span>';
 const COPY_CODE_FLAG = "copy";
 const defaultRenderer = new Renderer();
 const isExternalHref = (href) => /^https?:\/\//i.test(href);
@@ -19,38 +20,45 @@ const getOrder = (name) => Number(name.match(/^(\d+)-/)?.[1] ?? Infinity);
 
 const getIndexOrder = (name) => (name === "index.md" ? -1 : 0);
 
-const getSlug = (name) => name
-  .replace(/\.md$/, "")
-  .replace(/^\d+-/, "")
-  .toLowerCase()
-  .replace(/[\s_]+/g, "-");
+const getSlug = (name) =>
+  name
+    .replace(/\.md$/, "")
+    .replace(/^\d+-/, "")
+    .toLowerCase()
+    .replace(/[\s_]+/g, "-");
 
 const getArea = (dir) => dir.replace(/^\d+-/, "");
 
-const escapeHtml = (value) => value
-  .replaceAll("&", "&amp;")
-  .replaceAll("<", "&lt;")
-  .replaceAll(">", "&gt;")
-  .replaceAll('"', "&quot;")
-  .replaceAll("'", "&#39;");
+const escapeHtml = (value) =>
+  value
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#39;");
 
-const getTitle = (markdown) => markdown.match(/^#\s+(.+)$/m)?.[1].trim() ?? "Documentación";
+const getTitle = (markdown) =>
+  markdown.match(/^#\s+(.+)$/m)?.[1].trim() ?? "Documentación";
 
 const capitalize = (value) => value.charAt(0).toUpperCase() + value.slice(1);
 
 const CONNECTORS = new Set(["y", "de", "del", "la", "el", "los", "las"]);
 
-const formatArea = (area) => area
-  .split("-")
-  .map((word, index) => (index > 0 && CONNECTORS.has(word) ? word : capitalize(word)))
-  .join(" ");
+const formatArea = (area) =>
+  area
+    .split("-")
+    .map((word, index) =>
+      index > 0 && CONNECTORS.has(word) ? word : capitalize(word),
+    )
+    .join(" ");
 
-const stripMarkdown = (value) => value
-  .replace(/!\[([^\]]*)\]\([^)]*\)/g, "$1")
-  .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
-  .replace(/[`*~]/g, "")
-  .replace(/<[^>]+>/g, "")
-  .trim();
+const stripMarkdown = (value) =>
+  value
+    .replace(/!\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/[`*~]/g, "")
+    .replace(/<[^>]+>/g, "")
+    .trim();
 
 const readAvifSize = (data) => {
   let index = data.indexOf("ispe");
@@ -137,22 +145,27 @@ const getLocalImageSize = async (href, area) => {
 const IMAGE_REFERENCE = /!\[[^\]]*\]\(([^)\s]+)/g;
 
 const collectImageSizes = async (markdown, area) => {
-  const hrefs = [...markdown.matchAll(IMAGE_REFERENCE)].map((match) => match[1]);
-  const sizes = await Promise.all(hrefs.map(async (href) => {
-    const size = await getLocalImageSize(href, area);
-    return size ? [href, size] : null;
-  }));
+  const hrefs = [...markdown.matchAll(IMAGE_REFERENCE)].map(
+    (match) => match[1],
+  );
+  const sizes = await Promise.all(
+    hrefs.map(async (href) => {
+      const size = await getLocalImageSize(href, area);
+      return size ? [href, size] : null;
+    }),
+  );
 
   return new Map(sizes.filter(Boolean));
 };
 
 const getHeadingSlug = (text, usedSlugs) => {
-  const base = stripMarkdown(text)
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "") || "seccion";
+  const base =
+    stripMarkdown(text)
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "") || "seccion";
 
   let slug = base;
   let index = 2;
@@ -185,7 +198,8 @@ const renderMarkdown = (markdown, imageSizes = new Map()) => {
         ];
 
         if (title) attrs.push(`title="${escapeHtml(title)}"`);
-        if (size) attrs.push(`width="${size.width}"`, `height="${size.height}"`);
+        if (size)
+          attrs.push(`width="${size.width}"`, `height="${size.height}"`);
         if (isCover) attrs.push('fetchpriority="high"');
         else attrs.push('loading="lazy"');
         attrs.push('decoding="async"');
@@ -210,7 +224,8 @@ const renderMarkdown = (markdown, imageSizes = new Map()) => {
       },
       link(token) {
         const html = defaultRenderer.link.call(this, token);
-        const hasImage = token.tokens?.some((child) => child.type === "image") ?? false;
+        const hasImage =
+          token.tokens?.some((child) => child.type === "image") ?? false;
 
         if (!isExternalHref(token.href) || hasImage) return html;
 
@@ -223,8 +238,9 @@ const renderMarkdown = (markdown, imageSizes = new Map()) => {
         if (!words.includes(COPY_CODE_FLAG)) return html;
 
         const language = words.find((word) => word !== COPY_CODE_FLAG) ?? "";
-        const languageTag = language
-          ? `<span class="code-block-lang">${escapeHtml(language)}</span>`
+        const languageTag =
+          language ?
+            `<span class="code-block-lang">${escapeHtml(language)}</span>`
           : "";
 
         return `<div class="code-block">
@@ -249,11 +265,14 @@ const buildToc = (headings) => {
   if (headings.length === 0) return "";
 
   const items = headings
-    .map(({ id, text }) => `<li><a href="#${id}" data-toc-link>${escapeHtml(text)}</a></li>`)
+    .map(
+      ({ id, text }) =>
+        `<li><a href="#${id}" data-toc-link>${escapeHtml(text)}</a></li>`,
+    )
     .join("\n            ");
 
   return `<nav class="page-toc" aria-label="Índice de la página">
-          <p class="page-toc-title">En esta página</p>
+          <p class="page-toc-title">temas</p>
           <ul class="page-toc-list">
             ${items}
           </ul>
@@ -277,7 +296,9 @@ const buildNavTree = (pages) => {
   }
 
   for (const [area, items] of categories) {
-    items.sort((a, b) => a.order - b.order || a.name.localeCompare(b.name, "es"));
+    items.sort(
+      (a, b) => a.order - b.order || a.name.localeCompare(b.name, "es"),
+    );
     tree.push({
       type: "category",
       area,
@@ -290,10 +311,12 @@ const buildNavTree = (pages) => {
 };
 
 const renderNavLink = (page, base, isActive) => {
-  const href = page.area
-    ? `${base}${page.area}/${page.slug}.html`
+  const href =
+    page.area ?
+      `${base}${page.area}/${page.slug}.html`
     : `${base}${page.slug}.html`;
-  const url = page.area ? `${page.area}/${page.slug}.html` : `${page.slug}.html`;
+  const url =
+    page.area ? `${page.area}/${page.slug}.html` : `${page.slug}.html`;
   const activeAttr = isActive ? ' aria-current="page" class="is-active"' : "";
   return `<li class="nav-item"><a href="${escapeHtml(href)}"${activeAttr} data-nav-link data-nav-url="${escapeHtml(url)}">${escapeHtml(page.title)}</a></li>`;
 };
@@ -310,7 +333,8 @@ const renderNavTree = (tree, base, currentSlug, currentArea) => {
       const openAttr = isCategoryActive ? " open" : "";
       const categoryItems = node.items
         .map((page) => {
-          const isActive = currentArea === node.area && currentSlug === page.slug;
+          const isActive =
+            currentArea === node.area && currentSlug === page.slug;
           return renderNavLink(page, base, isActive);
         })
         .join("\n          ");
@@ -331,12 +355,13 @@ const renderNavTree = (tree, base, currentSlug, currentArea) => {
 </ul>`;
 };
 
-const buildSearchIndex = (pages) => pages.map((page) => ({
-  title: page.title,
-  area: page.area,
-  areaTitle: page.area ? formatArea(page.area) : "General",
-  url: page.area ? `${page.area}/${page.slug}.html` : `${page.slug}.html`,
-}));
+const buildSearchIndex = (pages) =>
+  pages.map((page) => ({
+    title: page.title,
+    area: page.area,
+    areaTitle: page.area ? formatArea(page.area) : "General",
+    url: page.area ? `${page.area}/${page.slug}.html` : `${page.slug}.html`,
+  }));
 
 const collectPages = async () => {
   const entries = await readdir(CONTENT_DIR, { withFileTypes: true });
@@ -350,38 +375,51 @@ const collectPages = async () => {
 
     if (!entry.isDirectory()) continue;
 
-    const areaEntries = await readdir(path.join(CONTENT_DIR, entry.name), { withFileTypes: true });
+    const areaEntries = await readdir(path.join(CONTENT_DIR, entry.name), {
+      withFileTypes: true,
+    });
 
     for (const areaEntry of areaEntries) {
       if (areaEntry.isFile() && areaEntry.name.endsWith(".md")) {
-        files.push({ dir: entry.name, area: getArea(entry.name), name: areaEntry.name });
+        files.push({
+          dir: entry.name,
+          area: getArea(entry.name),
+          name: areaEntry.name,
+        });
       }
     }
   }
 
-  const pages = await Promise.all(files.map(async ({ dir, area, name }) => {
-    const markdown = await readFile(path.join(CONTENT_DIR, dir, name), "utf8");
-    const imageSizes = await collectImageSizes(markdown, area);
-    const { html, headings } = renderMarkdown(markdown, imageSizes);
-    return {
-      dir,
-      area,
-      areaOrder: getOrder(dir),
-      name,
-      slug: getSlug(name),
-      order: getOrder(name),
-      title: getTitle(markdown),
-      html,
-      headings,
-    };
-  }));
+  const pages = await Promise.all(
+    files.map(async ({ dir, area, name }) => {
+      const markdown = await readFile(
+        path.join(CONTENT_DIR, dir, name),
+        "utf8",
+      );
+      const imageSizes = await collectImageSizes(markdown, area);
+      const { html, headings } = renderMarkdown(markdown, imageSizes);
+      return {
+        dir,
+        area,
+        areaOrder: getOrder(dir),
+        name,
+        slug: getSlug(name),
+        order: getOrder(name),
+        title: getTitle(markdown),
+        html,
+        headings,
+      };
+    }),
+  );
 
-  return pages.sort((a, b) =>
-    a.areaOrder - b.areaOrder
-    || a.area.localeCompare(b.area, "es")
-    || getIndexOrder(a.name) - getIndexOrder(b.name)
-    || a.order - b.order
-    || a.name.localeCompare(b.name, "es"));
+  return pages.sort(
+    (a, b) =>
+      a.areaOrder - b.areaOrder ||
+      a.area.localeCompare(b.area, "es") ||
+      getIndexOrder(a.name) - getIndexOrder(b.name) ||
+      a.order - b.order ||
+      a.name.localeCompare(b.name, "es"),
+  );
 };
 
 const renderPage = (template, page, pages) => {
@@ -398,7 +436,8 @@ const renderPage = (template, page, pages) => {
     .replaceAll("{{content}}", page.html);
 };
 
-const getOutputFile = (page) => path.join(DIST_DIR, page.area, `${page.slug}.html`);
+const getOutputFile = (page) =>
+  path.join(DIST_DIR, page.area, `${page.slug}.html`);
 
 const assertUniqueOutputs = (pages) => {
   const files = new Map();
@@ -426,10 +465,18 @@ const writePages = async (pages, template) => {
 };
 
 const copyAssets = async () => {
-  await cp(path.join(ROOT, "src/css"), path.join(DIST_DIR, "css"), { recursive: true });
-  await cp(path.join(ROOT, "src/js"), path.join(DIST_DIR, "js"), { recursive: true });
-  await cp(path.join(ROOT, "src/img"), path.join(DIST_DIR, "img"), { recursive: true });
-  await cp(path.join(ROOT, "src/font"), path.join(DIST_DIR, "font"), { recursive: true });
+  await cp(path.join(ROOT, "src/css"), path.join(DIST_DIR, "css"), {
+    recursive: true,
+  });
+  await cp(path.join(ROOT, "src/js"), path.join(DIST_DIR, "js"), {
+    recursive: true,
+  });
+  await cp(path.join(ROOT, "src/img"), path.join(DIST_DIR, "img"), {
+    recursive: true,
+  });
+  await cp(path.join(ROOT, "src/font"), path.join(DIST_DIR, "font"), {
+    recursive: true,
+  });
 };
 
 async function build() {
