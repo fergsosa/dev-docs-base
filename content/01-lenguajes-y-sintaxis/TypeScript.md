@@ -1,7 +1,5 @@
 # TypeScript
 
-![TypeScript](../img/portada/typescript.avif)
-
 ## ¿Qué es TypeScript?
 
 TypeScript es un **superset de JavaScript** desarrollado por **Microsoft** que agrega **tipado estático** y **características avanzadas** al lenguaje.  

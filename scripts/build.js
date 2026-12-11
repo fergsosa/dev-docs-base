@@ -25,6 +25,8 @@ const getSlug = (name) => name
   .toLowerCase()
   .replace(/[\s_]+/g, "-");
 
+const getArea = (dir) => dir.replace(/^\d+-/, "");
+
 const escapeHtml = (value) => value
   .replaceAll("&", "&amp;")
   .replaceAll("<", "&lt;")
@@ -194,7 +196,8 @@ const renderMarkdown = (markdown, imageSizes = new Map()) => {
         const body = this.parser.parseInline(tokens);
 
         if (depth === 1) {
-          return `<h1>${body}</h1>\n`;
+          // El título se muestra en el header; no se duplica en el contenido.
+          return "";
         }
 
         const id = getHeadingSlug(text, usedSlugs);
@@ -341,7 +344,7 @@ const collectPages = async () => {
 
   for (const entry of entries) {
     if (entry.isFile() && entry.name.endsWith(".md")) {
-      files.push({ area: "", name: entry.name });
+      files.push({ dir: "", area: "", name: entry.name });
       continue;
     }
 
@@ -351,17 +354,19 @@ const collectPages = async () => {
 
     for (const areaEntry of areaEntries) {
       if (areaEntry.isFile() && areaEntry.name.endsWith(".md")) {
-        files.push({ area: entry.name, name: areaEntry.name });
+        files.push({ dir: entry.name, area: getArea(entry.name), name: areaEntry.name });
       }
     }
   }
 
-  const pages = await Promise.all(files.map(async ({ area, name }) => {
-    const markdown = await readFile(path.join(CONTENT_DIR, area, name), "utf8");
+  const pages = await Promise.all(files.map(async ({ dir, area, name }) => {
+    const markdown = await readFile(path.join(CONTENT_DIR, dir, name), "utf8");
     const imageSizes = await collectImageSizes(markdown, area);
     const { html, headings } = renderMarkdown(markdown, imageSizes);
     return {
+      dir,
       area,
+      areaOrder: getOrder(dir),
       name,
       slug: getSlug(name),
       order: getOrder(name),
@@ -372,7 +377,8 @@ const collectPages = async () => {
   }));
 
   return pages.sort((a, b) =>
-    a.area.localeCompare(b.area, "es")
+    a.areaOrder - b.areaOrder
+    || a.area.localeCompare(b.area, "es")
     || getIndexOrder(a.name) - getIndexOrder(b.name)
     || a.order - b.order
     || a.name.localeCompare(b.name, "es"));
@@ -381,10 +387,12 @@ const collectPages = async () => {
 const renderPage = (template, page, pages) => {
   const base = page.area ? "../" : "";
   const navTree = buildNavTree(pages);
+  const isHome = !page.area && page.slug === "index";
 
   return template
     .replaceAll("{{title}}", escapeHtml(page.title))
     .replaceAll("{{base}}", base)
+    .replaceAll("{{isHome}}", isHome ? "is-home" : "")
     .replaceAll("{{nav}}", renderNavTree(navTree, base, page.slug, page.area))
     .replaceAll("{{toc}}", buildToc(page.headings))
     .replaceAll("{{content}}", page.html);
@@ -397,7 +405,7 @@ const assertUniqueOutputs = (pages) => {
 
   for (const page of pages) {
     const file = getOutputFile(page);
-    const source = path.join(page.area, page.name);
+    const source = path.join(page.dir, page.name);
 
     if (files.has(file)) {
       throw new Error(

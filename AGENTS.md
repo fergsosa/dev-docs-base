@@ -26,11 +26,11 @@ en GitHub Pages.
 ├─ content/                      # Fuente Markdown (única fuente de contenido)
 │  ├─ index.md                   # Portada → dist/index.html
 │  ├─ ideas-proyectos.md         # Documento transversal → dist/ideas-proyectos.html
-│  ├─ lenguajes-y-sintaxis/
-│  ├─ frontend-y-frameworks/
-│  ├─ backend-y-servidores/
-│  ├─ bases-de-datos/
-│  └─ herramientas-de-desarrollo/
+│  ├─ 01-lenguajes-y-sintaxis/
+│  ├─ 02-frontend-y-frameworks/
+│  ├─ 03-backend-y-servidores/
+│  ├─ 04-bases-de-datos/
+│  └─ 05-herramientas-de-desarrollo/
 ├─ src/                          # Assets que se copian tal cual a dist/
 │  ├─ css/
 │  │  ├─ base-styles.css         # Tokens, reset y estilos globales
@@ -79,20 +79,22 @@ en GitHub Pages.
 
 ## Convenciones
 
-- Categorías: una carpeta de `content/` por categoría, con el nombre en kebab-case. Crear la
-  carpeta y agregar sus `.md` basta; no hay que registrar la categoría. El nombre visible se
-  deriva de la carpeta con mayúsculas tipo título.
+- Categorías: una carpeta de `content/` por categoría, con el nombre en kebab-case y un prefijo
+  numérico opcional que fija el orden (`01-lenguajes-y-sintaxis`). Crear la carpeta y agregar
+  sus `.md` basta; no hay que registrar la categoría. El nombre visible se deriva de la carpeta
+  sin el prefijo, con mayúsculas tipo título.
 - Archivo: `NN-slug.md`, en kebab-case y sin acentos ni espacios; el prefijo numérico define
   el orden.
 - Título de página: primer `# H1` del Markdown.
 - Descripción: primer párrafo del documento.
 - Sin frontmatter: los metadatos salen del nombre del archivo, el `# H1` y el primer párrafo.
 - Orden: prefijo numérico (`01-intro.md`); los archivos sin prefijo van después, en orden alfabético.
-- URL: `dist/<área>/<slug>.html`, donde el slug es el nombre sin prefijo, en minúsculas y con guiones.
-  `content/index.md` se renderiza como `dist/index.html`.
-- Navegación: se genera desde las carpetas de `content/`; las categorías se ordenan
-  alfabéticamente y se muestran como acordeones expandibles en el sidebar. El documento
-  activo se resalta y su categoría se abre automáticamente. No se mantiene un índice manual.
+- URL: `dist/<área>/<slug>.html`, donde el área es la carpeta sin prefijo y el slug es el nombre
+  sin prefijo, en minúsculas y con guiones. `content/index.md` se renderiza como `dist/index.html`.
+- Navegación: se genera desde las carpetas de `content/`; las categorías se ordenan por el
+  prefijo de la carpeta y, sin prefijo, alfabéticamente. Se muestran como acordeones expandibles
+  en el sidebar. El documento activo se resalta y su categoría se abre automáticamente. No se
+  mantiene un índice manual.
 - Buscador: se coloca encima de la navegación, en lugar de su título. El build genera
   `dist/search-index.json` con `title`, `area`, `areaTitle` y `url` de cada documento;
   el cliente lo descarga una vez al buscar. Filtra los enlaces de la navegación por nombre

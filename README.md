@@ -12,15 +12,17 @@ Sitio estático generado desde archivos Markdown en `content/` y publicado en Gi
 ## Agregar contenido
 
 1. Crea o elige una carpeta de `content/` con el nombre de la categoría en kebab-case, por
-   ejemplo `bases-de-datos`.
+   ejemplo `04-bases-de-datos`. El prefijo numérico de la carpeta define el orden del sidebar
+   y no aparece en la URL.
 2. Dentro, crea un archivo `NN-slug.md`; el prefijo numérico define el orden.
 3. Empieza con un `# Título`; se usa como título de la página y de la pestaña.
 4. Escribe un primer párrafo breve; se usa como descripción del documento.
 5. Ejecuta `pnpm build` para generar `dist/` o `pnpm dev` para verlo mientras editas.
 
 Para agregar una categoría nueva basta con crear la carpeta y poner dentro sus `.md`: no
-hay que registrar nada ni editar el generador. El nombre visible se deriva de la carpeta
-(`bases-de-datos` → «Bases de Datos») y las categorías se ordenan alfabéticamente.
+hay que registrar nada ni editar el generador. El nombre visible se deriva de la carpeta sin
+el prefijo (`04-bases-de-datos` → «Bases de Datos»). Las categorías se ordenan por el prefijo;
+las que no tienen prefijo van después, en orden alfabético.
 
 Convenciones:
 

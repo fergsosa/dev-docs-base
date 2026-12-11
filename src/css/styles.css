@@ -85,27 +85,84 @@ body {
     }
   }
 
-  .site-brand {
-    display: inline-flex;
+  .site-header-title {
+    display: flex;
     align-items: center;
     gap: var(--space-s);
+    min-width: 0;
     margin-right: auto;
     color: var(--color-text);
-    font-size: var(--font-13);
-    font-weight: 400;
+    font-family: var(--font-second);
 
-    &::before {
-      content: "";
+    .site-brand {
+      display: inline-flex;
       flex: none;
-      width: 1.25em;
-      height: 1.25em;
-      background-color: currentColor;
-      mask: url("../img/icon/book-open.svg") center / contain no-repeat;
+      align-items: center;
+      gap: var(--space-s);
+      color: var(--color-text);
+      font-family: var(--font-second);
+      font-size: 18px;
+      font-weight: 400;
+
+      &::before {
+        content: "";
+        flex: none;
+        width: 1.25em;
+        height: 1.25em;
+        background-color: currentColor;
+        mask: url("../img/icon/book-open.svg") center / contain no-repeat;
+      }
+
+      &:hover {
+        color: var(--color-primary-hover);
+        opacity: 1;
+      }
     }
 
-    &:hover {
-      color: var(--color-primary-hover);
-      opacity: 1;
+    .site-brand-text {
+      display: none;
+    }
+
+    .site-header-sep {
+      display: none;
+      flex: none;
+      color: var(--color-text-muted);
+      font-family: var(--font-second);
+      font-size: 18px;
+    }
+
+    .site-page-title {
+      min-width: 0;
+      overflow: hidden;
+      color: var(--color-text);
+      font-family: var(--font-second);
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: normal;
+      line-height: 1.2;
+      text-overflow: ellipsis;
+      text-wrap: nowrap;
+      white-space: nowrap;
+    }
+
+    &.is-home .site-brand-text,
+    &.is-home .site-header-sep {
+      display: none;
+    }
+
+    @media (width > 48rem) {
+      .site-brand-text {
+        display: inline;
+      }
+
+      .site-header-sep {
+        display: inline;
+      }
+
+      &.is-home .site-brand-text,
+      &.is-home .site-header-sep {
+        display: none;
+      }
     }
   }
 

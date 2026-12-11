@@ -31,9 +31,13 @@
           >
             <span class="site-menu-icon" aria-hidden="true"></span>
           </button>
-          <a class="site-brand" href="{{base}}index.html"
-            >Documentación técnica</a
-          >
+          <div class="site-header-title {{isHome}}">
+            <a class="site-brand" href="{{base}}index.html" aria-label="Inicio">
+              <span class="site-brand-text">Documentación técnica</span>
+            </a>
+            <span class="site-header-sep" aria-hidden="true">/</span>
+            <h1 class="site-page-title">{{title}}</h1>
+          </div>
           <button
             class="site-theme-toggle"
             type="button"
