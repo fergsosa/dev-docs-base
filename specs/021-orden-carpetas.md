@@ -27,7 +27,6 @@ raíz (ya funciona con el prefijo del archivo).
 ## Plan
 
 - Renombrar carpetas de `content/`:
-
   - `lenguajes-y-sintaxis` → `01-lenguajes-y-sintaxis`
   - `frontend-y-frameworks` → `02-frontend-y-frameworks`
   - `backend-y-servidores` → `03-backend-y-servidores`

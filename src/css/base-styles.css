@@ -89,7 +89,13 @@
 
   /*? Layout */
   --control-height: 2.25rem;
-  --header-height: calc(var(--space-m) * 2 + var(--control-height) + 1px);
+  --header-height: 48px;
+}
+
+@media (width > 64rem) {
+  :root {
+    --header-height: 52px;
+  }
 }
 
 /* Tema oscuro */
