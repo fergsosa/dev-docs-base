@@ -126,10 +126,11 @@ body {
       &::before {
         content: "";
         flex: none;
-        width: 1.25em;
-        height: 1.25em;
+        width: 1.1em;
+        height: 1.1em;
+        margin-top: 2px;
         background-color: currentColor;
-        mask: url("../img/icon/book-open.svg") center / contain no-repeat;
+        mask: url("../img/icon/icon-logo.svg") center / contain no-repeat;
       }
 
       &:hover {
