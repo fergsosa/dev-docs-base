@@ -31,6 +31,13 @@ en GitHub Pages.
 │  ├─ 03-backend-y-servidores/
 │  ├─ 04-bases-de-datos/
 │  └─ 05-herramientas-de-desarrollo/
+├─ public/                       # Recursos públicos/identidad (favicons, manifest) → raíz de dist/
+│  ├─ favicon.ico
+│  ├─ favicon.svg
+│  ├─ apple-touch-icon.png
+│  ├─ android-chrome-192x192.png
+│  ├─ android-chrome-512x512.png
+│  └─ site.webmanifest
 ├─ src/                          # Assets que se copian tal cual a dist/
 │  ├─ css/
 │  │  ├─ base-styles.css         # Tokens, reset y estilos globales
@@ -60,7 +67,8 @@ en GitHub Pages.
 │  ├─ 007-limpieza-contenido-md.md
 │  ├─ 008-sidebar-minimalista.md
 │  ├─ 009-iconos-lucide.md
-│  └─ 010-buscador-documentos.md
+│  ├─ 010-buscador-documentos.md
+│  └─ 025-favicons-sitio.md
 ├─ MEMORY.md                     # Estado de la feature activa
 ├─ package.json
 ├─ pnpm-lock.yaml
