@@ -3,7 +3,7 @@
 Feature: ninguna
 Etapa: -
 Próximo: -
-Última spec: specs/025-favicons-sitio.md
+Última spec: specs/026-menu-navegacion.md
 
 ## Pendientes
 

@@ -5,11 +5,10 @@ const MOBILE_QUERY = "(max-width: 1022px)";
 function initSidebar() {
   const $sidebar = document.querySelector("[data-sidebar]");
   const $openButton = document.querySelector("[data-sidebar-open]");
-  const $closeButton = $sidebar?.querySelector("[data-sidebar-close]");
   const $overlay = document.querySelector("[data-sidebar-overlay]");
   const $nav = $sidebar?.querySelector("[data-nav]");
 
-  if (!$sidebar || !$openButton || !$closeButton || !$overlay || !$nav) {
+  if (!$sidebar || !$openButton || !$overlay || !$nav) {
     console.error("initSidebar: faltan nodos de la sidebar móvil.");
     return;
   }
@@ -43,6 +42,11 @@ function initSidebar() {
     if ($link) closeSidebar();
   };
 
+  const onSidebarClick = (event) => {
+    const $interactive = event.target.closest("a, button, input, summary, label");
+    if (!$interactive) closeSidebar();
+  };
+
   const onBreakpointChange = () => {
     if (!$mobileQuery.matches) {
       closeSidebar();
@@ -54,10 +58,10 @@ function initSidebar() {
   };
 
   $openButton.addEventListener("click", onToggle);
-  $closeButton.addEventListener("click", closeSidebar);
   $overlay.addEventListener("click", onOverlay);
   document.addEventListener("keydown", onKeydown);
   $nav.addEventListener("click", onNavClick);
+  $sidebar.addEventListener("click", onSidebarClick);
   $mobileQuery.addEventListener("change", onBreakpointChange);
 
   onBreakpointChange();

@@ -349,7 +349,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
 .site-sidebar-header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   gap: var(--space-m);
   padding-bottom: var(--space-s);
   border-bottom: 1px solid var(--color-border);
@@ -359,41 +358,20 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
   }
 
   .site-sidebar-title {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
     color: var(--color-text);
     font-size: var(--font-16);
     font-weight: 600;
   }
 
-  .site-sidebar-close {
-    display: grid;
+  .site-sidebar-title-icon {
+    width: 1.1em;
+    height: 1.1em;
     flex: none;
-    width: var(--control-height);
-    height: var(--control-height);
-    padding: 0;
-    place-items: center;
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-m);
-    background-color: transparent;
-    color: var(--color-text-muted);
-    cursor: pointer;
-    transition:
-      color var(--transition-s),
-      border-color var(--transition-s);
-
-    &:hover {
-      border-color: var(--color-text-muted);
-      color: var(--color-text);
-    }
-
-    &:focus-visible {
-      outline: 2px solid var(--color-primary);
-      outline-offset: 2px;
-    }
-
-    .site-sidebar-close-icon {
-      font-size: 1.25rem;
-      line-height: 1;
-    }
+    background-color: currentColor;
+    mask: url("../img/icon/compass.svg") center / contain no-repeat;
   }
 }
 
