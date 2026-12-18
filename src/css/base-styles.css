@@ -5,7 +5,6 @@
     url("../font/CascadiaCode.woff2") format("woff2"),
     local("Cascadia Code");
   font-weight: 200 700;
-  font-style: normal;
   font-display: swap;
 }
 
@@ -15,7 +14,6 @@
     url("../font/Inter_18pt-Regular.ttf") format("truetype"),
     local("Inter");
   font-weight: 400;
-  font-style: normal;
   font-display: swap;
 }
 
@@ -25,7 +23,6 @@
     url("../font/Inter_18pt-SemiBold.ttf") format("truetype"),
     local("Inter SemiBold");
   font-weight: 600;
-  font-style: normal;
   font-display: swap;
 }
 
@@ -34,25 +31,15 @@
   color-scheme: light;
 
   /*? Colores */
-  /* --color-primary: #0071e3; */
   --color-primary: #0088ff;
-  /* --color-primary-hover: #06c; */
   --color-primary-hover: #1e6ef4;
-  /* --color-background: #fff; */
   --color-background: #fafafc;
-  /* --color-surface: #f8fafc; */
   --color-surface: #fffc;
-  --color-border: #e2e8f0;
   --color-border: #d2d2d7;
-  /* --color-border: #f1f3f9; */
-  /* --color-text: #1e293b; */
   --color-text: #1d1d1f;
-  /* --color-text-muted: #64748b; */
   --color-text-muted: #6e6e73;
 
-  --bg-navbar: #e8e8edb8;
   --bg-navbar: #ffffffb3;
-  --bg-navbar-borde: #f5f5f730;
   --bg-navbar-borde: #1d1d1f1a;
 
   --color-blockquote-border: #1111;
@@ -102,8 +89,6 @@
 html[data-theme="dark"] {
   color-scheme: dark;
 
-  --color-primary: #4da3ff;
-  --color-primary-hover: #74b9ff;
   --color-primary: #0091ff;
   --color-primary-hover: #5cb8ff;
   --color-background: #101014;

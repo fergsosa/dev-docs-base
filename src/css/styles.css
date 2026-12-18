@@ -35,7 +35,7 @@ body {
   z-index: 20;
 
   backdrop-filter: saturate(200%) blur(3px);
-  background-color: var(--bg-navbar) !important;
+  background-color: var(--bg-navbar);
   border-bottom: 0.5px solid var(--bg-navbar-borde);
 
   .site-header-inner {
@@ -121,7 +121,6 @@ body {
       gap: var(--space-s);
       min-width: 0;
       color: var(--color-text);
-      font-family: var(--font-second);
       font-size: 18px;
       font-weight: 400;
 
@@ -176,11 +175,8 @@ body {
   .site-page-title {
     flex: 1;
     min-width: 0;
-    margin: 0;
     overflow: hidden;
-    color: var(--color-text);
     font-family: var(--font-second);
-    font-size: 20px;
     font-size: var(--font-18);
     font-weight: 600;
     letter-spacing: normal;
@@ -193,7 +189,6 @@ body {
       font-size: var(--font-32);
       grid-column: 2;
       flex: none;
-      min-width: 0;
     }
   }
 
@@ -251,7 +246,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
   flex: 1;
   gap: var(--space-l);
   width: 100%;
-  max-width: 100%;
   margin: 0 auto;
   padding: var(--space-l) var(--space-m) var(--space-xl);
 
@@ -361,7 +355,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
     display: flex;
     align-items: center;
     gap: var(--space-xs);
-    color: var(--color-text);
     font-size: var(--font-16);
     font-weight: 600;
   }
@@ -425,12 +418,8 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
     height: 1.1em;
     margin-top: 2px;
     background-color: currentColor;
-    mask: center / contain no-repeat;
+    mask: url("../img/icon/list.svg") center / contain no-repeat;
   }
-}
-
-.page-toc-title::before {
-  mask-image: url("../img/icon/list.svg");
 }
 
 /* ********** Sidebar search ********** */
@@ -456,14 +445,10 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
     width: 100%;
     padding: var(--space-s) var(--space-s) var(--space-s)
       calc(var(--space-s) * 2 + 1em);
-    border: 1px solid #d2d2d7;
     border: 1px solid var(--color-border);
-
     border-radius: var(--radius-s);
-    background-color: var(--color-surface);
     background-color: transparent;
     color: var(--color-text);
-    font-size: var(--font-15);
 
     &::placeholder {
       color: var(--color-text-muted);
@@ -516,9 +501,7 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
     align-items: center;
     justify-content: space-between;
     padding: 4px 15px;
-    font-size: var(--font-15);
     font-weight: 600;
-    color: var(--color-text);
     cursor: pointer;
     list-style: none;
 
@@ -559,7 +542,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
     display: block;
     padding: 3px 15px;
     color: var(--color-text-muted);
-    font-size: var(--font-15);
     transition: color var(--transition-s);
 
     &:hover {
@@ -606,7 +588,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
 .site-main {
   min-width: 0;
   width: 100%;
-  max-width: 100%;
 
   strong {
     font-family: var(--font-second);
@@ -654,8 +635,7 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
 
   p {
     line-height: 1.3;
-    font-family: system-ui, sans-serif;
-    font-weight: 400;
+    font-family: var(--font-base);
   }
 
   ul,
@@ -726,12 +706,9 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
       border-radius: var(--radius-s);
       background-color: transparent;
       color: inherit;
-      font-size: var(--font-13);
       font-weight: 500;
       cursor: pointer;
-      transition:
-        color var(--transition-s),
-        border-color var(--transition-s);
+      transition: color var(--transition-s);
 
       .code-block-icon {
         width: 0.875rem;
@@ -755,8 +732,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
       }
 
       &.is-copied {
-        color: var(--color-primary);
-        color: #34c759;
         color: #008932;
 
         .code-block-icon {
@@ -811,7 +786,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
     font-size: var(--font-13);
     line-height: 1.1;
     transition: color var(--transition-s);
-    font-weight: 400;
     letter-spacing: 0.15px;
 
     &:hover {
@@ -836,7 +810,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
       bottom: 0;
       left: calc(var(--space-l) * -1);
       width: 2px;
-      background-color: var(--color-primary);
       background-color: #0088ff;
     }
   }
@@ -847,19 +820,15 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
   table {
     display: block;
     width: 100%;
-    max-width: 100%;
     overflow-x: auto;
     border-collapse: collapse;
-    font-family: var(--font-base);
     font-size: var(--font-15);
-    line-height: 1.5;
   }
 
   th {
     padding: 10px;
     text-align: left;
     font-weight: 600;
-    background-color: transparent;
     border-bottom: 1px solid var(--color-text);
   }
 
@@ -915,8 +884,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
     align-items: center;
     justify-content: center;
     gap: var(--space-xs);
-    color: var(--color-text-muted);
-    color: var(--color-text);
     font-size: var(--font-12);
 
     &::before {
