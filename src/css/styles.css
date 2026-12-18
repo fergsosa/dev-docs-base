@@ -573,6 +573,21 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
     }
   }
 
+  &.nav-subcategory {
+    .nav-category-summary {
+      padding-right: 0;
+
+      &::after {
+        width: 12px;
+        height: 12px;
+      }
+    }
+
+    .nav-category-list {
+      padding-left: calc(var(--space-s) + 15px);
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .nav-category-summary::after {
       transition: none;

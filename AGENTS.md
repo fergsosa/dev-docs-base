@@ -68,7 +68,8 @@ en GitHub Pages.
 │  ├─ 008-sidebar-minimalista.md
 │  ├─ 009-iconos-lucide.md
 │  ├─ 010-buscador-documentos.md
-│  └─ 025-favicons-sitio.md
+│  ├─ 025-favicons-sitio.md
+│  └─ 026-subsecciones-navegacion.md
 ├─ MEMORY.md                     # Estado de la feature activa
 ├─ package.json
 ├─ pnpm-lock.yaml
@@ -90,26 +91,35 @@ en GitHub Pages.
 - Categorías: una carpeta de `content/` por categoría, con el nombre en kebab-case y un prefijo
   numérico opcional que fija el orden (`01-lenguajes-y-sintaxis`). Crear la carpeta y agregar
   sus `.md` basta; no hay que registrar la categoría. El nombre visible se deriva de la carpeta
-  sin el prefijo, con mayúsculas tipo título.
+  sin el prefijo, con mayúsculas tipo título. Dentro de una categoría se pueden crear
+  subcarpetas con la misma convención; cada una se muestra como subsección del sidebar.
 - Archivo: `NN-slug.md`, en kebab-case y sin acentos ni espacios; el prefijo numérico define
   el orden.
 - Título de página: primer `# H1` del Markdown.
 - Descripción: primer párrafo del documento.
 - Sin frontmatter: los metadatos salen del nombre del archivo, el `# H1` y el primer párrafo.
 - Orden: prefijo numérico (`01-intro.md`); los archivos sin prefijo van después, en orden alfabético.
-- URL: `dist/<área>/<slug>.html`, donde el área es la carpeta sin prefijo y el slug es el nombre
-  sin prefijo, en minúsculas y con guiones. `content/index.md` se renderiza como `dist/index.html`.
-- Navegación: se genera desde las carpetas de `content/`; las categorías se ordenan por el
-  prefijo de la carpeta y, sin prefijo, alfabéticamente. Se muestran como acordeones expandibles
-  en el sidebar. El documento activo se resalta y su categoría se abre automáticamente. No se
-  mantiene un índice manual.
+- URL: `dist/<área>/<subárea>/<slug>.html`, donde área y subárea son los nombres de carpeta sin
+  prefijo y el slug es el nombre del archivo sin prefijo, en minúsculas y con guiones. Los
+  documentos de la raíz de `content/` siguen publicándose en la raíz de `dist/`.
+  `content/index.md` se renderiza como `dist/index.html`.
+- Navegación: se genera desde las carpetas de `content/`; las categorías y subcarpetas se ordenan
+  por el prefijo de la carpeta y, sin prefijo, alfabéticamente. Se muestran como acordeones
+  expandibles en el sidebar; las subcarpetas aparecen como acordeones anidados dentro de su
+  categoría. El documento activo se resalta y se abren su categoría y todas sus carpetas
+  ancestoras. No se mantiene un índice manual.
 - Buscador: se coloca encima de la navegación, en lugar de su título. El build genera
-  `dist/search-index.json` con `title`, `area`, `areaTitle` y `url` de cada documento;
+  `dist/search-index.json` con `title`, `area`, `areaTitle` y `url` de cada documento (la `url`
+  incluye las subcarpetas);
   el cliente lo descarga una vez al buscar. Filtra los enlaces de la navegación por nombre
   (título), sin distinguir mayúsculas ni acentos. Con el campo vacío se muestra la navegación
   completa; las categorías sin coincidencias se ocultan y las coincidentes se abren.
-- Subcategorías: no soportadas todavía; las carpetas anidadas quedan para la etapa 07.
-- Enlaces y assets: siempre relativos a la página, para funcionar bajo `/<repo>/` en GitHub Pages.
+- Subsecciones: una subcarpeta dentro de una categoría se publica en su propia carpeta de
+  `dist/` y aparece como acordeón anidado; admite el mismo prefijo numérico opcional para
+  ordenar, que no aparece en el título ni en la URL.
+- Enlaces y assets: siempre relativos a la página en la salida, para funcionar bajo `/<repo>/` en GitHub Pages.
+  En Markdown, las imágenes de `src/img/` se escriben de forma canónica como `../img/...` (en cualquier nivel);
+  el build ajusta automáticamente la ruta según la profundidad de la página (`../img/...` en categoría, `../../img/...` en subcarpeta, etc.).
 - Layout: header, sidebar con buscador y navegación, contenido e índice; tres columnas por
   encima de `64rem` y apilado por debajo.
 - Índice derecho: se genera con los `h2` y `h3` del documento y se oculta si no hay. Los ids

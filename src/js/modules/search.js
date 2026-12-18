@@ -1,5 +1,6 @@
 // Buscador del sidebar: filtra la navegación por nombre (título) usando el índice generado.
 const SEARCH_DELAY = 120;
+const OPEN_CLASS = "is-open";
 
 const normalizeText = (value) => value
   .normalize("NFD")
@@ -71,12 +72,18 @@ function initSearch() {
     return indexPromise;
   };
 
+  const setCategoryOpen = ($category, isOpen) => {
+    $category.open = isOpen;
+    $category.classList.toggle(OPEN_CLASS, isOpen);
+  };
+
   const resetNav = () => {
     for (const { $item } of $links) $item.hidden = false;
 
     for (const $category of $categories) {
       $category.hidden = false;
-      if (isFiltering) $category.open = openState.get($category) ?? false;
+      if (isFiltering)
+        setCategoryOpen($category, openState.get($category) ?? false);
     }
 
     isFiltering = false;
@@ -109,7 +116,7 @@ function initSearch() {
         .some(($link) => !$link.closest("li").hidden);
 
       $category.hidden = !hasMatch;
-      $category.open = hasMatch;
+      setCategoryOpen($category, hasMatch);
     }
 
     $status.hidden = false;

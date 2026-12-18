@@ -1,8 +1,41 @@
-// Navegación jerárquica: acordeones del sidebar, enlace activo y apertura automática.
+// Navegación jerárquica: acordeones del sidebar, enlace activo y apertura de ancestros.
 const ACTIVE_CLASS = "is-active";
 const OPEN_CLASS = "is-open";
 
-const initNav = () => {
+const getPathSegments = () => location.pathname.split("/").filter(Boolean);
+
+const matchesUrl = (url, pathSegments) => {
+  const parts = url.split("/");
+
+  return parts.every(
+    (part, index) =>
+      pathSegments[pathSegments.length - parts.length + index] === part,
+  );
+};
+
+const setOpen = ($details, isOpen) => {
+  $details.open = isOpen;
+  $details.classList.toggle(OPEN_CLASS, isOpen);
+};
+
+const openAncestors = ($link) => {
+  let $details = $link.closest("details");
+
+  while ($details) {
+    setOpen($details, true);
+    $details = $details.parentElement?.closest("details") ?? null;
+  }
+};
+
+const openActiveDetails = (pathSegments, $links) => {
+  for (const $link of $links) {
+    if (!matchesUrl($link.dataset.navUrl ?? "", pathSegments)) continue;
+    openAncestors($link);
+    return;
+  }
+};
+
+function initNav() {
   const $nav = document.querySelector("[data-nav]");
 
   if (!$nav) {
@@ -11,49 +44,26 @@ const initNav = () => {
   }
 
   const $links = [...$nav.querySelectorAll("[data-nav-link]")];
-  const $summaries = [...$nav.querySelectorAll("[data-nav-toggle]")];
-
-  const currentPath = location.pathname
-    .split("/")
-    .filter(Boolean)
-    .pop();
+  const $detailsList = [...$nav.querySelectorAll("details")];
 
   const setActiveLink = () => {
-    let $detalleActivo = null;
+    const pathSegments = getPathSegments();
+
+    for (const $details of $detailsList) setOpen($details, false);
 
     for (const $link of $links) {
-      const href = new URL($link.href, location.origin).pathname
-        .split("/")
-        .filter(Boolean)
-        .pop();
-      const isActive = href === currentPath;
+      const isActive = matchesUrl($link.dataset.navUrl ?? "", pathSegments);
       const $item = $link.closest("li");
 
       $link.classList.toggle(ACTIVE_CLASS, isActive);
 
-      if (isActive) {
-        $link.setAttribute("aria-current", "page");
-      } else {
-        $link.removeAttribute("aria-current");
-      }
+      if (isActive) $link.setAttribute("aria-current", "page");
+      else $link.removeAttribute("aria-current");
 
-      if ($item) {
-        $item.classList.toggle(ACTIVE_CLASS, isActive);
-      }
-
-      if (isActive) {
-        $detalleActivo = $link.closest("details");
-      }
+      if ($item) $item.classList.toggle(ACTIVE_CLASS, isActive);
     }
 
-    // Cerrar todos los acordeones y abrir solo el que contiene el enlace activo.
-    // Se hace después del bucle para que un enlace no-activo de la misma
-    // categoría no cierre el acordeón del activo.
-    for (const $details of $nav.querySelectorAll("details")) {
-      const isOpen = $details === $detalleActivo;
-      $details.open = isOpen;
-      $details.classList.toggle(OPEN_CLASS, isOpen);
-    }
+    openActiveDetails(pathSegments, $links);
   };
 
   const onToggle = (event) => {
@@ -63,47 +73,24 @@ const initNav = () => {
     const $details = $summary.closest("details");
     if (!$details) return;
 
-    $details.classList.toggle(OPEN_CLASS, $details.open);
+    setOpen($details, $details.open);
   };
 
-  for (const $summary of $summaries) {
-    $summary.addEventListener("click", onToggle);
-  }
-
+  $nav.addEventListener("click", onToggle);
   setActiveLink();
-};
+}
 
-// Cierra todos los acordeones del sidebar y vuelve a abrir el que contiene
-// el enlace activo, si existe. Se usa al cambiar de tema para dejar el
-// sidebar coherente con el documento actual.
+// Cierra todos los acordeones y vuelve a abrir los ancestros del enlace activo.
 const cerrarAcordeonesYAbrirActivo = () => {
   const $nav = document.querySelector("[data-nav]");
   if (!$nav) return;
 
-  const currentPath = location.pathname
-    .split("/")
-    .filter(Boolean)
-    .pop();
+  const pathSegments = getPathSegments();
+  const $detailsList = [...$nav.querySelectorAll("details")];
+  const $links = [...$nav.querySelectorAll("[data-nav-link]")];
 
-  for (const $details of $nav.querySelectorAll("details")) {
-    $details.open = false;
-    $details.classList.remove(OPEN_CLASS);
-  }
-
-  for (const $link of $nav.querySelectorAll("[data-nav-link]")) {
-    const href = new URL($link.href, location.origin).pathname
-      .split("/")
-      .filter(Boolean)
-      .pop();
-    if (href === currentPath) {
-      const $details = $link.closest("details");
-      if ($details) {
-        $details.open = true;
-        $details.classList.add(OPEN_CLASS);
-      }
-      break;
-    }
-  }
+  for (const $details of $detailsList) setOpen($details, false);
+  openActiveDetails(pathSegments, $links);
 };
 
 export { cerrarAcordeonesYAbrirActivo };

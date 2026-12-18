@@ -29,6 +29,14 @@ const getSlug = (name) =>
 
 const getArea = (dir) => dir.replace(/^\d+-/, "");
 
+const getLevel = (name) => ({
+  title: getArea(name),
+  order: getOrder(name),
+});
+
+const getPageUrl = (levels, slug) =>
+  [...levels.map((level) => level.title), slug].join("/") + ".html";
+
 const escapeHtml = (value) =>
   value
     .replaceAll("&", "&amp;")
@@ -125,18 +133,37 @@ const readImageSize = (data, extension) => {
   return null;
 };
 
-const getLocalImageSize = async (href, area) => {
-  if (/^(?:[a-z]+:)?\/\//i.test(href) || href.startsWith("data:")) return null;
+const getLocalImagePath = (href) => {
+  if (/^(?:[a-z]+:)?\/\//i.test(href) || href.startsWith("data:") || href.startsWith("/")) {
+    return null;
+  }
+
+  const cleanHref = decodeURI(href.split(/[?#]/)[0]).replace(/^(?:\.\.\/|\.\/)+/, "");
+
+  if (!cleanHref.startsWith("img/")) return null;
+
+  return cleanHref;
+};
+
+const normalizeImageHref = (href, base) => {
+  const localPath = getLocalImagePath(href);
+
+  if (!localPath) return href;
+
+  const cleanHref = href.split(/[?#]/)[0];
+  const suffix = href.slice(cleanHref.length);
+
+  return `${base}${localPath}${suffix}`;
+};
+
+const getLocalImageSize = async (href) => {
+  const localPath = getLocalImagePath(href);
+
+  if (!localPath) return null;
 
   try {
-    const cleanHref = decodeURI(href.split(/[?#]/)[0]);
-    const outputFile = path.resolve(DIST_DIR, area, cleanHref);
-    const relative = path.relative(DIST_DIR, outputFile);
-
-    if (relative.startsWith("..") || path.isAbsolute(relative)) return null;
-
-    const data = await readFile(path.join(ROOT, "src", relative));
-    return readImageSize(data, path.extname(relative).toLowerCase());
+    const data = await readFile(path.join(ROOT, "src", localPath));
+    return readImageSize(data, path.extname(localPath).toLowerCase());
   } catch {
     return null;
   }
@@ -144,13 +171,13 @@ const getLocalImageSize = async (href, area) => {
 
 const IMAGE_REFERENCE = /!\[[^\]]*\]\(([^)\s]+)/g;
 
-const collectImageSizes = async (markdown, area) => {
+const collectImageSizes = async (markdown) => {
   const hrefs = [...markdown.matchAll(IMAGE_REFERENCE)].map(
     (match) => match[1],
   );
   const sizes = await Promise.all(
     hrefs.map(async (href) => {
-      const size = await getLocalImageSize(href, area);
+      const size = await getLocalImageSize(href);
       return size ? [href, size] : null;
     }),
   );
@@ -180,7 +207,7 @@ const getHeadingSlug = (text, usedSlugs) => {
   return slug;
 };
 
-const renderMarkdown = (markdown, imageSizes = new Map()) => {
+const renderMarkdown = (markdown, imageSizes = new Map(), base = "") => {
   const headings = [];
   const usedSlugs = new Set();
   let imageCount = 0;
@@ -188,12 +215,13 @@ const renderMarkdown = (markdown, imageSizes = new Map()) => {
   const marked = new Marked({
     renderer: {
       image({ href, title, text }) {
+        const resolvedHref = normalizeImageHref(href, base);
         const size = imageSizes.get(href);
         const isCover = imageCount === 0;
         imageCount += 1;
 
         const attrs = [
-          `src="${escapeHtml(href)}"`,
+          `src="${escapeHtml(resolvedHref)}"`,
           `alt="${escapeHtml(text ?? "")}"`,
         ];
 
@@ -279,131 +307,147 @@ const buildToc = (headings) => {
         </nav>`;
 };
 
-const buildNavTree = (pages) => {
-  const rootPages = pages.filter((page) => !page.area);
-  const categories = new Map();
+const buildNavNodes = (pages, depth) => {
+  const nodes = [];
+  const groups = new Map();
 
   for (const page of pages) {
-    if (!page.area) continue;
-    if (!categories.has(page.area)) categories.set(page.area, []);
-    categories.get(page.area).push(page);
+    if (page.levels.length === depth) {
+      nodes.push({ type: "page", page });
+      continue;
+    }
+
+    const level = page.levels[depth];
+    if (!groups.has(level.title)) groups.set(level.title, []);
+    groups.get(level.title).push(page);
   }
 
-  const tree = [];
-
-  for (const page of rootPages) {
-    tree.push({ type: "page", page });
-  }
-
-  for (const [area, items] of categories) {
-    items.sort(
-      (a, b) => a.order - b.order || a.name.localeCompare(b.name, "es"),
-    );
-    tree.push({
-      type: "category",
-      area,
-      title: formatArea(area),
-      items,
+  for (const [title, items] of groups) {
+    nodes.push({
+      type: "group",
+      title,
+      path: items[0].levels
+        .slice(0, depth + 1)
+        .map((level) => level.title)
+        .join("/"),
+      items: buildNavNodes(items, depth + 1),
     });
   }
 
-  return tree;
+  return nodes;
 };
+
+const buildNavTree = (pages) => buildNavNodes(pages, 0);
 
 const renderNavLink = (page, base, isActive) => {
-  const href =
-    page.area ?
-      `${base}${page.area}/${page.slug}.html`
-    : `${base}${page.slug}.html`;
-  const url =
-    page.area ? `${page.area}/${page.slug}.html` : `${page.slug}.html`;
+  const href = `${base}${page.url}`;
   const activeAttr = isActive ? ' aria-current="page" class="is-active"' : "";
-  return `<li class="nav-item"><a href="${escapeHtml(href)}"${activeAttr} data-nav-link data-nav-url="${escapeHtml(url)}">${escapeHtml(page.title)}</a></li>`;
+
+  return `<li class="nav-item"><a href="${escapeHtml(href)}"${activeAttr} data-nav-link data-nav-url="${escapeHtml(page.url)}">${escapeHtml(page.title)}</a></li>`;
 };
 
-const renderNavTree = (tree, base, currentSlug, currentArea) => {
-  const items = tree
-    .map((node) => {
-      if (node.type === "page") {
-        const isActive = !currentArea && currentSlug === node.page.slug;
-        return renderNavLink(node.page, base, isActive);
-      }
+const renderNavGroup = (node, base, currentUrl, depth) => {
+  const isGroupActive = currentUrl.startsWith(`${node.path}/`);
+  const openAttr = isGroupActive ? " open" : "";
+  const subClass = depth > 0 ? " nav-subcategory" : "";
+  const items = renderNavNodes(node.items, base, currentUrl, depth + 1);
 
-      const isCategoryActive = currentArea === node.area;
-      const openAttr = isCategoryActive ? " open" : "";
-      const categoryItems = node.items
-        .map((page) => {
-          const isActive =
-            currentArea === node.area && currentSlug === page.slug;
-          return renderNavLink(page, base, isActive);
-        })
-        .join("\n          ");
-
-      return `<details class="nav-category${isCategoryActive ? " is-open" : ""}"${openAttr}>
+  return `<details class="nav-category${subClass}${isGroupActive ? " is-open" : ""}"${openAttr}>
   <summary class="nav-category-summary" data-nav-toggle>
-    <span class="nav-category-title">${escapeHtml(node.title)}</span>
+    <span class="nav-category-title">${escapeHtml(formatArea(node.title))}</span>
   </summary>
   <ul class="nav-category-list">
-    ${categoryItems}
+    ${items}
   </ul>
 </details>`;
+};
+
+const renderNavNodes = (nodes, base, currentUrl, depth) =>
+  nodes
+    .map((node) => {
+      if (node.type === "page") {
+        return renderNavLink(node.page, base, currentUrl === node.page.url);
+      }
+
+      return `<li class="nav-item">${renderNavGroup(node, base, currentUrl, depth)}</li>`;
     })
     .join("\n  ");
 
-  return `<ul class="site-nav-list">
-  ${items}
+const renderNavTree = (tree, base, currentUrl) => `<ul class="site-nav-list">
+  ${renderNavNodes(tree, base, currentUrl, 0)}
 </ul>`;
-};
 
 const buildSearchIndex = (pages) =>
   pages.map((page) => ({
     title: page.title,
     area: page.area,
     areaTitle: page.area ? formatArea(page.area) : "General",
-    url: page.area ? `${page.area}/${page.slug}.html` : `${page.slug}.html`,
+    url: page.url,
   }));
 
-const collectPages = async () => {
-  const entries = await readdir(CONTENT_DIR, { withFileTypes: true });
+const collectMarkdownFiles = async (dir, levels) => {
+  const entries = await readdir(path.join(CONTENT_DIR, dir), {
+    withFileTypes: true,
+  });
   const files = [];
 
   for (const entry of entries) {
+    const childDir = dir ? `${dir}/${entry.name}` : entry.name;
+
     if (entry.isFile() && entry.name.endsWith(".md")) {
-      files.push({ dir: "", area: "", name: entry.name });
+      files.push({ dir, levels, name: entry.name });
       continue;
     }
 
     if (!entry.isDirectory()) continue;
 
-    const areaEntries = await readdir(path.join(CONTENT_DIR, entry.name), {
-      withFileTypes: true,
-    });
-
-    for (const areaEntry of areaEntries) {
-      if (areaEntry.isFile() && areaEntry.name.endsWith(".md")) {
-        files.push({
-          dir: entry.name,
-          area: getArea(entry.name),
-          name: areaEntry.name,
-        });
-      }
-    }
+    files.push(
+      ...(await collectMarkdownFiles(childDir, [
+        ...levels,
+        getLevel(entry.name),
+      ])),
+    );
   }
 
+  return files;
+};
+
+const compareLevels = (a, b) => {
+  const length = Math.max(a.levels.length, b.levels.length);
+
+  for (let index = 0; index < length; index += 1) {
+    const levelA = a.levels[index];
+    const levelB = b.levels[index];
+
+    if (!levelA) return -1;
+    if (!levelB) return 1;
+    if (levelA.order !== levelB.order) return levelA.order - levelB.order;
+
+    const byTitle = levelA.title.localeCompare(levelB.title, "es");
+
+    if (byTitle) return byTitle;
+  }
+
+  return 0;
+};
+
+const collectPages = async () => {
+  const files = await collectMarkdownFiles("", []);
   const pages = await Promise.all(
-    files.map(async ({ dir, area, name }) => {
-      const markdown = await readFile(
-        path.join(CONTENT_DIR, dir, name),
-        "utf8",
-      );
-      const imageSizes = await collectImageSizes(markdown, area);
-      const { html, headings } = renderMarkdown(markdown, imageSizes);
+    files.map(async ({ dir, levels, name }) => {
+      const markdown = await readFile(path.join(CONTENT_DIR, dir, name), "utf8");
+      const slug = getSlug(name);
+      const area = levels[0]?.title ?? "";
+      const base = "../".repeat(levels.length);
+      const imageSizes = await collectImageSizes(markdown);
+      const { html, headings } = renderMarkdown(markdown, imageSizes, base);
       return {
         dir,
+        levels,
         area,
-        areaOrder: getOrder(dir),
         name,
-        slug: getSlug(name),
+        slug,
+        url: getPageUrl(levels, slug),
         order: getOrder(name),
         title: getTitle(markdown),
         html,
@@ -414,8 +458,7 @@ const collectPages = async () => {
 
   return pages.sort(
     (a, b) =>
-      a.areaOrder - b.areaOrder ||
-      a.area.localeCompare(b.area, "es") ||
+      compareLevels(a, b) ||
       getIndexOrder(a.name) - getIndexOrder(b.name) ||
       a.order - b.order ||
       a.name.localeCompare(b.name, "es"),
@@ -423,7 +466,7 @@ const collectPages = async () => {
 };
 
 const renderPage = (template, page, pages) => {
-  const base = page.area ? "../" : "";
+  const base = "../".repeat(page.levels.length);
   const navTree = buildNavTree(pages);
   const isHome = !page.area && page.slug === "index";
 
@@ -431,13 +474,12 @@ const renderPage = (template, page, pages) => {
     .replaceAll("{{title}}", escapeHtml(page.title))
     .replaceAll("{{base}}", base)
     .replaceAll("{{isHome}}", isHome ? "is-home" : "")
-    .replaceAll("{{nav}}", renderNavTree(navTree, base, page.slug, page.area))
+    .replaceAll("{{nav}}", renderNavTree(navTree, base, page.url))
     .replaceAll("{{toc}}", buildToc(page.headings))
     .replaceAll("{{content}}", page.html);
 };
 
-const getOutputFile = (page) =>
-  path.join(DIST_DIR, page.area, `${page.slug}.html`);
+const getOutputFile = (page) => path.join(DIST_DIR, page.url);
 
 const assertUniqueOutputs = (pages) => {
   const files = new Map();

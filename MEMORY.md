@@ -3,8 +3,8 @@
 Feature: ninguna
 Etapa: -
 Próximo: -
-Última spec: specs/026-menu-navegacion.md
+Última spec: specs/026-subsecciones-navegacion.md
 
 ## Pendientes
 
-- [x] Revisar en navegador que el favicon SVG/ICO, el apple-touch-icon y el manifest se carguen con rutas correctas (raíz y páginas internas) (025)
+- [x] Verificar en navegador el acordeón anidado, el resaltado del documento activo, el buscador y las rutas relativas en raíz y página anidada (026)
