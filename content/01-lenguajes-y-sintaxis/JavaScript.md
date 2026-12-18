@@ -19,7 +19,7 @@ JavaScript (JS) es un **lenguaje de programación interpretado**, **orientado a 
 - **Alta integración con HTML y CSS:**\
   algo que otros lenguajes no ofrecen de forma nativa.
 
-### 2. ¿Para qué se usa?
+### ¿Para qué se usa?
 
 JavaScript se utiliza en una amplia variedad de contextos, siendo el estándar para la programación en la web.
 
@@ -38,7 +38,7 @@ JavaScript se utiliza en una amplia variedad de contextos, siendo el estándar p
 
 > **Ideal cuando necesitas** interactividad, comunicación en tiempo real, aplicaciones rápidas y prototipos ágiles.
 
-### 3. ¿Qué puedo construir con JavaScript?
+### ¿Qué puedo construir con JavaScript?
 
 Con JavaScript puedes crear prácticamente cualquier tipo de aplicación moderna:
 
@@ -50,7 +50,7 @@ Con JavaScript puedes crear prácticamente cualquier tipo de aplicación moderna
 - 🤖 **Bots y automatizaciones** para redes sociales o tareas repetitivas.
 - 🧪 **Aplicaciones de análisis de datos** y dashboards en tiempo real.
 
-### 4. ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 JavaScript es la mejor elección en los siguientes escenarios:
 
@@ -395,14 +395,14 @@ console.log(saludar("Carlos"));
 
 Sintaxis y comandos básicos **cortos y directos** para uso diario.
 
-### 1. Variables y constantes
+### Variables y constantes
 
 ```js copy
 let edad = 25; // Variable modificable
 const PI = 3.14; // Constante
 ```
 
-### 2. Tipos de datos
+### Tipos de datos
 
 ```js copy
 let nombre = "Pedro"; // String
@@ -414,7 +414,7 @@ let nada = null; // Null
 let indefinido; // Undefined
 ```
 
-### 3. Operadores básicos
+### Operadores básicos
 
 ```js copy
 // Aritméticos
@@ -434,7 +434,7 @@ console.log(true || false); // true
 console.log(!true); // false
 ```
 
-### 4. Funciones y callbacks
+### Funciones y callbacks
 
 ```js copy
 // Función simple
@@ -451,7 +451,7 @@ const restar = function (a, b) {
 const multiplicar = (a, b) => a * b;
 ```
 
-### 5. Array Methods comunes
+### Array Methods comunes
 
 ```js copy
 const numeros = [1, 2, 3, 4, 5];
@@ -462,7 +462,7 @@ const pares = numeros.filter((n) => n % 2 === 0); // Filtrar
 const sumaTotal = numeros.reduce((acc, n) => acc + n, 0); // Reducir
 ```
 
-### 6. Manejo de errores
+### Manejo de errores
 
 ```js copy
 try {
@@ -474,7 +474,7 @@ try {
 }
 ```
 
-### 7. Clases y objetos
+### Clases y objetos
 
 ```js copy
 class Persona {
@@ -492,7 +492,7 @@ const ana = new Persona("Ana", 25);
 console.log(ana.saludar());
 ```
 
-### 8. Promesas
+### Promesas
 
 ```js copy
 const promesa = new Promise((resolve, reject) => {
@@ -505,7 +505,7 @@ promesa
   .catch((error) => console.error(error));
 ```
 
-### 9. Console y depuración
+### Console y depuración
 
 ```js copy
 console.log("Información general");

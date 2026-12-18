@@ -12,7 +12,7 @@
   - No maneja estilos de manera directa (para eso se usa CSS).
   - Sirve como **esqueleto** de páginas web, mientras que otros lenguajes complementan funcionalidad y diseño.
 
-## ¿Para qué se usa?
+### ¿Para qué se usa?
 
 Se utiliza principalmente para:
 
@@ -23,7 +23,7 @@ Se utiliza principalmente para:
   - Integración con CSS y JavaScript para páginas interactivas.
 - HTML es **universal**, compatible con todos los navegadores y dispositivos.
 
-## ¿Qué puedo construir con HTML?
+### ¿Qué puedo construir con HTML?
 
 Con HTML puedes construir:
 
@@ -35,7 +35,7 @@ Con HTML puedes construir:
 
 > Básicamente, cualquier contenido que deba mostrarse en un navegador.
 
-## ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 - Ideal cuando se necesita **contenido estructurado y semántico**.
 - Cuando se busca compatibilidad y accesibilidad máxima.

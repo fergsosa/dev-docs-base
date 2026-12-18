@@ -18,7 +18,7 @@ Está construida sobre **Git**, un sistema de control de versiones distribuido, 
 - GitHub vs **GitLab**: GitLab tiene más herramientas integradas (DevOps completo), mientras que GitHub destaca por su comunidad y ecosistema.
 - GitHub vs **Bitbucket**: Bitbucket se integra mejor con el ecosistema Atlassian (Jira, Trello), GitHub es más universal y popular.
 
-## ¿Para qué se usa?
+### ¿Para qué se usa?
 
 **Usos principales:**
 
@@ -35,7 +35,7 @@ Está construida sobre **Git**, un sistema de control de versiones distribuido, 
 - Empresas que requieren trazabilidad y control de cambios.
 - Estudiantes y desarrolladores que buscan aprender y compartir código.
 
-## ¿Qué puedo construir con GitHub?
+### ¿Qué puedo construir con GitHub?
 
 Con GitHub puedes crear y gestionar prácticamente cualquier tipo de proyecto:
 
@@ -47,7 +47,7 @@ Con GitHub puedes crear y gestionar prácticamente cualquier tipo de proyecto:
 
 > _Ejemplo: alojar un portafolio personal con GitHub Pages._
 
-## 4. ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 **Usar GitHub es más recomendable cuando:**
 
@@ -416,7 +416,7 @@ Breve resumen de los cambios realizados.
 
 Estos son los **comandos principales de Git y GitHub**, con ejemplos claros y directos.
 
-### 1. Configuración inicial
+### Configuración inicial
 
 ```bash copy
 git config --global user.name "Tu Nombre"       # Configurar nombre de usuario
@@ -424,14 +424,14 @@ git config --global user.email "tu@email.com"   # Configurar email
 git config --list                               # Ver configuración actual
 ```
 
-### 2. Creación y clonación de repositorios
+### Creación y clonación de repositorios
 
 ```bash copy
 git init                                         # Inicializar repositorio en carpeta actual
 git clone https://github.com/usuario/repo.git    # Clonar repositorio remoto
 ```
 
-### 3. Ciclo básico de trabajo
+### Ciclo básico de trabajo
 
 ```bash copy
 git status                            # Ver estado de archivos
@@ -442,7 +442,7 @@ git push origin main                  # Subir cambios a GitHub
 git pull origin main                  # Descargar cambios desde GitHub
 ```
 
-### 4. Ramas (Branch)
+### Ramas (Branch)
 
 ```bash copy
 git branch                          # Listar ramas
@@ -453,7 +453,7 @@ git merge nueva-rama                # Fusionar una rama a la actual
 git branch -d rama-obsoleta         # Eliminar rama local
 ```
 
-### 5. Historial y commits
+### Historial y commits
 
 ```bash copy
 git log                      # Ver historial completo
@@ -462,7 +462,7 @@ git diff                     # Ver cambios no confirmados
 git show commit_id           # Ver detalles de un commit específico
 ```
 
-### 6. Revertir y deshacer cambios
+### Revertir y deshacer cambios
 
 ```bash copy
 git reset archivo.js                   # Quitar archivo del staging
@@ -470,7 +470,7 @@ git checkout -- archivo.js             # Deshacer cambios no guardados
 git reset --hard HEAD~1                # Deshacer último commit y cambios
 ```
 
-### 7. Trabajar con remotos
+### Trabajar con remotos
 
 ```bash copy
 git remote -v                          # Ver repositorios remotos
@@ -478,7 +478,7 @@ git remote add origin URL_REPO         # Vincular repositorio remoto
 git push -u origin main                # Subir cambios y establecer remoto por defecto
 ```
 
-### 8. Pull Requests (CLI de GitHub)
+### Pull Requests (CLI de GitHub)
 
 Si tienes instalada la [GitHub CLI](https://cli.github.com/):
 
@@ -490,7 +490,7 @@ gh pr list                              # Listar Pull Requests
 gh pr merge                             # Fusionar Pull Request
 ```
 
-### 9. GitHub Pages
+### GitHub Pages
 
 Publicar un sitio web desde una rama:
 

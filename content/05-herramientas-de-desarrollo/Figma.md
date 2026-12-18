@@ -10,7 +10,7 @@ Figma es una herramienta muy conocida en el mundo del diseño y desarrollo de in
 - A diferencia de otros programas como **Sketch** (exclusivo de macOS) o **Adobe XD** (requiere instalación y licencia), Figma es **multiplataforma, colaborativo en tiempo real y gratuito en su versión básica**.
 - Su **fortaleza principal** es la colaboración: varios usuarios pueden trabajar en el mismo archivo sin necesidad de sincronización manual.
 
-## ¿Para qué se usa?
+### ¿Para qué se usa?
 
 - **Diseño de interfaces (UI/UX)** para aplicaciones web y móviles.
 - **Creación de prototipos interactivos** que simulan la navegación real de una app.
@@ -18,7 +18,7 @@ Figma es una herramienta muy conocida en el mundo del diseño y desarrollo de in
 - **Comunicación entre diseñadores y programadores**, evitando malentendidos.
 - Contextos más comunes: equipos de desarrollo ágil, startups, proyectos colaborativos y productos digitales con constante iteración.
 
-## ¿Qué puedo construir con Figma?
+### ¿Qué puedo construir con Figma?
 
 - **Wireframes**:\
   bocetos estructurales de interfaces.
@@ -31,7 +31,7 @@ Figma es una herramienta muy conocida en el mundo del diseño y desarrollo de in
 - **Guías de estilo exportables**\
   que los programadores pueden traducir a código.
 
-## 4. ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 - Cuando se requiere **trabajo colaborativo en tiempo real**.
 - Si el proyecto necesita **iteraciones rápidas y feedback constante**.

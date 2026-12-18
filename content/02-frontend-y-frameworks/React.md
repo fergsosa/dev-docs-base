@@ -21,7 +21,7 @@ A diferencia de frameworks completos como Angular o Vue, React **no impone una e
 - **Gran comunidad y ecosistema:**\
   Extensa cantidad de librerías y recursos disponibles.
 
-### 2. ¿Para qué se usa?
+### ¿Para qué se usa?
 
 React se utiliza para **crear interfaces interactivas y dinámicas** en aplicaciones web y móviles.
 
@@ -32,7 +32,7 @@ React se utiliza para **crear interfaces interactivas y dinámicas** en aplicaci
 - **Single Page Applications (SPA)** donde se requiere navegación fluida sin recargar la página.
 - Aplicaciones móviles usando **React Native**.
 
-### 3. ¿Qué puedo construir con React?
+### ¿Qué puedo construir con React?
 
 Con React puedes desarrollar prácticamente cualquier tipo de aplicación visual:
 
@@ -43,7 +43,7 @@ Con React puedes desarrollar prácticamente cualquier tipo de aplicación visual
 - **Landing pages interactivas**.
 - **Componentes UI personalizados** que se pueden integrar en otros proyectos.
 
-### 4. ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 **React es recomendable cuando:**
 
@@ -244,7 +244,7 @@ React por sí solo no incluye todo lo necesario para un proyecto completo. Estas
 
 ## Flujo básico de un proyecto React
 
-### 1. Inicializar proyecto:
+### Inicializar proyecto:
 
 ```bash copy
 npm create vite@latest my-app
@@ -253,7 +253,7 @@ npm install
 npm run dev
 ```
 
-### 2. Estructura recomendada:
+### Estructura recomendada:
 
 ```bash
 src/
@@ -267,7 +267,7 @@ src/
 
 ```
 
-### 3. Componente básico:
+### Componente básico:
 
 ```bash copy
 function Saludo({ nombre }) {
@@ -277,7 +277,7 @@ function Saludo({ nombre }) {
 export default Saludo;
 ```
 
-### 4. Uso en la app:
+### Uso en la app:
 
 ```bash copy
 import Saludo from './components/Saludo';
@@ -458,7 +458,7 @@ function App() {
 
 ## Comandos
 
-### 1. Referencia rápida de comandos
+### Referencia rápida de comandos
 
 ```bash copy
 ## Crear proyecto con Vite

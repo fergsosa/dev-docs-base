@@ -14,7 +14,7 @@ Esto significa que todo código JavaScript válido también es válido en TypeSc
 - **Mejor autocompletado** y **detección temprana de errores** en editores como VSCode.
 - Soporte para **características modernas** de ECMAScript antes de que estén disponibles en todos los navegadores.
 
-## ¿Para qué se usa?
+### ¿Para qué se usa?
 
 TypeScript se utiliza principalmente para **desarrollo a gran escala** donde la **mantenibilidad** y la **calidad del código** son esenciales.
 
@@ -25,7 +25,7 @@ TypeScript se utiliza principalmente para **desarrollo a gran escala** donde la 
 - Librerías o **SDKs** que serán usadas por otros desarrolladores.
 - Sistemas con **equipos grandes** que requieren un código estandarizado y predecible.
 
-## ¿Qué puedo construir con TypeScript?
+### ¿Qué puedo construir con TypeScript?
 
 Con TypeScript puedes desarrollar prácticamente **todo lo que se puede hacer con JavaScript**, pero con mayor robustez y escalabilidad:
 
@@ -35,7 +35,7 @@ Con TypeScript puedes desarrollar prácticamente **todo lo que se puede hacer co
 - **Librerías y herramientas** para la comunidad.
 - **Automatizaciones y scripts** con mejor control de errores.
 
-## ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 TypeScript es especialmente útil en situaciones donde:
 
@@ -398,7 +398,7 @@ console.log(sumar(5, 3));
 
 Resumen de los **comandos y sintaxis principales** con ejemplos breves.
 
-### 1. Inicializar proyecto TypeScript
+### Inicializar proyecto TypeScript
 
 Crea un archivo de configuración `tsconfig.json`:
 
@@ -406,7 +406,7 @@ Crea un archivo de configuración `tsconfig.json`:
 tsc --init
 ```
 
-### 2. Compilar un archivo TypeScript
+### Compilar un archivo TypeScript
 
 Convierte `.ts` a `.js`:
 
@@ -414,13 +414,13 @@ Convierte `.ts` a `.js`:
 tsc archivo.ts
 ```
 
-### 3. Ejecutar código sin compilar (ts-node)
+### Ejecutar código sin compilar (ts-node)
 
 ```bash copy
 ts-node app.ts
 ```
 
-### 4. Tipos básicos
+### Tipos básicos
 
 ```typescript copy
 let texto: string = "Hola";
@@ -428,14 +428,14 @@ let numero: number = 100;
 let esActivo: boolean = false;
 ```
 
-### 5. Tipo `any` (evitar en lo posible)
+### Tipo `any` (evitar en lo posible)
 
 ```typescript copy
 let variable: any = "Puede ser cualquier cosa";
 variable = 42;
 ```
 
-### 6. Union Types
+### Union Types
 
 Permite más de un tipo en una variable.
 
@@ -445,7 +445,7 @@ id = "abc";
 id = 123;
 ```
 
-### 7. Tipado en funciones
+### Tipado en funciones
 
 ```typescript copy
 function multiplicar(a: number, b: number): number {
@@ -453,7 +453,7 @@ function multiplicar(a: number, b: number): number {
 }
 ```
 
-### 8. Parámetros opcionales
+### Parámetros opcionales
 
 ```typescript copy
 function saludar(nombre?: string) {
@@ -461,7 +461,7 @@ function saludar(nombre?: string) {
 }
 ```
 
-### 9. Interfaces
+### Interfaces
 
 ```typescript copy
 interface Producto {
@@ -473,7 +473,7 @@ interface Producto {
 const item: Producto = { id: 1, nombre: "Laptop", precio: 1500 };
 ```
 
-### 10. Uso de `readonly` y `optional (?)`
+### Uso de `readonly` y `optional (?)`
 
 ```typescript copy
 interface Config {
@@ -485,7 +485,7 @@ const conf: Config = { version: "1.0.0" };
 // conf.version = "2.0.0"; ❌ Error
 ```
 
-### 11. Genéricos
+### Genéricos
 
 ```typescript copy
 function identidad<T>(valor: T): T {
@@ -493,7 +493,7 @@ function identidad<T>(valor: T): T {
 }
 ```
 
-### 12. Modificadores de clase
+### Modificadores de clase
 
 ```typescript copy
 class Vehiculo {
@@ -509,20 +509,20 @@ class Vehiculo {
 }
 ```
 
-### 13. Compilar y vigilar cambios en tiempo real
+### Compilar y vigilar cambios en tiempo real
 
 ```bash copy
 tsc --watch
 ```
 
-### 14. Instalar dependencias en proyecto
+### Instalar dependencias en proyecto
 
 ```bash copy
 npm install typescript -D
 npm install ts-node -D
 ```
 
-### 15. Ejecutar proyecto con nodemon y ts-node
+### Ejecutar proyecto con nodemon y ts-node
 
 ```bash copy
 npx nodemon --exec ts-node src/index.ts

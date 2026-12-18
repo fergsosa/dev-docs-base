@@ -313,7 +313,7 @@ mongoose
 
 ## Comandos
 
-### 1. Control de versiones de Node
+### Control de versiones de Node
 
 ```bash copy
 nvm                           # controlador de version de Node.js
@@ -324,7 +324,7 @@ nvm uninstall <v nroVersion>  # instala la version elegida
 nvm alias default node        # usa la ultima version instalada
 ```
 
-### 2. Comandos Básicos
+### Comandos Básicos
 
 ```bash copy
 node nomArch            # Ejecuta archivos JavaScript con Node.js.
@@ -334,7 +334,7 @@ node .<comando>         # es la consola en Node.js
 comandos                # [ break, clear, editor, exit, help, load, sav ]
 ```
 
-### 3. Comandos de NPM (Node Package Manager)
+### Comandos de NPM (Node Package Manager)
 
 ```bash copy
 npm init                            # Crea un nuevo archivo package.json interactivo en el directorio actual.
@@ -350,19 +350,19 @@ npm update <package>                # Actualiza todos los paquetes a sus version
 npm cache clean --forc              # Limpia la caché de npm.
 ```
 
-### 4. Paquete server
+### Paquete server
 
 ```bash copy
 npm -i --g serve   # Es como live-server para Node.js
 ```
 
-### 5. Comandos de NPX
+### Comandos de NPX
 
 ```bash copy
 npx <command>   # Ejecuta comandos npm sin necesidad de instalarlos globalmente.
 ```
 
-### 6. Comandos de Control de Versiones
+### Comandos de Control de Versiones
 
 ```bash copy
 nvm install 14.17.0   # instalar la versión n°

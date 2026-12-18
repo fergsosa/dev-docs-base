@@ -22,7 +22,7 @@ Eleventy es una herramienta que convierte archivos de contenido como **Markdown*
 
 > A diferencia de frameworks como Next.js o Gatsby, Eleventy **no añade JavaScript por defecto**, permitiendo sitios más ligeros y rápidos.
 
-### 2. ¿Para qué se usa?
+### ¿Para qué se usa?
 
 Eleventy se utiliza principalmente para crear sitios web donde el contenido es estático o no necesita generación dinámica en el servidor.
 
@@ -34,7 +34,7 @@ Eleventy se utiliza principalmente para crear sitios web donde el contenido es e
 - Sitios informativos que priorizan la velocidad.
 - Proyectos donde se busca simplicidad y bajo mantenimiento.
 
-### 3. ¿Qué puedo construir con Eleventy?
+### ¿Qué puedo construir con Eleventy?
 
 **Con Eleventy puedes crear una variedad de proyectos web, entre ellos:**
 
@@ -51,7 +51,7 @@ Eleventy se utiliza principalmente para crear sitios web donde el contenido es e
 
 > Básicamente, cualquier sitio donde **no se requiera lógica compleja de backend**.
 
-### 4. ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 **Eleventy es conveniente cuando buscas:**
 
@@ -254,34 +254,34 @@ eleventyConfig.addFilter("upper", function (value) {
 
 ## Comandos
 
-### 1. Instalar Eleventy
+### Instalar Eleventy
 
 ```bash copy
 npm install @11ty/eleventy --save-dev
 ```
 
-### 2. Crear proyecto y estructura inicial
+### Crear proyecto y estructura inicial
 
 ```bash copy
 mkdir mi-proyecto && cd mi-proyecto
 npx @11ty/eleventy --init
 ```
 
-### 3. Generar sitio localmente
+### Generar sitio localmente
 
 ```bash copy
 npx eleventy --serve
 # Levanta un servidor local con recarga automática
 ```
 
-### 4. Generar los archivos estáticos
+### Generar los archivos estáticos
 
 ```bash copy
 npx eleventy
 # Crea la carpeta _site con todos los archivos finales
 ```
 
-### 5. Configuración básica en `.eleventy.js`
+### Configuración básica en `.eleventy.js`
 
 ```javascript copy
 module.exports = function (eleventyConfig) {
@@ -295,13 +295,13 @@ module.exports = function (eleventyConfig) {
 };
 ```
 
-### 6. Ignorar archivos o carpetas
+### Ignorar archivos o carpetas
 
 ```javascript copy
 eleventyConfig.ignores.add("src/drafts/**/*");
 ```
 
-### 7. Comando para despliegue rápido (ejemplo con Netlify CLI)
+### Comando para despliegue rápido (ejemplo con Netlify CLI)
 
 ```bash copy
 netlify deploy --prod

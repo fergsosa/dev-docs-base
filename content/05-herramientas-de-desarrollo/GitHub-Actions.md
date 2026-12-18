@@ -8,7 +8,7 @@
 
 **A diferencia de otras herramientas** de CI/CD como Jenkins, GitLab CI o CircleCI, GitHub Actions está completamente integrada con el ecosistema de GitHub, eliminando la necesidad de configuraciones externas y ofreciendo un entorno inmediato para ejecutar procesos directamente sobre el código fuente.
 
-## ¿Para qué se usa?
+### ¿Para qué se usa?
 
 Se usa principalmente para **automatizar procesos de desarrollo**:
 
@@ -21,7 +21,7 @@ Se usa principalmente para **automatizar procesos de desarrollo**:
 
 > Funciona mejor en **repositorios alojados en GitHub** donde se busca **automatizar tareas repetitivas** sin depender de infraestructura externa.
 
-## ¿Qué puedo construir con GitHub Actions?
+### ¿Qué puedo construir con GitHub Actions?
 
 Con GitHub Actions puedes crear:
 
@@ -36,7 +36,7 @@ Con GitHub Actions puedes crear:
 
 > Los flujos se definen en archivos `.yml` dentro de `.github/workflows/`, lo que permite versionarlos junto al código.
 
-## ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 Usar GitHub Actions es más conveniente cuando:
 
@@ -326,7 +326,7 @@ jobs:       # "Define los trabajos"
 
 A continuación se muestran **fragmentos de código cortos y directos** para las operaciones más comunes:
 
-### 1. Definir un workflow básico
+### Definir un workflow básico
 
 ```yaml copy
 name: CI Workflow
@@ -345,7 +345,7 @@ jobs:
       - run: npm test
 ```
 
-### 2. Usar secretos
+### Usar secretos
 
 ```yaml copy
 - name: Usar token secreto
@@ -354,7 +354,7 @@ jobs:
     SECRET_TOKEN: ${{ secrets.MY_SECRET }}
 ```
 
-### 3. Ejecutar comandos de shell
+### Ejecutar comandos de shell
 
 ```yaml copy
 - name: Limpiar proyecto
@@ -363,7 +363,7 @@ jobs:
     mkdir dist
 ```
 
-### 4. Matrices (matrix) para múltiples entornos
+### Matrices (matrix) para múltiples entornos
 
 ```yaml copy
 jobs:
@@ -380,7 +380,7 @@ jobs:
       - run: npm test
 ```
 
-### 5. Subir artefactos
+### Subir artefactos
 
 ```yaml copy
 - name: Subir resultados de prueba
@@ -390,7 +390,7 @@ jobs:
     path: ./tests/results
 ```
 
-### 6. Descargar artefactos
+### Descargar artefactos
 
 ```yaml copy
 - name: Descargar resultados
@@ -400,7 +400,7 @@ jobs:
     path: ./downloaded
 ```
 
-### 7. Condiciones (`if`)
+### Condiciones (`if`)
 
 ```yaml copy
 - name: Solo en main
@@ -408,7 +408,7 @@ jobs:
   run: echo "Deploy en rama principal"
 ```
 
-### 8. Notificaciones por Slack (ejemplo con acción existente)
+### Notificaciones por Slack (ejemplo con acción existente)
 
 ```yaml copy
 - name: Notificar Slack
@@ -420,7 +420,7 @@ jobs:
     SLACK_BOT_TOKEN: ${{ secrets.SLACK_TOKEN }}
 ```
 
-### 9. Ejecutar en un cron schedule
+### Ejecutar en un cron schedule
 
 ```yaml copy
 on:
@@ -428,7 +428,7 @@ on:
     - cron: "0 0 * * *" # todos los días a medianoche
 ```
 
-### 10. Reutilizar workflows (`workflow_call`)
+### Reutilizar workflows (`workflow_call`)
 
 ```yaml copy
 on:

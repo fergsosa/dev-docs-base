@@ -12,7 +12,7 @@ A diferencia de otras alternativas, Zod no solo valida en tiempo de ejecución, 
 - Genera automáticamente tipos de TypeScript a partir de los esquemas definidos.
 - A diferencia de librerías como `Joi` o `Yup`, está diseñada desde cero con TypeScript en mente, reduciendo la fricción entre validación y tipado.
 
-### 2. ¿Para qué se usa?
+### ¿Para qué se usa?
 
 Zod se usa principalmente para:
 
@@ -22,7 +22,7 @@ Zod se usa principalmente para:
 
 Se aplica mejor en contextos donde se requiere **confiabilidad en los datos** y donde se trabaja con **TypeScript intensivamente**.
 
-### 3. ¿Qué puedo construir con Zod?
+### ¿Qué puedo construir con Zod?
 
 Con Zod se pueden construir:
 
@@ -31,7 +31,7 @@ Con Zod se pueden construir:
 - **Modelos de datos para aplicaciones de Node.js**.
 - **Validaciones de archivos JSON, configuraciones o respuestas de terceros**.
 
-### 4. ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 - Cuando se trabaja con **TypeScript** y se busca una integración directa con los tipos.
 - Cuando se necesita **tipado automático sin duplicar código** (definir validación y tipos en un solo paso).

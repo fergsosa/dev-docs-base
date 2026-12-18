@@ -11,7 +11,7 @@ Se diferencia de otros algoritmos como **MD5** o **SHA-1** porque:
 - **Usa un factor de costo configurable (salt rounds)** que ralentiza el proceso de cálculo, dificultando ataques de fuerza bruta.
 - Está específicamente orientado a **seguridad de contraseñas**, no solo a verificación de integridad de datos.
 
-### 1. ¿Para qué se usa?
+### ¿Para qué se usa?
 
 **Bcrypt se utiliza principalmente para:**
 
@@ -25,7 +25,7 @@ Se diferencia de otros algoritmos como **MD5** o **SHA-1** porque:
 - **Sistemas con múltiples usuarios y roles**.
 - **Servicios que manejan datos sensibles** y requieren evitar fugas de contraseñas.
 
-### 2. ¿Qué puedo construir con Bcrypt?
+### ¿Qué puedo construir con Bcrypt?
 
 **Con Bcrypt puedes implementar:**
 
@@ -33,7 +33,7 @@ Se diferencia de otros algoritmos como **MD5** o **SHA-1** porque:
 - **Gestión de usuarios** en backends.
 - **Mecanismos de verificación de credenciales** en tiempo real.
 
-### 3. ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 **Es recomendable usar Bcrypt cuando:**
 
@@ -190,7 +190,7 @@ if (await bcrypt.compare("otraClave456", hash)) {
 
 ## Comandos
 
-### 1. Generar hash con número de salt rounds
+### Generar hash con número de salt rounds
 
 ```javascript copy
 const hash = await bcrypt.hash("password", 10);
@@ -201,7 +201,7 @@ const hash = await bcrypt.hash("password", 10);
 - `10`\
   número de salt rounds (factor de costo).
 
-### 2. Generar salt y luego el hash
+### Generar salt y luego el hash
 
 ```javascript copy
 const salt = await bcrypt.genSalt(12);
@@ -211,7 +211,7 @@ const hash = await bcrypt.hash("password", salt);
 - `genSalt(12)` → crea un salt con un costo de 12.
 - Se usa luego en `hash()`.
 
-### 3. Comparar contraseña con hash almacenado
+### Comparar contraseña con hash almacenado
 
 ```javascript copy
 const isMatch = await bcrypt.compare("password", hash);
@@ -219,7 +219,7 @@ const isMatch = await bcrypt.compare("password", hash);
 
 Devuelve `true` si coinciden, `false` si no.
 
-### 4. Versión síncrona (bloqueante, solo si es necesario)
+### Versión síncrona (bloqueante, solo si es necesario)
 
 ```javascript copy
 const hash = bcrypt.hashSync("password", 10);

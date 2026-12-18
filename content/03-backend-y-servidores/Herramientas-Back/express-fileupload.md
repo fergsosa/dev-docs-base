@@ -12,7 +12,7 @@
 - No requiere definir un esquema de almacenamiento antes de recibir archivos.
 - Ideal para proyectos pequeños o medianos donde se necesite subir archivos de forma directa y rápida.
 
-## ¿Para qué se usa?
+### ¿Para qué se usa?
 
 - **Subida de archivos en formularios web** (_multipart/form-data_).
 - **Aplicaciones RESTful** que necesiten recibir archivos temporales para procesamiento.
@@ -23,7 +23,7 @@
 - Aplicaciones donde se manejen archivos de tamaño moderado.
 - Integración simple sin necesidad de almacenar archivos de manera compleja en servidores o servicios externos.
 
-## ¿Qué puedo construir con express-fileupload?
+### ¿Qué puedo construir con express-fileupload?
 
 - **Sistemas de subida de archivos**\
   (imágenes, PDFs, CSVs, etc.).
@@ -34,7 +34,7 @@
 - **Proyectos de prueba o MVPs**\
   que requieren funcionalidad rápida de subida sin complicaciones.
 
-## ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 - Cuando se necesita **implementar subida de archivos rápida y sencilla** sin configuraciones avanzadas.
 - Si el proyecto no requiere **almacenamiento complejo**, validaciones extensas o integración con servicios externos.
@@ -215,38 +215,38 @@ app.post("/multiple", (req, res) => {
 
 ## Comandos
 
-### 1. Acceder a archivos
+### Acceder a archivos
 
 ```javascript copy
 req.files; // Objeto con todos los archivos subidos
 req.files.file; // Un archivo en particular
 ```
 
-### 2. Mover archivo al servidor
+### Mover archivo al servidor
 
 ```javascript copy
 req.files.file.mv("./uploads/nuevoNombre.png");
 ```
 
-### 3. Configurar límites
+### Configurar límites
 
 ```javascript copy
 fileUpload({ limits: { fileSize: 10 * 1024 * 1024 } }); // 10 MB
 ```
 
-### 4. Abortar si excede límite
+### Abortar si excede límite
 
 ```javascript copy
 fileUpload({ abortOnLimit: true });
 ```
 
-### 5. Crear carpetas automáticamente
+### Crear carpetas automáticamente
 
 ```javascript copy
 fileUpload({ createParentPath: true });
 ```
 
-### 6. Archivos múltiples
+### Archivos múltiples
 
 ```javascript copy
 Array.isArray(req.files.files); // true si son múltiples

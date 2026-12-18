@@ -13,7 +13,7 @@ A diferencia de usar directamente `fetch` (nativo en los navegadores), Axios pro
 - **Compatibilidad amplia** con navegadores antiguos.
 - **Configuraciones globales** de headers y baseURL.
 
-### 1. ¿Para qué se usa?
+### ¿Para qué se usa?
 
 Axios se utiliza para **comunicar aplicaciones frontend con APIs** o para hacer **peticiones desde servidores Node.js a otros servicios externos**.
 Se aplica especialmente en:
@@ -26,7 +26,7 @@ Se aplica especialmente en:
   (REST, GraphQL, microservicios).
 - **Aplicaciones que requieren manejo avanzado de errores, autenticación o configuración global.**
 
-### 2. ¿Qué puedo construir con Axios?
+### ¿Qué puedo construir con Axios?
 
 Con Axios puedes construir:
 
@@ -41,7 +41,7 @@ Con Axios puedes construir:
 - **Automatización de solicitudes a servicios externos**\
   (por ejemplo, bots que consultan APIs).
 
-### 3. ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 Es recomendable usar Axios cuando:
 
@@ -186,7 +186,7 @@ Permite capturar respuestas erróneas y actuar según el estado devuelto.
 
 ## Comandos
 
-### 1. GET
+### GET
 
 **Obtener datos**
 
@@ -197,7 +197,7 @@ axios
   .catch((err) => console.error(err));
 ```
 
-### 2. POST
+### POST
 
 **Enviar datos**
 
@@ -207,7 +207,7 @@ axios
   .then((res) => console.log(res.data));
 ```
 
-### 3. PUT
+### PUT
 
 **Reemplazar un recurso**
 
@@ -217,7 +217,7 @@ axios
   .then((res) => console.log(res.data));
 ```
 
-### 4. PATCH
+### PATCH
 
 **Actualizar parcialmente**
 
@@ -225,7 +225,7 @@ axios
 axios.patch("/users/1", { age: 31 }).then((res) => console.log(res.data));
 ```
 
-### 5. DELETE
+### DELETE
 
 **Eliminar un recurso**
 
@@ -233,7 +233,7 @@ axios.patch("/users/1", { age: 31 }).then((res) => console.log(res.data));
 axios.delete("/users/1").then((res) => console.log("Usuario eliminado"));
 ```
 
-### 6. Configuración con parámetros
+### Configuración con parámetros
 
 ```javascript copy
 axios
@@ -241,7 +241,7 @@ axios
   .then((res) => console.log(res.data));
 ```
 
-### 7. Headers personalizados
+### Headers personalizados
 
 ```javascript copy
 axios.get("/profile", {
@@ -249,14 +249,14 @@ axios.get("/profile", {
 });
 ```
 
-### 8. Instancia personalizada (`axios.create`)
+### Instancia personalizada (`axios.create`)
 
 ```javascript copy
 const api = axios.create({ baseURL: "https://api.miapp.com" });
 api.get("/status").then((res) => console.log(res.data));
 ```
 
-### 9. Interceptor de peticiones
+### Interceptor de peticiones
 
 ```javascript copy
 axios.interceptors.request.use((config) => {
@@ -265,7 +265,7 @@ axios.interceptors.request.use((config) => {
 });
 ```
 
-### 10. Manejo de errores
+### Manejo de errores
 
 ```javascript copy
 try {

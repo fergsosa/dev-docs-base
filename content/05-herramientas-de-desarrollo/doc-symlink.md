@@ -11,14 +11,14 @@ Funciona como una referencia que apunta al archivo o carpeta original.
 - **Sin duplicación:** no genera copias físicas del contenido.
 - **Acceso:** permite utilizar el enlace desde el Explorador de archivos como si fuera el archivo o la carpeta original.
 
-## 2. Tipos de enlaces
+## Tipos de enlaces
 
 | Tipo    | Comando     | Función                                |
 | ------- | ----------- | -------------------------------------- |
 | Archivo | `mklink`    | Crea un enlace a un archivo.           |
 | Carpeta | `mklink /D` | Crea un enlace a una carpeta completa. |
 
-## 3. Crear enlaces simbólicos
+## Crear enlaces simbólicos
 
 ### Formato de los comandos
 
@@ -72,7 +72,7 @@ Los enlaces se pueden crear desde dos terminales de Windows:
   mklink /D "RUTA_DESTINO\carpeta" "RUTA_ORIGINAL\carpeta"
   ```
 
-## 4. Verificar los enlaces
+## Verificar los enlaces
 
 La verificación se realiza desde el **Explorador de archivos de Windows**.
 
@@ -81,7 +81,7 @@ La verificación se realiza desde el **Explorador de archivos de Windows**.
 - Windows puede identificarlo visualmente como un enlace simbólico.
 - En la columna **Tipo**, puede aparecer como `.symlink`.
 
-## 5. Eliminar enlaces simbólicos
+## Eliminar enlaces simbólicos
 
 Los enlaces se pueden eliminar directamente desde el Explorador de archivos, sin necesidad de ejecutar comandos.
 
@@ -93,7 +93,7 @@ Los enlaces se pueden eliminar directamente desde el Explorador de archivos, sin
 
 > **Importante:** se elimina únicamente el enlace, no el archivo o la carpeta original.
 
-## 6. Casos de eliminación
+## Casos de eliminación
 
 | Acción                     | Resultado                                        |
 | -------------------------- | ------------------------------------------------ |
@@ -102,7 +102,7 @@ Los enlaces se pueden eliminar directamente desde el Explorador de archivos, sin
 | Eliminar todos los enlaces | El original sigue existiendo.                    |
 | Modificar el original      | Los cambios se reflejan en todos los enlaces.    |
 
-## 7. Consideraciones importantes
+## Consideraciones importantes
 
 - El archivo o la carpeta original debe existir antes de crear el enlace.
 - La ubicación donde se creará el enlace no debe existir previamente.
@@ -113,7 +113,7 @@ Los enlaces se pueden eliminar directamente desde el Explorador de archivos, sin
 - Los enlaces individuales no se crean automáticamente para los archivos nuevos; es necesario generarlos por separado.
 - La creación de enlaces simbólicos puede requerir permisos de administrador o tener habilitado el Modo de desarrollador de Windows.
 
-## 8. Documentación oficial
+## Documentación oficial
 
 - [Microsoft: comando mklink](https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/mklink)
 - [Microsoft: comando rmdir](https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/rmdir)

@@ -15,7 +15,7 @@
 - Tiene una **curva de aprendizaje baja** debido a su sintaxis simple.
 - Una comunidad **amplia y activa**, con gran cantidad de paquetes compatibles.
 
-## ¿Para qué se usa?
+### ¿Para qué se usa?
 
 Express se utiliza principalmente para desarrollar aplicaciones que requieren un **backend basado en JavaScript**.
 Algunos contextos donde se aplica mejor:
@@ -26,7 +26,7 @@ Algunos contextos donde se aplica mejor:
 - **Microservicios** debido a su modularidad y bajo peso.
 - Prototipos rápidos gracias a su facilidad de configuración.
 
-## ¿Qué puedo construir con Express?
+### ¿Qué puedo construir con Express?
 
 Con Express puedes desarrollar una amplia variedad de soluciones, como:
 
@@ -37,7 +37,7 @@ Con Express puedes desarrollar una amplia variedad de soluciones, como:
 - 🔌 **Integraciones con bases de datos** como MongoDB, MySQL o PostgreSQL.
 - ⚡ **Aplicaciones en tiempo real** como chats o notificaciones en vivo.
 
-## 4. ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 **Es recomendable usar Express cuando:**
 
@@ -416,31 +416,31 @@ console.log(process.env.PORT);
 
 ## Comandos
 
-### 1. Instalar Express
+### Instalar Express
 
 ```bash copy
 npm install express
 ```
 
-### 2. Ejecutar servidor Node
+### Ejecutar servidor Node
 
 ```bash copy
 node index.js
 ```
 
-### 3. Ejecutar con nodemon (reinicio automático)
+### Ejecutar con nodemon (reinicio automático)
 
 ```bash copy
 npx nodemon index.js
 ```
 
-### 4. Agregar middleware JSON
+### Agregar middleware JSON
 
 ```javascript copy
 app.use(express.json());
 ```
 
-### 5. Definir rutas básicas
+### Definir rutas básicas
 
 ```javascript copy
 app.get("/ruta", (req, res) => res.send("GET"));
@@ -449,31 +449,31 @@ app.put("/ruta", (req, res) => res.send("PUT"));
 app.delete("/ruta", (req, res) => res.send("DELETE"));
 ```
 
-### 6. Obtener parámetros de ruta
+### Obtener parámetros de ruta
 
 ```javascript copy
 req.params.id;
 ```
 
-### 7. Obtener datos del body
+### Obtener datos del body
 
 ```javascript copy
 req.body;
 ```
 
-### 8. Enviar JSON como respuesta
+### Enviar JSON como respuesta
 
 ```javascript copy
 res.json({ mensaje: "Hola" });
 ```
 
-### 9. Enviar estado HTTP
+### Enviar estado HTTP
 
 ```javascript copy
 res.status(404).send("No encontrado");
 ```
 
-### 10. Registrar middleware personalizado
+### Registrar middleware personalizado
 
 ```javascript copy
 app.use((req, res, next) => {
@@ -481,19 +481,19 @@ app.use((req, res, next) => {
 });
 ```
 
-### 11. Importar módulos (ESM)
+### Importar módulos (ESM)
 
 ```javascript copy
 import express from "express";
 ```
 
-### 12. Importar módulos (CommonJS)
+### Importar módulos (CommonJS)
 
 ```javascript copy
 const express = require("express");
 ```
 
-### 13. Escuchar puerto del servidor
+### Escuchar puerto del servidor
 
 ```javascript copy
 app.listen(3000, () => console.log("Servidor corriendo"));

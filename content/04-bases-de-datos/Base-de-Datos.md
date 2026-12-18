@@ -10,7 +10,7 @@ Su objetivo principal es **centralizar datos** y permitir que múltiples usuario
 
 > Ejemplo: Una tienda en línea utiliza una base de datos para guardar información de usuarios, productos, pedidos y pagos.
 
-### 2. ¿Para qué se usa?
+### ¿Para qué se usa?
 
 Las bases de datos se usan para **gestionar información crítica** en diferentes entornos.
 Son especialmente útiles cuando se requiere:
@@ -30,7 +30,7 @@ Son especialmente útiles cuando se requiere:
 - Sistemas de seguimiento y analítica de datos.
 - Redes sociales y mensajería.
 
-### 3. ¿Qué puedo construir con Base de Datos?
+### ¿Qué puedo construir con Base de Datos?
 
 Con bases de datos se pueden construir aplicaciones que **gestionen información dinámica**.
 Algunos ejemplos prácticos:
@@ -48,7 +48,7 @@ Algunos ejemplos prácticos:
 - **Sistemas distribuidos:**\
   Aplicaciones que requieren sincronización entre múltiples servidores.
 
-### 4. ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 **Es recomendable usar una base de datos cuando:**
 
@@ -366,7 +366,7 @@ console.log(usuario);
 
 Lista de comandos clave resumidos con ejemplos cortos.
 
-### 1. Gestión de Bases de Datos
+### Gestión de Bases de Datos
 
 ```sql copy
 CREATE DATABASE mi_base;   -- Crear base de datos
@@ -375,7 +375,7 @@ USE mi_base;               -- Seleccionar base de datos
 DROP DATABASE mi_base;     -- Eliminar base de datos
 ```
 
-### 2. Tablas
+### Tablas
 
 ```sql copy
 CREATE TABLE productos (  -- Crear tabla
@@ -389,7 +389,7 @@ DESCRIBE productos;        -- Ver estructura de la tabla
 DROP TABLE productos;      -- Eliminar tabla
 ```
 
-### 3. CRUD Básico (Create, Read, Update, Delete)
+### CRUD Básico (Create, Read, Update, Delete)
 
 ```sql copy
 -- Crear
@@ -406,7 +406,7 @@ UPDATE productos SET precio = 45.00 WHERE id = 1;
 DELETE FROM productos WHERE id = 1;
 ```
 
-### 4. Relaciones y Claves
+### Relaciones y Claves
 
 ```sql copy
 ALTER TABLE pedidos
@@ -416,7 +416,7 @@ CREATE INDEX idx_precio ON productos(precio);            -- Crear índice
 DROP INDEX idx_precio ON productos;                      -- Eliminar índice
 ```
 
-### 5. Transacciones
+### Transacciones
 
 ```sql copy
 START TRANSACTION;
@@ -426,7 +426,7 @@ COMMIT;   -- Confirmar cambios
 ROLLBACK; -- Deshacer cambios
 ```
 
-### 6. Backup y Restauración
+### Backup y Restauración
 
 ```bash copy
 ## Exportar base de datos MySQL

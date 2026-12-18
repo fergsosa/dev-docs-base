@@ -16,7 +16,7 @@ Un JWT es un **formato de token seguro, compacto y auto-contenido**, que permite
 - **Está estandarizado y ampliamente adoptado**\
   a diferencia de soluciones personalizadas.
 
-## ¿Para qué se usa?
+### ¿Para qué se usa?
 
 Se usa principalmente para **autenticación y autorización**.
 
@@ -29,7 +29,7 @@ Se usa principalmente para **autenticación y autorización**.
 - **Microservicios:**\
   intercambio de credenciales confiables entre servicios distribuidos.
 
-## ¿Qué puedo construir con jsonwebtoken?
+### ¿Qué puedo construir con jsonwebtoken?
 
 Con JWT puedes construir:
 
@@ -44,7 +44,7 @@ Con JWT puedes construir:
 - **Sistemas sin estado (stateless)**\
   en servidores, lo que mejora la escalabilidad.
 
-## ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 Es conveniente usar JWT cuando:
 
@@ -231,7 +231,7 @@ app.use((req, res, next) => {
 
 ## Comandos
 
-### 1. Generar un token
+### Generar un token
 
 ```javascript copy
 jwt.sign(payload, secretOrPrivateKey, [options, callback]);
@@ -243,7 +243,7 @@ Ejemplo:
 const token = jwt.sign({ id: 10 }, "mi_secreto", { expiresIn: "2h" });
 ```
 
-### 2. Verificar un token
+### Verificar un token
 
 ```javascript copy
 jwt.verify(token, secretOrPublicKey, [options, callback]);
@@ -260,7 +260,7 @@ try {
 }
 ```
 
-### 3. Decodificar un token (sin validar firma)
+### Decodificar un token (sin validar firma)
 
 ```javascript copy
 jwt.decode(token, [options]);
@@ -273,7 +273,7 @@ const data = jwt.decode(token);
 console.log(data); // Solo payload, no verifica seguridad
 ```
 
-### 4. Opciones más comunes en `sign`
+### Opciones más comunes en `sign`
 
 - `expiresIn`: define el tiempo de vida (`"1h"`, `"7d"`, `60` segundos).
 - `audience`: define quién debe usar el token.

@@ -230,7 +230,7 @@ Integración de Git nativa con soporte visual y herramientas avanzadas.
 
 Esta sección resume los comandos más comunes de Git, agrupados por categorías, con ejemplos y explicaciones rápidas.
 
-### 1. Configuración inicial
+### Configuración inicial
 
 ```bash copy
 ## Configura Git antes de usarlo por primera vez:
@@ -244,14 +244,14 @@ git config --list
 git config --global core.editor "code --wait"
 ```
 
-### 2. Crear o clonar repositorios
+### Crear o clonar repositorios
 
 ```bash copy
 git init                          # Inicializar un repositorio nuevo.
 git clone <URL-del-repositorio>   # Clonar un repositorio existente.
 ```
 
-### 3. Estados y seguimiento de cambios
+### Estados y seguimiento de cambios
 
 ```bash copy
 git status                    # Ver el estado actual del repositorio.
@@ -259,7 +259,7 @@ git diff                      # Ver los cambios en archivos.
 git diff --staged             # Ver cambios en el staging area.
 ```
 
-### 4. Staging area y commits
+### Staging area y commits
 
 ```bash copy
 git add archivo.js                         # Agregar archivos al staging area.
@@ -268,7 +268,7 @@ git commit -m "feat: nueva funcionalidad"  # Confirmar cambios con un mensaje.
 git commit --amend                         # Modificar el último commit (sin crear uno nuevo.
 ```
 
-### 5. Ramas (branches)
+### Ramas (branches)
 
 ```bash copy
 git branch                      # Ver todas las ramas
@@ -282,7 +282,7 @@ git checkout nombre-rama        # Cambiar de rama
 git switch                      #
 ```
 
-### 6. Sincronización con repositorio remoto
+### Sincronización con repositorio remoto
 
 ```bash copy
 git remote -v                                # Ver repositorios remotos
@@ -294,7 +294,7 @@ git push --all origin                        # Subir todas las ramas locales
 
 ```
 
-### 7. Fusión e integración
+### Fusión e integración
 
 ```bash copy
 git merge nombre-rama        # Fusionar una rama en la actual
@@ -303,7 +303,7 @@ git add archivo_conflicto.js # Resolver conflictos después de merge/rebase
 git commit
 ```
 
-### 8. Stash (guardar cambios temporalmente)
+### Stash (guardar cambios temporalmente)
 
 ```bash copy
 git stash                       # Guardar cambios sin hacer commit
@@ -312,7 +312,7 @@ git stash pop                   # Recuperar y aplicar el último stash
 git stash apply stash@{0}       # Aplicar un stash específico (sin borrarlo)
 ```
 
-### 9. Logs e historial
+### Logs e historial
 
 ```bash copy
 git log                         # Ver historial de commits
@@ -321,7 +321,7 @@ git log --oneline --graph --all # Ver historial con gráfico
 git log -- archivo.js           # Ver cambios en un archivo específico
 ```
 
-### 10. Reset y revert
+### Reset y revert
 
 ```bash copy
 git checkout -- archivo.js        # Deshacer cambios en archivos sin stage
@@ -330,7 +330,7 @@ git revert <ID-del-commit>        # Revertir un commit seguro (repositorio compa
 git reset --hard <ID-del-commit>  # Reset para volver a un commit previo (destructivo)
 ```
 
-### 11. Limpiar archivos no rastreados
+### Limpiar archivos no rastreados
 
 ```bash copy
 git clean -f                         # Eliminar archivos no rastreados
@@ -339,7 +339,7 @@ git clean -fd                        # Eliminar también carpetas
 
 > ⚠️ **Precaución:** Estos archivos se eliminan permanentemente.
 
-### 12. Tags (etiquetas)
+### Tags (etiquetas)
 
 ```bash copy
 git tag v1.0.0                        # Crear un tag
@@ -348,7 +348,7 @@ git tag                               # Listar tags existentes
 git push origin --tags                # Subir tags al remoto
 ```
 
-### 13. Cherry-pick
+### Cherry-pick
 
 Aplicar un commit específico de otra rama:
 
@@ -356,7 +356,7 @@ Aplicar un commit específico de otra rama:
 git cherry-pick <ID-del-commit>
 ```
 
-### 14. Alias útiles
+### Alias útiles
 
 Simplificar comandos con alias globales:
 
@@ -376,7 +376,7 @@ git cm "mensaje"
 git lg
 ```
 
-### 15. Modifico commit
+### Modifico commit
 
 ```bash copy
  git commit --amend     # vuelvo al ultimo commit y lo puedo modificar el NOMBRE/DESCRIPCIÓN

@@ -18,7 +18,7 @@ Se basa en tres principios clave:
 
 A diferencia de otros sistemas de manejo de estado como **Context API** o librerías reactivas, Redux se centra en la **previsibilidad, trazabilidad y escalabilidad** del flujo de datos.
 
-## ¿Para qué se usa?
+### ¿Para qué se usa?
 
 **Redux se usa para:**
 
@@ -36,7 +36,7 @@ A diferencia de otros sistemas de manejo de estado como **Context API** o librer
 - Aplicaciones con muchos componentes que necesitan acceder al mismo estado.
 - Casos donde el estado cambia con frecuencia y debe ser **consistente y predecible**.
 
-## ¿Qué puedo construir con Redux?
+### ¿Qué puedo construir con Redux?
 
 Con Redux se pueden construir:
 
@@ -49,7 +49,7 @@ Con Redux se pueden construir:
 - **Sistemas en tiempo real**\
   como chats o paneles colaborativos, siempre que se combine con middlewares adecuados.
 
-## ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 Es recomendable usar Redux cuando:
 
@@ -290,14 +290,14 @@ const dispatch = useDispatch();
 
 ## Comandos
 
-### 1. Crear store
+### Crear store
 
 ```javascript copy
 import { configureStore } from "@reduxjs/toolkit";
 const store = configureStore({ reducer: rootReducer });
 ```
 
-### 2. Definir slice
+### Definir slice
 
 ```javascript copy
 import { createSlice } from "@reduxjs/toolkit";
@@ -312,25 +312,25 @@ const todoSlice = createSlice({
 });
 ```
 
-### 3. Obtener estado
+### Obtener estado
 
 ```javascript copy
 const todos = useSelector((state) => state.todos);
 ```
 
-### 4. Despachar acción
+### Despachar acción
 
 ```javascript copy
 dispatch(addTodo("Aprender Redux"));
 ```
 
-### 5. Suscribirse a cambios del store (JS puro)
+### Suscribirse a cambios del store (JS puro)
 
 ```javascript copy
 store.subscribe(() => console.log(store.getState()));
 ```
 
-### 6. Acciones asíncronas con Thunk
+### Acciones asíncronas con Thunk
 
 ```javascript copy
 export const fetchData = () => async (dispatch) => {
@@ -340,7 +340,7 @@ export const fetchData = () => async (dispatch) => {
 };
 ```
 
-### 7. Combinación de reducers
+### Combinación de reducers
 
 ```javascript copy
 import { combineReducers } from "@reduxjs/toolkit";
@@ -350,7 +350,7 @@ const rootReducer = combineReducers({
 });
 ```
 
-### 8. Acceder al estado global
+### Acceder al estado global
 
 ```javascript copy
 console.log(store.getState());

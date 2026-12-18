@@ -18,7 +18,7 @@ MongoDB es un **sistema de gestión de bases de datos NoSQL** que almacena la in
 - **Velocidad en datos no estructurados:**
   Ideal para datos que cambian con frecuencia o no tienen una estructura definida.
 
-## ¿Para qué se usa?
+### ¿Para qué se usa?
 
 MongoDB es ideal para proyectos que requieren **agilidad** y **flexibilidad en el modelado de datos**, como:
 
@@ -30,7 +30,7 @@ MongoDB es ideal para proyectos que requieren **agilidad** y **flexibilidad en e
 
 > Ejemplo: redes sociales, plataformas de e-commerce, aplicaciones de streaming o sistemas de IoT.
 
-## ¿Qué puedo construir con MongoDB?
+### ¿Qué puedo construir con MongoDB?
 
 Con MongoDB puedes crear desde **aplicaciones simples** hasta **sistemas empresariales complejos**.
 Algunos ejemplos incluyen:
@@ -46,7 +46,7 @@ Algunos ejemplos incluyen:
 - **Sistemas de recomendación:**
   Basados en datos de usuarios y patrones de uso.
 
-## ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 MongoDB sobresale en escenarios donde:
 
@@ -416,7 +416,7 @@ await coleccion.insertOne({ nombre: "Carlos", edad: 30 });
 
 Comandos básicos para trabajar desde **mongosh** o la terminal.
 
-### 1. Conectarse a MongoDB
+### Conectarse a MongoDB
 
 ```bash copy
 mongosh
@@ -428,25 +428,25 @@ mongosh
 mongosh "mongodb://localhost:27017"
 ```
 
-### 2. Mostrar bases de datos
+### Mostrar bases de datos
 
 ```bash copy
 show dbs
 ```
 
-### 3. Crear o usar una base de datos
+### Crear o usar una base de datos
 
 ```bash copy
 use mi_base
 ```
 
-### 4. Mostrar colecciones
+### Mostrar colecciones
 
 ```bash copy
 show collections
 ```
 
-### 5. Insertar documentos
+### Insertar documentos
 
 ```js copy
 db.usuarios.insertOne({ nombre: "Ana", edad: 25 });
@@ -456,7 +456,7 @@ db.usuarios.insertMany([
 ]);
 ```
 
-### 6. Consultar documentos
+### Consultar documentos
 
 ```js copy
 db.usuarios.find(); // Todos
@@ -464,7 +464,7 @@ db.usuarios.find({ edad: { $gt: 25 } }); // Condición
 db.usuarios.findOne({ nombre: "Ana" }); // Solo uno
 ```
 
-### 7. Actualizar documentos
+### Actualizar documentos
 
 ```js copy
 db.usuarios.updateOne({ nombre: "Ana" }, { $set: { edad: 26 } });
@@ -472,26 +472,26 @@ db.usuarios.updateOne({ nombre: "Ana" }, { $set: { edad: 26 } });
 db.usuarios.updateMany({ edad: { $lt: 18 } }, { $set: { estado: "menor" } });
 ```
 
-### 8. Eliminar documentos
+### Eliminar documentos
 
 ```js copy
 db.usuarios.deleteOne({ nombre: "Ana" });
 db.usuarios.deleteMany({ edad: { $lt: 18 } });
 ```
 
-### 9. Crear índice
+### Crear índice
 
 ```js copy
 db.usuarios.createIndex({ email: 1 });
 ```
 
-### 10. Contar documentos
+### Contar documentos
 
 ```js copy
 db.usuarios.countDocuments();
 ```
 
-### 11. Agregaciones básicas
+### Agregaciones básicas
 
 Contar usuarios por país:
 
@@ -499,7 +499,7 @@ Contar usuarios por país:
 db.usuarios.aggregate([{ $group: { _id: "$pais", total: { $sum: 1 } } }]);
 ```
 
-### 12. Exportar e importar datos
+### Exportar e importar datos
 
 Exportar colección:
 
@@ -515,61 +515,61 @@ mongoimport --db mi_base --collection usuarios --file usuarios.json
 
 📌 Resumen rápido de comandos:
 
-### 13. Ver bases de datos
+### Ver bases de datos
 
 ```javascript copy
 show dbs
 ```
 
-### 14. Usar base de datos
+### Usar base de datos
 
 ```javascript copy
 use mi_base
 ```
 
-### 15. Ver colecciones
+### Ver colecciones
 
 ```javascript copy
 show collections
 ```
 
-### 16. Insertar
+### Insertar
 
 ```javascript copy
 db.usuarios.insertOne({nombre: "Ana"})
 ```
 
-### 17. Consultar
+### Consultar
 
 ```javascript copy
 db.usuarios.find({edad: {$gt: 25}})
 ```
 
-### 18. Actualizar
+### Actualizar
 
 ```javascript copy
 db.usuarios.updateOne({...}, {$set: {...}})
 ```
 
-### 19. Eliminar
+### Eliminar
 
 ```javascript copy
 db.usuarios.deleteOne({...})
 ```
 
-### 20. Crear índice
+### Crear índice
 
 ```javascript copy
 db.usuarios.createIndex({email: 1})
 ```
 
-### 21. Contar documentos
+### Contar documentos
 
 ```javascript copy
 db.usuarios.countDocuments()
 ```
 
-### 22. Agregar datos
+### Agregar datos
 
 ```javascript copy
 db.usuarios.aggregate([...])

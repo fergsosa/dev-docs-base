@@ -14,7 +14,7 @@ A diferencia de otros entornos de desarrollo tradicionales, CI-DC fomenta:
 - **Entorno unificado:**\
   integra documentación, pruebas y ejecución en un mismo espacio.
 
-### 1. ¿Para qué se usa?
+### ¿Para qué se usa?
 
 CI-DC se aplica mejor en:
 
@@ -27,7 +27,7 @@ CI-DC se aplica mejor en:
 - **Proyectos experimentales o de investigación:**\
   cuando la flexibilidad y la iteración rápida son prioritarias.
 
-### 2. ¿Qué puedo construir con CI-DC?
+### ¿Qué puedo construir con CI-DC?
 
 Con CI-DC puedes crear:
 
@@ -36,7 +36,7 @@ Con CI-DC puedes crear:
 - **Documentación viva** que incluye código ejecutable.
 - **Sistemas educativos**, como laboratorios virtuales para enseñar programación.
 
-### 3. ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 CI-DC es más conveniente cuando:
 
@@ -158,7 +158,7 @@ for n in numeros:
 
 ## Comandos
 
-### 1. Impresión de salida
+### Impresión de salida
 
 ```javascript copy
 console.log("Texto");
@@ -168,7 +168,7 @@ console.log("Texto");
 print("Texto")
 ```
 
-### 2. Declaración de variables
+### Declaración de variables
 
 ```javascript copy
 let x = 10; // Variable mutable
@@ -179,7 +179,7 @@ const y = 20; // Constante
 x = 10  # Python no distingue entre let/const
 ```
 
-### 3. Estructuras de control
+### Estructuras de control
 
 ```javascript copy
 if (x > 5) {
@@ -192,7 +192,7 @@ if x > 5:
     print("Mayor que 5")
 ```
 
-### 4. Bucles básicos
+### Bucles básicos
 
 ```javascript copy
 for (let i = 0; i < 5; i++) {
@@ -205,7 +205,7 @@ for i in range(5):
     print(i)
 ```
 
-### 5. Funciones rápidas
+### Funciones rápidas
 
 ```javascript copy
 const cuadrado = (n) => n * n;

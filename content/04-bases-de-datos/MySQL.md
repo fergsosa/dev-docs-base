@@ -19,7 +19,7 @@ Se destaca por su **velocidad, estabilidad y facilidad de uso**, lo que lo convi
   - MySQL está orientado a **aplicaciones web y multiusuario**.
   - SQLite es más simple y usado en **apps locales o móviles**.
 
-## ¿Para qué se usa?
+### ¿Para qué se usa?
 
 MySQL se utiliza principalmente para **almacenar, organizar y gestionar datos estructurados**.
 Es especialmente útil en proyectos donde la **integridad de datos y las relaciones entre ellos son fundamentales**.
@@ -31,7 +31,7 @@ Es especialmente útil en proyectos donde la **integridad de datos y las relacio
 - Sistemas con **alta concurrencia de usuarios**.
 - Proyectos con **integridad referencial** (relaciones claras entre entidades).
 
-## ¿Qué puedo construir con MySQL?
+### ¿Qué puedo construir con MySQL?
 
 **Con MySQL puedes desarrollar una amplia variedad de soluciones, tales como:**
 
@@ -48,7 +48,7 @@ Es especialmente útil en proyectos donde la **integridad de datos y las relacio
 
 > 💡 _MySQL es la base de datos detrás de plataformas como WordPress, Shopify y Facebook (en sus inicios)._
 
-## 4. ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 **MySQL es más conveniente cuando:**
 
@@ -398,7 +398,7 @@ mysql -u root -p tienda < backup.sql        # Restaurar respaldo
 
 Resumen de comandos clave con ejemplos **cortos y directos**.
 
-### 1. Crear base de datos
+### Crear base de datos
 
 ```sql copy
 CREATE DATABASE tienda;
@@ -406,7 +406,7 @@ CREATE DATABASE tienda;
 
 > Crea una nueva base de datos.
 
-### 2. Usar base de datos
+### Usar base de datos
 
 ```sql copy
 USE tienda;
@@ -414,7 +414,7 @@ USE tienda;
 
 > Selecciona la base activa.
 
-### 3. Crear tabla
+### Crear tabla
 
 ```sql copy
 CREATE TABLE productos (...);
@@ -422,7 +422,7 @@ CREATE TABLE productos (...);
 
 > Define una nueva tabla.
 
-### 4. Insertar datos
+### Insertar datos
 
 ```sql copy
 INSERT INTO productos VALUES (...);
@@ -430,7 +430,7 @@ INSERT INTO productos VALUES (...);
 
 > Agrega un nuevo registro.
 
-### 5. Consultar datos
+### Consultar datos
 
 ```sql copy
 SELECT * FROM productos;
@@ -438,7 +438,7 @@ SELECT * FROM productos;
 
 > Lee datos de una tabla.
 
-### 6. Filtrar datos
+### Filtrar datos
 
 ```sql copy
 SELECT * FROM productos WHERE stock > 0;
@@ -446,7 +446,7 @@ SELECT * FROM productos WHERE stock > 0;
 
 > Filtra resultados con condición.
 
-### 7. Actualizar datos
+### Actualizar datos
 
 ```sql copy
 UPDATE productos SET stock = 20 WHERE id=1;
@@ -454,7 +454,7 @@ UPDATE productos SET stock = 20 WHERE id=1;
 
 > Modifica registros existentes.
 
-### 8. Eliminar datos
+### Eliminar datos
 
 ```sql copy
 DELETE FROM productos WHERE id=1;
@@ -462,7 +462,7 @@ DELETE FROM productos WHERE id=1;
 
 > Borra registros de la tabla.
 
-### 9. Crear índice
+### Crear índice
 
 ```sql copy
 CREATE INDEX idx_nombre ON productos(nombre);
@@ -470,7 +470,7 @@ CREATE INDEX idx_nombre ON productos(nombre);
 
 > Mejora la búsqueda en una columna.
 
-### 10. Agregar FK
+### Agregar FK
 
 ```sql copy
 FOREIGN KEY (usuario_id) REFERENCES usuarios(id);
@@ -478,7 +478,7 @@ FOREIGN KEY (usuario_id) REFERENCES usuarios(id);
 
 > Crea relación entre tablas.
 
-### 11. Join
+### Join
 
 ```sql copy
 SELECT ... FROM A INNER JOIN B ON ...;
@@ -486,7 +486,7 @@ SELECT ... FROM A INNER JOIN B ON ...;
 
 > Une datos de varias tablas.
 
-### 12. Eliminar tabla
+### Eliminar tabla
 
 ```sql copy
 DROP TABLE productos;
@@ -494,7 +494,7 @@ DROP TABLE productos;
 
 > Borra una tabla completa.
 
-### 13. Eliminar base de datos
+### Eliminar base de datos
 
 ```sql copy
 DROP DATABASE tienda;
@@ -503,7 +503,7 @@ DROP DATABASE tienda;
 > Borra la base de datos.
 
 
-### 1. 🚀 Mini Cheat Sheet Visual
+### 🚀 Mini Cheat Sheet Visual
 
 ```sql copy
 -- Base de datos

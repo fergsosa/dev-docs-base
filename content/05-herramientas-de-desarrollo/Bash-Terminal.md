@@ -15,7 +15,7 @@
 
 > En resumen, Bash no es solo un lugar para escribir comandos, sino también un **lenguaje de scripting**.
 
-### 2. ¿Para qué se usa?
+### ¿Para qué se usa?
 
 Bash se utiliza para **administrar, automatizar y ejecutar procesos en el sistema operativo**.
 
@@ -32,7 +32,7 @@ Bash se utiliza para **administrar, automatizar y ejecutar procesos en el sistem
 - **Educación y aprendizaje:**\
   entender cómo funcionan los sistemas operativos a bajo nivel.
 
-### 3. ¿Qué puedo construir con Terminal Bash?
+### ¿Qué puedo construir con Terminal Bash?
 
 Con Bash puedes **crear herramientas y automatizaciones** para mejorar la productividad.
 
@@ -44,7 +44,7 @@ Con Bash puedes **crear herramientas y automatizaciones** para mejorar la produc
 - Flujos de **despliegue continuo (CI/CD)** para proyectos.
 - Utilidades personalizadas para **trabajar con proyectos en Git**, Docker, Node.js, etc.
 
-### 4. ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 **Usa Bash cuando:**
 
@@ -273,91 +273,91 @@ bash script.sh
 
 ## Comandos
 
-### 1. cd
+### cd
 
 ```bash copy
 cd /home/user/proyecto  # Cambiar de directorio
 ```
 
-### 2. pwd
+### pwd
 
 ```bash copy
 pwd  # Mostrar ruta actual
 ```
 
-### 3. ls
+### ls
 
 ```bash copy
 ls -la  # Listar archivos
 ```
 
-### 4. mkdir
+### mkdir
 
 ```bash copy
 mkdir nueva_carpeta  # Crear directorio
 ```
 
-### 5. rm
+### rm
 
 ```bash copy
 rm archivo.txt  # Eliminar archivos
 ```
 
-### 6. cp
+### cp
 
 ```bash copy
 cp origen.txt destino.txt  # Copiar archivos
 ```
 
-### 7. mv
+### mv
 
 ```bash copy
 mv viejo.txt nuevo.txt  # Mover o renombrar
 ```
 
-### 8. touch
+### touch
 
 ```bash copy
 touch archivo.txt  # Crear archivo vacío
 ```
 
-### 9. cat
+### cat
 
 ```bash copy
 cat archivo.txt  # Mostrar contenido
 ```
 
-### 10. echo
+### echo
 
 ```bash copy
 echo "Hola mundo"  # Mostrar texto
 ```
 
-### 11. grep
+### grep
 
 ```bash copy
 grep "error" archivo.log  # Buscar texto
 ```
 
-### 12. chmod
+### chmod
 
 ```bash copy
 chmod +x script.sh  # Cambiar permisos
 ```
 
-### 13. chown
+### chown
 
 ```bash copy
 chown user:grupo archivo.txt  # Cambiar propietario
 ```
 
-### 14. history
+### history
 
 ```bash copy
 history  # Ver historial
 ```
 
-### 15. alias
+### alias
 
 ```bash copy
 alias ll='ls -la'  # Crear atajos

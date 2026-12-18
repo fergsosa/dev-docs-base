@@ -12,7 +12,7 @@ A diferencia de otros middlewares como `body-parser`, que solo parsean datos JSO
 
 > Funciona en conjunto con **Express.js**, integrándose fácilmente en rutas de API.
 
-## ¿Para qué se usa?
+### ¿Para qué se usa?
 
 Se usa principalmente para **subida de archivos** al servidor: imágenes, documentos, videos, etc.
 
@@ -28,7 +28,7 @@ Se usa principalmente para **subida de archivos** al servidor: imágenes, docume
 - **Nombre de archivo** y **estructura de carpetas**.
 - **Filtros de tipo de archivo** y tamaño máximo.
 
-## ¿Qué puedo construir con Multer?
+### ¿Qué puedo construir con Multer?
 
 - **Sistemas de gestión de archivos**:\
   subir, renombrar, validar y almacenar archivos.
@@ -39,7 +39,7 @@ Se usa principalmente para **subida de archivos** al servidor: imágenes, docume
 - **Integraciones con servicios en la nube**\
   para almacenamiento de archivos.
 
-## ¿Cuándo es más conveniente usarlo?
+### ¿Cuándo es más conveniente usarlo?
 
 **Úsalo cuando:**
 
@@ -226,31 +226,31 @@ const uploadCustom = multer({ storage });
 
 ## Comandos
 
-### 1. Configuración básica (destino directo en carpeta)
+### Configuración básica (destino directo en carpeta)
 
 ```javascript copy
 const upload = multer({ dest: "uploads/" });
 ```
 
-### 2. Subida de un solo archivo
+### Subida de un solo archivo
 
 ```javascript copy
 upload.single("campoDelArchivo");
 ```
 
-### 3. Subida de varios archivos (mismo campo)
+### Subida de varios archivos (mismo campo)
 
 ```javascript copy
 upload.array("campo", maxCantidad);
 ```
 
-### 4. Subida de varios campos diferentes
+### Subida de varios campos diferentes
 
 ```javascript copy
 upload.fields([{ name: "campo1" }, { name: "campo2" }]);
 ```
 
-### 5. Almacenamiento en disco con configuración personalizada
+### Almacenamiento en disco con configuración personalizada
 
 ```javascript copy
 const storage = multer.diskStorage({
@@ -260,7 +260,7 @@ const storage = multer.diskStorage({
 const upload = multer({ storage });
 ```
 
-### 6. Validación de tipo de archivo (ejemplo: solo imágenes)
+### Validación de tipo de archivo (ejemplo: solo imágenes)
 
 ```javascript copy
 const upload = multer({
@@ -272,7 +272,7 @@ const upload = multer({
 });
 ```
 
-### 7. Límite de tamaño máximo (ejemplo: 2MB)
+### Límite de tamaño máximo (ejemplo: 2MB)
 
 ```javascript copy
 const upload = multer({
