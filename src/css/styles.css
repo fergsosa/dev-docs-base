@@ -72,8 +72,6 @@ body {
     height: var(--control-height);
     padding: 0;
     place-items: center;
-    /* border: 1px solid var(--color-border); */
-    /* border-radius: var(--radius-m); */
     border: none;
     background-color: transparent;
     color: var(--color-text-muted);
@@ -447,6 +445,7 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
     flex: none;
     width: 1.1em;
     height: 1.1em;
+    margin-top: 2px;
     background-color: currentColor;
     mask: center / contain no-repeat;
   }
@@ -637,9 +636,9 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
 
 .page-content {
   display: grid;
-  /* gap: var(--space-m); */
   gap: 0.8em;
   min-width: 0;
+  margin-bottom: 10rem;
   font-size: var(--font-17);
   overflow-wrap: break-word;
 
@@ -649,14 +648,12 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
   }
 
   h2 {
-    /* margin-top: var(--space-l); */
     margin-top: 0.8em;
     font-size: var(--font-24);
     scroll-margin-top: calc(var(--header-height) + var(--space-m));
   }
 
   h3 {
-    /* margin-top: var(--space-s); */
     margin-top: 0.3em;
     font-size: var(--font-18);
     scroll-margin-top: calc(var(--header-height) + var(--space-m));
@@ -671,7 +668,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
   ul,
   ol {
     display: grid;
-    /* gap: var(--space-xs); */
     padding-left: var(--space-l);
     list-style: disc;
   }
@@ -693,7 +689,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
   }
   code {
     font-family: var(--font-mono);
-    /* font-weight: 600; */
     letter-spacing: -0.5px;
   }
 
@@ -716,8 +711,7 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
       display: flex;
       align-items: center;
       gap: var(--space-s);
-      /* padding: 0.25rem 0.5rem 0.25rem var(--space-m); */
-      padding: 0 0.5rem 0 1.1rem;
+      padding-left: 1.1rem;
       border-bottom: 1px solid var(--color-border);
       color: var(--color-text-muted);
       font-size: var(--font-13);
@@ -730,14 +724,17 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
     .code-block-copy {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: var(--space-xs);
       margin-left: auto;
-      padding: 0.125rem var(--space-s);
+      padding: 0;
+      margin-top: 2px;
       border: 1px solid transparent;
       border-radius: var(--radius-s);
       background-color: transparent;
       color: inherit;
       font-size: var(--font-13);
+      font-weight: 500;
       cursor: pointer;
       transition:
         color var(--transition-s),
@@ -748,6 +745,11 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
         height: 0.875rem;
         background-color: currentColor;
         mask: url("../img/icon/clipboard-copy.svg") center / contain no-repeat;
+      }
+
+      .code-block-label {
+        min-width: 8ch; /* «Copiado» cabe sin mover el icono */
+        text-align: start;
       }
 
       &:hover {
@@ -772,7 +774,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
   }
 
   img {
-    /* border-radius: 1.5rem; */
     border-radius: var(--radius-l);
   }
 
@@ -805,7 +806,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
 
 .page-toc-list {
   display: grid;
-  /* gap: var(--space-xs); */
 
   li {
     position: relative;
@@ -813,7 +813,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
 
   a {
     display: block;
-    /* padding-block: var(--space-xs); */
     padding-block: 4px;
     color: var(--color-text-muted);
     font-size: var(--font-13);
@@ -867,7 +866,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
     padding: 10px;
     text-align: left;
     font-weight: 600;
-    /* color: var(--color-primary); */
     background-color: transparent;
     border-bottom: 1px solid var(--color-text);
   }
@@ -908,7 +906,6 @@ html[data-theme="dark"] .site-theme-toggle .site-theme-icon {
 .site-footer {
   border-top: 1px solid var(--color-border);
   background-color: var(--color-surface);
-  /* background-color: var(--color-primary); */
 
   .site-footer-inner {
     max-width: var(--max-width);
