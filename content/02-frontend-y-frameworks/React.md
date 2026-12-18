@@ -112,63 +112,63 @@ src/
 
 Antes de trabajar con React, es fundamental comprender algunos conceptos que forman la base de su funcionamiento y del desarrollo moderno en JavaScript.
 
-### JavaScript ES6
+### JavaScript ES6:
 
 Nuevas características como `let`, `const`, funciones flecha, `destructuring` y `spread/rest operators`.
 
-### HTML5 y CSS3
+### HTML5 y CSS3:
 
 Estructura y estilos básicos para la interfaz de usuario.
 
-### JSX
+### JSX:
 
 Sintaxis similar a HTML usada dentro de React para definir componentes.
 
-### DOM y Virtual DOM
+### DOM y Virtual DOM:
 
 El DOM representa la estructura HTML, mientras que el Virtual DOM optimiza actualizaciones en React.
 
-### Componentes
+### Componentes:
 
 Bloques reutilizables que representan partes de la interfaz.
 
-### Props
+### Props:
 
 Datos que se pasan a los componentes como parámetros.
 
-### State
+### State:
 
 Estado interno de un componente que puede cambiar con el tiempo.
 
-### Hooks
+### Hooks:
 
 Funciones especiales (`useState`, `useEffect`, etc.) para manejar estado y ciclos de vida.
 
-### Context API
+### Context API:
 
 Mecanismo para compartir datos entre componentes sin "prop drilling".
 
-### Single Page Application (SPA
+### Single Page Application (SPA:
 
 Aplicaciones que cargan una sola página y actualizan dinámicamente la UI sin recargar.
 
-### Node.js
+### Node.js:
 
 Entorno de ejecución necesario para correr React y gestionar dependencias.
 
-### npm/yarn/pnpm
+### npm/yarn/pnpm:
 
 Gestores de paquetes para instalar librerías y dependencias.
 
-### Babel
+### Babel:
 
 Compilador que transforma JSX y código moderno a una versión compatible con navegadores.
 
-### Webpack / Vite
+### Webpack / Vite:
 
 Empaquetadores y servidores de desarrollo para optimizar el proyecto.
 
-### REST API / GraphQL
+### REST API / GraphQL:
 
 Métodos para consumir datos externos dentro de una aplicación React.
 
@@ -178,52 +178,52 @@ Métodos para consumir datos externos dentro de una aplicación React.
 
 React por sí solo no incluye todo lo necesario para un proyecto completo. Estas herramientas complementan su desarrollo y ayudan a cubrir necesidades como estado global, enrutamiento, pruebas y optimización.
 
-### Entorno y gestor de paquetes
+### Entorno y gestor de paquetes:
 
 - **Herramientas:** Node.js + npm/yarn/pnpm
 - **Uso Principal:** Ejecutar React y manejar dependencias. |
 
-### Empaquetador / Dev Server
+### Empaquetador / Dev Server:
 
 - **Herramientas:** Vite / Webpack / Parcel
 - **Uso Principal:** Optimizar y servir la aplicación durante el desarrollo y producción. |
 
-### Enrutamiento
+### Enrutamiento:
 
 - **Herramientas:** React Router
 - **Uso Principal:** Navegación y rutas dentro de la aplicación. |
 
-### Estado global
+### Estado global:
 
 - **Herramientas:** Redux / Zustand / Recoil / Jotai
 - **Uso Principal:** Manejar estados compartidos entre múltiples componentes. |
 
-### Estilos
+### Estilos:
 
 - **Herramientas:** Tailwind CSS / Styled Components / Sass
 - **Uso Principal:** Estilizar la aplicación de manera escalable. |
 
-### Testing
+### Testing:
 
 - **Herramientas:** Jest / React Testing Library
 - **Uso Principal:** Probar componentes y lógica de la aplicación. |
 
-### Consumo de APIs
+### Consumo de APIs:
 
 - **Herramientas:** Axios / Fetch API
 - **Uso Principal:** Conectar con servicios externos (REST o GraphQL). |
 
-### Despliegue
+### Despliegue:
 
 - **Herramientas:** Vercel / Netlify / Render / GitHub Pages
 - **Uso Principal:** Subir la aplicación a producción de forma rápida y sencilla. |
 
-### Herramientas de desarrollo
+### Herramientas de desarrollo:
 
 - **Herramientas:** React DevTools
 - **Uso Principal:** Depurar componentes y estado desde el navegador. |
 
-### Documentación
+### Documentación:
 
 - **Herramientas:** Storybook / Docz
 - **Uso Principal:** Crear y mantener documentación visual de componentes.
@@ -297,7 +297,7 @@ export default App;
 
 Estos fragmentos son patrones comunes que usarás frecuentemente en React.
 
-### 1. Componente funcional básico
+### Componente funcional básico
 
 ```jsx copy
 function Saludo() {
@@ -307,7 +307,7 @@ function Saludo() {
 export default Saludo;
 ```
 
-### 2. Componente con Props
+### Componente con Props
 
 ```jsx copy
 function Saludo({ nombre }) {
@@ -320,7 +320,7 @@ export default Saludo;
 <Saludo nombre="Fernando" />;
 ```
 
-### 3. Hook `useState` - Manejo de estado
+### Hook `useState` - Manejo de estado
 
 ```jsx copy
 import { useState } from "react";
@@ -337,7 +337,7 @@ function Contador() {
 }
 ```
 
-### 4. Hook `useEffect` - Ciclo de vida
+### Hook `useEffect` - Ciclo de vida
 
 ```jsx copy
 import { useEffect } from "react";
@@ -351,7 +351,7 @@ function App() {
 }
 ```
 
-### 5. Evento en JSX
+### Evento en JSX
 
 ```jsx copy
 function Boton() {
@@ -361,7 +361,7 @@ function Boton() {
 }
 ```
 
-### 6. Listado con `.map()`
+### Listado con `.map()`
 
 ```jsx copy
 const frutas = ["🍎", "🍌", "🍊"];
@@ -377,7 +377,7 @@ function ListaFrutas() {
 }
 ```
 
-### 7. Renderizado condicional
+### Renderizado condicional
 
 ```jsx copy
 function Mensaje({ logueado }) {
@@ -391,7 +391,7 @@ function Mensaje({ logueado }) {
 }
 ```
 
-### 8. Uso básico de Context API
+### Uso básico de Context API
 
 ```jsx copy
 import { createContext, useContext } from "react";
@@ -412,7 +412,7 @@ function App() {
 }
 ```
 
-### 9. Fetch de datos con `useEffect`
+### Fetch de datos con `useEffect`
 
 ```jsx copy
 import { useState, useEffect } from "react";
@@ -436,7 +436,7 @@ function Usuarios() {
 }
 ```
 
-### 10. React Router básico
+### React Router básico
 
 ```jsx copy
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
@@ -458,7 +458,7 @@ function App() {
 
 ## Comandos
 
-### Referencia rápida de comandos
+### 1. Referencia rápida de comandos
 
 ```bash copy
 ## Crear proyecto con Vite
@@ -552,7 +552,7 @@ git push -u origin main
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. Diferencia entre un componente de clase y un componente funcional**
 
@@ -651,7 +651,7 @@ function Contador() {
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. Ciclo de vida de un componente**
 
@@ -746,7 +746,7 @@ const [state, dispatch] = useReducer(reducer, { count: 0 });
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. Key en listas y su importancia**
 

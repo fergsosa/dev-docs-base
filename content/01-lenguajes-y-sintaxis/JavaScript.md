@@ -119,7 +119,7 @@ JavaScript es la mejor elección en los siguientes escenarios:
 
 Antes de aprender JavaScript o mientras lo estudias, es importante entender estos conceptos fundamentales:
 
-### 1. Fundamentos de programación
+### Fundamentos de programación:
 
 - **Algoritmos y lógica:**\
    La base para resolver problemas.
@@ -138,7 +138,7 @@ Antes de aprender JavaScript o mientras lo estudias, es importante entender esto
   - _Orientado a objetos_: Uso de clases y objetos.
   - _Funcional_: Uso de funciones puras y composición.
 
-### 2. Web y entorno de ejecución
+### Web y entorno de ejecución:
 
 - **HTML:**\
   Estructura base de las páginas web.
@@ -151,7 +151,7 @@ Antes de aprender JavaScript o mientras lo estudias, es importante entender esto
 - **Eventos:**\
   Manejo de interacciones del usuario (`click`, `input`, `submit`).
 
-### 3. Programación asíncrona
+### Programación asíncrona:
 
 JavaScript es **_single-threaded_** pero puede manejar tareas asíncronas.
 
@@ -164,7 +164,7 @@ JavaScript es **_single-threaded_** pero puede manejar tareas asíncronas.
 - **Event Loop:**\
   Mecanismo que gestiona la ejecución de código y tareas pendientes.
 
-### 4. JSON y APIs
+### JSON y APIs:
 
 - **JSON (JavaScript Object Notation):**\
   Formato ligero para intercambio de datos.
@@ -175,7 +175,7 @@ JavaScript es **_single-threaded_** pero puede manejar tareas asíncronas.
 - **Fetch API:**\
   Hacer peticiones HTTP con `fetch()`.
 
-### 5. Ecosistema JavaScript
+### Ecosistema JavaScript:
 
 - **Node.js:**\
   Ejecutar JavaScript fuera del navegador, principalmente para el backend.
@@ -186,7 +186,7 @@ JavaScript es **_single-threaded_** pero puede manejar tareas asíncronas.
   - **Backend:** Express, NestJS, Fastify.
   - **Testing:** Jest, Mocha, Cypress.
 
-### 6. Principios de desarrollo
+### Principios de desarrollo:
 
 - **DRY (_Don't Repeat Yourself_):**\
   Evitar duplicación de código.
@@ -201,7 +201,7 @@ JavaScript es **_single-threaded_** pero puede manejar tareas asíncronas.
 
 Estas herramientas te ayudarán a **desarrollar, depurar y optimizar** proyectos en JavaScript de manera profesional.
 
-### 1. Editores y entornos de desarrollo
+### Editores y entornos de desarrollo:
 
 - **Visual Studio Code (VSCode):**\
   Editor moderno, liviano y altamente configurable.
@@ -213,14 +213,14 @@ Estas herramientas te ayudarán a **desarrollar, depurar y optimizar** proyectos
   - **GitLens:** Mejor gestión de versiones.
   - **Debugger for Chrome:** Depuración integrada.
 
-### 2. Control de versiones
+### Control de versiones:
 
 - **Git:**\
   Sistema de control de versiones.
 - **GitHub / GitLab / Bitbucket:**\
   Plataformas para alojar proyectos y colaborar en equipo.
 
-### 3. Terminal y línea de comandos
+### Terminal y línea de comandos:
 
 - **Node.js CLI:**\
   Ejecutar scripts y proyectos.
@@ -231,7 +231,7 @@ Estas herramientas te ayudarán a **desarrollar, depurar y optimizar** proyectos
   - `npm init -y` → Inicializar un proyecto.
   - `npm install paquete` → Instalar dependencias.
 
-### 4. Depuración y pruebas
+### Depuración y pruebas:
 
 **Herramientas del navegador:**
 
@@ -248,7 +248,7 @@ Estas herramientas te ayudarán a **desarrollar, depurar y optimizar** proyectos
 - **Mocha + Chai:**\
   Pruebas flexibles y personalizadas.
 
-### 5. Automatización y bundlers
+### Automatización y bundlers:
 
 - **Bundlers:**\
   Empaquetar y optimizar el código.
@@ -258,7 +258,7 @@ Estas herramientas te ayudarán a **desarrollar, depurar y optimizar** proyectos
 - **Automatización de tareas:**\
   Gulp, npm scripts.
 
-### 6. Entorno backend
+### Entorno backend:
 
 - **Express:**\
   Framework minimalista para servidores.
@@ -273,14 +273,14 @@ Estas herramientas te ayudarán a **desarrollar, depurar y optimizar** proyectos
 
 Fragmentos de código reutilizables que facilitan tareas comunes.
 
-### 1. Declaración de variables
+### Declaración de variables
 
 ```js copy
 const PI = 3.1416; // Constante (no cambia)
 let nombre = "Juan"; // Variable que puede cambiar
 ```
 
-### 2. Funciones
+### Funciones
 
 ```js copy
 // Función tradicional
@@ -292,7 +292,7 @@ function saludar(nombre) {
 const despedir = (nombre) => `Adiós, ${nombre}`;
 ```
 
-### 3. Condicional simple
+### Condicional simple
 
 ```js copy
 const edad = 18;
@@ -304,14 +304,14 @@ if (edad >= 18) {
 }
 ```
 
-### 4. Operador ternario
+### Operador ternario
 
 ```js copy
 const mensaje = edad >= 18 ? "Mayor de edad" : "Menor de edad";
 console.log(mensaje);
 ```
 
-### 5. Bucles
+### Bucles
 
 ```js copy
 // For
@@ -332,7 +332,7 @@ for (const fruta of frutas) {
 }
 ```
 
-### 6. Objetos y Arrays
+### Objetos y Arrays
 
 ```js copy
 const persona = {
@@ -345,7 +345,7 @@ console.log(persona.nombre); // Acceder a propiedad
 console.log(colores[0]); // Acceder a elemento
 ```
 
-### 7. Desestructuración
+### Desestructuración
 
 ```js copy
 // Objetos
@@ -357,7 +357,7 @@ const [primero, segundo] = colores;
 console.log(primero, segundo);
 ```
 
-### 8. Fetch API (peticiones HTTP)
+### Fetch API (peticiones HTTP)
 
 ```js copy
 fetch("https://api.example.com/data")
@@ -366,7 +366,7 @@ fetch("https://api.example.com/data")
   .catch((err) => console.error("Error:", err));
 ```
 
-### 9. Async / Await
+### Async / Await
 
 ```js copy
 async function obtenerDatos() {
@@ -380,7 +380,7 @@ async function obtenerDatos() {
 }
 ```
 
-### 10. Exportar e importar módulos
+### Exportar e importar módulos
 
 ```js copy
 // archivo.js
@@ -395,14 +395,14 @@ console.log(saludar("Carlos"));
 
 Sintaxis y comandos básicos **cortos y directos** para uso diario.
 
-### Variables y constantes
+### 1. Variables y constantes
 
 ```js copy
 let edad = 25; // Variable modificable
 const PI = 3.14; // Constante
 ```
 
-### Tipos de datos
+### 2. Tipos de datos
 
 ```js copy
 let nombre = "Pedro"; // String
@@ -414,7 +414,7 @@ let nada = null; // Null
 let indefinido; // Undefined
 ```
 
-### Operadores básicos
+### 3. Operadores básicos
 
 ```js copy
 // Aritméticos
@@ -434,7 +434,7 @@ console.log(true || false); // true
 console.log(!true); // false
 ```
 
-### Funciones y callbacks
+### 4. Funciones y callbacks
 
 ```js copy
 // Función simple
@@ -451,7 +451,7 @@ const restar = function (a, b) {
 const multiplicar = (a, b) => a * b;
 ```
 
-### Array Methods comunes
+### 5. Array Methods comunes
 
 ```js copy
 const numeros = [1, 2, 3, 4, 5];
@@ -462,7 +462,7 @@ const pares = numeros.filter((n) => n % 2 === 0); // Filtrar
 const sumaTotal = numeros.reduce((acc, n) => acc + n, 0); // Reducir
 ```
 
-### Manejo de errores
+### 6. Manejo de errores
 
 ```js copy
 try {
@@ -474,7 +474,7 @@ try {
 }
 ```
 
-### Clases y objetos
+### 7. Clases y objetos
 
 ```js copy
 class Persona {
@@ -492,7 +492,7 @@ const ana = new Persona("Ana", 25);
 console.log(ana.saludar());
 ```
 
-### Promesas
+### 8. Promesas
 
 ```js copy
 const promesa = new Promise((resolve, reject) => {
@@ -505,7 +505,7 @@ promesa
   .catch((error) => console.error(error));
 ```
 
-### Console y depuración
+### 9. Console y depuración
 
 ```js copy
 console.log("Información general");
@@ -516,7 +516,7 @@ console.table([{ nombre: "Ana" }, { nombre: "Luis" }]); // Tabla
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. Tipos de datos primitivos en JavaScript**
 
@@ -655,7 +655,7 @@ Solución: usar `let` o crear un scope adicional.
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. Promesas y Promise.all / Promise.race**
 
@@ -759,7 +759,7 @@ console.log(primero, segundo);
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. Iteradores y generadores**
 

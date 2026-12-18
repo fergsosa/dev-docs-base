@@ -12,7 +12,7 @@
 - En su versión 7, todas las utilidades se ejecutan como subcomandos de **`magick`**: `magick`, `magick identify` y `magick mogrify`.
 - En otras palabras: ImageMagick es el **medio** para transformar imágenes, y los comandos son las **instrucciones** que definen qué transformar y cómo.
 
-## 1. ¿Para qué se usa?
+## ¿Para qué se usa?
 
 **Se utiliza para:**
 
@@ -28,7 +28,7 @@
 - Tareas **repetitivas** que se pueden automatizar con scripts.
 - Entornos donde se trabaja principalmente desde la **terminal**.
 
-## 2. ¿Qué puedo construir con ImageMagick?
+## ¿Qué puedo construir con ImageMagick?
 
 - Un **favicon multi-resolución** (`.ico`) a partir de un PNG.
 - Imágenes **optimizadas para la web** en formatos modernos como AVIF o WebP.
@@ -37,7 +37,7 @@
 - Informes rápidos de las propiedades de un conjunto de imágenes, como nombre, formato, dimensiones y peso.
 - Aunque no es un editor visual, es una **herramienta de apoyo** muy útil para preparar los recursos gráficos de sitios web, aplicaciones y proyectos de documentación.
 
-## 3. ¿Cuándo es más conveniente usarlo?
+## ¿Cuándo es más conveniente usarlo?
 
 **Es más conveniente cuando:**
 
@@ -250,7 +250,7 @@ where.exe magick
 
 ## Comandos
 
-### magick
+### 1. magick
 
 convierte y transforma imágenes. El formato de salida lo define la extensión del archivo de destino.
 
@@ -258,7 +258,7 @@ convierte y transforma imágenes. El formato de salida lo define la extensión d
 magick origen.png destino.webp
 ```
 
-### magick identify
+### 2. magick identify
 
 muestra información de una imagen.
 
@@ -279,7 +279,7 @@ Con `-format` se elige qué datos mostrar:
 - **`%b`:**\
   tamaño del archivo.
 
-### magick mogrify
+### 3. magick mogrify
 
 aplica una operación a varias imágenes. **Modifica los originales** si no se indica `-path`.
 
@@ -287,7 +287,7 @@ aplica una operación a varias imágenes. **Modifica los originales** si no se i
 magick mogrify -path ./optimizadas -resize 512x512 *.png
 ```
 
-### -quality
+### 4. -quality
 
 establece la calidad de salida, de 0 a 100.
 
@@ -295,7 +295,7 @@ establece la calidad de salida, de 0 a 100.
 magick imagen.png -quality 80 imagen.avif
 ```
 
-### -strip
+### 5. -strip
 
 elimina los metadatos de la imagen.
 
@@ -303,7 +303,7 @@ elimina los metadatos de la imagen.
 magick imagen.png -strip optimizada.png
 ```
 
-### -resize
+### 6. -resize
 
 cambia las dimensiones de la imagen.
 
@@ -311,7 +311,7 @@ cambia las dimensiones de la imagen.
 magick imagen.png -resize 512x512 imagen-512.png
 ```
 
-### -path
+### 7. -path
 
 define la carpeta de destino en `mogrify`. La carpeta debe existir antes de ejecutar el comando.
 
@@ -319,7 +319,7 @@ define la carpeta de destino en `mogrify`. La carpeta debe existir antes de ejec
 magick mogrify -path ./optimizadas -resize 512x512 *.png
 ```
 
-### -define
+### 8. -define
 
 establece opciones específicas de un formato, como la compresión de PNG o las resoluciones de un ICO.
 
@@ -329,7 +329,7 @@ magick imagen.png -define png:compression-level=9 optimizada.png
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. ¿Qué es ImageMagick?**
 
@@ -353,7 +353,7 @@ Elimina los metadatos de la imagen, lo que reduce su peso.
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. ¿Qué indica `-quality 80`?**
 
@@ -377,7 +377,7 @@ Los canales de la imagen. Si incluye `a`, la imagen tiene canal alfa (transparen
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. ¿Por qué PowerShell dice que `magick` no se reconoce si ImageMagick está instalado?**
 

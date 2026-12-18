@@ -12,7 +12,7 @@
 - No requiere definir un esquema de almacenamiento antes de recibir archivos.
 - Ideal para proyectos pequeños o medianos donde se necesite subir archivos de forma directa y rápida.
 
-## 1. ¿Para qué se usa?
+## ¿Para qué se usa?
 
 - **Subida de archivos en formularios web** (_multipart/form-data_).
 - **Aplicaciones RESTful** que necesiten recibir archivos temporales para procesamiento.
@@ -23,7 +23,7 @@
 - Aplicaciones donde se manejen archivos de tamaño moderado.
 - Integración simple sin necesidad de almacenar archivos de manera compleja en servidores o servicios externos.
 
-## 2. ¿Qué puedo construir con express-fileupload?
+## ¿Qué puedo construir con express-fileupload?
 
 - **Sistemas de subida de archivos**\
   (imágenes, PDFs, CSVs, etc.).
@@ -34,7 +34,7 @@
 - **Proyectos de prueba o MVPs**\
   que requieren funcionalidad rápida de subida sin complicaciones.
 
-## 3. ¿Cuándo es más conveniente usarlo?
+## ¿Cuándo es más conveniente usarlo?
 
 - Cuando se necesita **implementar subida de archivos rápida y sencilla** sin configuraciones avanzadas.
 - Si el proyecto no requiere **almacenamiento complejo**, validaciones extensas o integración con servicios externos.
@@ -258,7 +258,7 @@ Array.isArray(req.files.files); // true si son múltiples
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. ¿Qué es express-fileupload y para qué se utiliza?**
 
@@ -300,7 +300,7 @@ req.files.file.mv("./uploads/nombre.png");
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. ¿Qué sucede si un cliente no envía ningún archivo en la petición?**
 
@@ -334,7 +334,7 @@ if (Array.isArray(req.files.files)) {
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **10. ¿Qué riesgo de seguridad existe al permitir que el usuario suba archivos?**
 

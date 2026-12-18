@@ -5,7 +5,7 @@
 Zod es una librería de validación y definición de esquemas para **TypeScript y JavaScript**. Permite describir la forma de datos (objetos, arrays, strings, números, etc.) y validarlos de manera **segura, tipada y declarativa**.
 A diferencia de otras alternativas, Zod no solo valida en tiempo de ejecución, sino que también **infiera automáticamente los tipos de TypeScript** a partir de los esquemas.
 
-## 1. ¿Qué es Zod?
+## ¿Qué es Zod?
 
 - **Zod** es una librería centrada en la **simplicidad y compatibilidad con TypeScript**.
 - No necesita un archivo de configuración externo ni compilación adicional.
@@ -101,27 +101,27 @@ Zod permite combinar, extender o refinar esquemas para crear estructuras más co
 
 Para trabajar con Zod de manera más productiva, se recomienda apoyarse en:
 
-### TypeScript
+### TypeScript:
 
 La integración nativa es el mayor valor de Zod.
 
-### React Hook Form
+### React Hook Form:
 
 Integración directa con Zod para validar formularios en React.
 
-### Next.js / Express.js
+### Next.js / Express.js:
 
 Usar Zod para validar parámetros de rutas, queries o cuerpos de solicitudes.
 
-### tRPC
+### tRPC:
 
 Framework que combina Zod y TypeScript para construir APIs con tipado extremo de extremo.
 
-### Prisma
+### Prisma:
 
 Aunque es un ORM, suele complementarse con Zod para validar datos antes de persistirlos.
 
-### VSCode + Zod Plugin\*\* (opcional)
+### VSCode + Zod Plugin\*\* (opcional):
 
 Mejora la experiencia de autocompletado y resaltado de errores.
 
@@ -184,7 +184,7 @@ type Usuario = z.infer<typeof usuario>; # Inferencia de tipos (TypeScript)
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. ¿Qué es Zod y para qué se utiliza?**
 
@@ -218,7 +218,7 @@ const usuario = z.object({
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. ¿Cómo se valida un array de strings no vacío?**
 
@@ -261,7 +261,7 @@ const usuarioExtendido = usuario.extend({ email: z.string().email() });
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. ¿Cómo validar tipos literales o enums con Zod?**
 

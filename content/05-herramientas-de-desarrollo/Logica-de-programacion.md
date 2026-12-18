@@ -10,7 +10,7 @@ La **lógica de programación** es la base sobre la cual se construye cualquier 
 - A diferencia de un **lenguaje de programación** (como JavaScript, Python o C++), la lógica no depende de una sintaxis particular, sino de **cómo se organizan los pasos para resolver un problema**.
 - En otras palabras: la lógica es el **qué** y el **cómo**, mientras que el lenguaje es el **medio**.
 
-## 1. ¿Para qué se usa?
+## ¿Para qué se usa?
 
 **Se utiliza para:**
 
@@ -24,7 +24,7 @@ La **lógica de programación** es la base sobre la cual se construye cualquier 
 - El diseño previo a la implementación de software.
 - La resolución de **problemas complejos** que requieren pasos claros y ordenados.
 
-## 2. ¿Qué puedo construir con Lógica de programación?
+## ¿Qué puedo construir con Lógica de programación?
 
 - Algoritmos de todo tipo: búsqueda, ordenamiento, cálculos matemáticos.
 - Simulaciones de procesos o flujos de trabajo.
@@ -33,7 +33,7 @@ La **lógica de programación** es la base sobre la cual se construye cualquier 
   - _¿Cómo calcular el cambio de una compra?_
 - Aunque no genera productos finales por sí sola, es la **base necesaria** para luego construir aplicaciones, videojuegos, páginas web y sistemas completos.
 
-## 3. ¿Cuándo es más conveniente usarlo?
+## ¿Cuándo es más conveniente usarlo?
 
 - Cuando estás **aprendiendo a programar** y aún no dominas un lenguaje.
 - Cuando necesitas **estructurar un problema complejo** antes de escribir código real.
@@ -364,7 +364,7 @@ FinFuncion
 
 ## Comandos
 
-### Leer
+### 1. Leer
 
 recibe datos de entrada.
 
@@ -372,7 +372,7 @@ recibe datos de entrada.
 Leer nombre
 ```
 
-### Escribir
+### 2. Escribir
 
 muestra datos en pantalla.
 
@@ -380,7 +380,7 @@ muestra datos en pantalla.
 Escribir "Hola, mundo"
 ```
 
-### Asignación
+### 3. Asignación
 
 guarda un valor en una variable.
 
@@ -388,7 +388,7 @@ guarda un valor en una variable.
 x = 10
 ```
 
-### Condicional (Si/Sino)
+### 4. Condicional (Si/Sino)
 
 permite tomar decisiones.
 
@@ -400,7 +400,7 @@ Sino
 FinSi
 ```
 
-### Bucle Para
+### 5. Bucle Para
 
 ejecuta un bloque un número definido de veces.
 
@@ -410,7 +410,7 @@ Para i = 1 Hasta 10 Hacer
 FinPara
 ```
 
-### Bucle Mientras
+### 6. Bucle Mientras
 
 ejecuta un bloque mientras se cumpla la condición.
 
@@ -421,7 +421,7 @@ Mientras contador < 5 Hacer
 FinMientras
 ```
 
-### Funciones/Procedimientos
+### 7. Funciones/Procedimientos
 
 reutilizan bloques de lógica.
 
@@ -433,7 +433,7 @@ FinProcedimiento
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. ¿Qué es un algoritmo?**
 
@@ -457,7 +457,7 @@ Es una representación gráfica de un algoritmo, usando símbolos estandarizados
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. ¿Qué significa el patrón Entrada → Proceso → Salida (E-P-S)?**
 
@@ -481,7 +481,7 @@ Es una técnica en la que una función se llama a sí misma para resolver un pro
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. ¿Cómo detectarías y corregirías un bucle infinito en un algoritmo?**
 

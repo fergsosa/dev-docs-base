@@ -19,7 +19,7 @@ Se destaca por su **velocidad, estabilidad y facilidad de uso**, lo que lo convi
   - MySQL está orientado a **aplicaciones web y multiusuario**.
   - SQLite es más simple y usado en **apps locales o móviles**.
 
-## 2. ¿Para qué se usa?
+## ¿Para qué se usa?
 
 MySQL se utiliza principalmente para **almacenar, organizar y gestionar datos estructurados**.
 Es especialmente útil en proyectos donde la **integridad de datos y las relaciones entre ellos son fundamentales**.
@@ -31,7 +31,7 @@ Es especialmente útil en proyectos donde la **integridad de datos y las relacio
 - Sistemas con **alta concurrencia de usuarios**.
 - Proyectos con **integridad referencial** (relaciones claras entre entidades).
 
-## 3. ¿Qué puedo construir con MySQL?
+## ¿Qué puedo construir con MySQL?
 
 **Con MySQL puedes desarrollar una amplia variedad de soluciones, tales como:**
 
@@ -125,20 +125,20 @@ Para escribir buen código en MySQL y mantener una base de datos escalable y seg
 
 Antes de comenzar a trabajar con MySQL, es importante familiarizarse con ciertos conceptos fundamentales que facilitarán el diseño y manejo de bases de datos.
 
-### 1. Base de Datos (Database)
+### Base de Datos (Database):
 
 Un contenedor que organiza y almacena datos relacionados.
 
 > **Ejemplo:** una base de datos para un e-commerce podría contener tablas como `usuarios`, `productos` y `pedidos`.
 
-### 2. Tabla (Table)
+### Tabla (Table):
 
 Estructura que almacena datos en **filas (rows)** y **columnas (columns)**.
 Cada fila es un registro y cada columna representa un atributo.
 
 > **Ejemplo:** una tabla `usuarios` con columnas como `id`, `nombre`, `email`.\_
 
-### 3. Fila (Row) / Registro (Record)
+### Fila (Row) / Registro (Record):
 
 Representa una entrada individual de datos dentro de una tabla.
 
@@ -149,20 +149,20 @@ Representa una entrada individual de datos dentro de una tabla.
 > 1  | Ana     | ana@email.com
 > ```
 
-### 4. Columna (Column) / Campo (Field)
+### Columna (Column) / Campo (Field):
 
 Representa un tipo de dato específico en la tabla.
 
 > **Ejemplo:** la columna `email` en la tabla `usuarios` almacena direcciones de correo.
 
-### 5. Llave Primaria (Primary Key)
+### Llave Primaria (Primary Key):
 
 Columna o conjunto de columnas que **identifican de forma única** a cada registro en una tabla.
 Generalmente se llama `id`.
 
 > _Ejemplo: `id` en la tabla `usuarios`._
 
-### 6. Llave Foránea (Foreign Key)
+### Llave Foránea (Foreign Key):
 
 Columna que **establece una relación** con una clave primaria en otra tabla.
 
@@ -170,7 +170,7 @@ Columna que **establece una relación** con una clave primaria en otra tabla.
 >
 > - Tabla `pedidos` tiene `usuario_id` que se relaciona con `id` de la tabla `usuarios`.
 
-### 7. Tipos de Datos
+### Tipos de Datos:
 
 Definen el tipo de valor que se puede almacenar en una columna. Algunos tipos comunes en MySQL:
 
@@ -179,7 +179,7 @@ Definen el tipo de valor que se puede almacenar en una columna. Algunos tipos co
 - **Fecha y hora:** `DATE`, `DATETIME`, `TIMESTAMP`
 - **Booleanos:** `BOOLEAN` (`TRUE` o `FALSE`)
 
-### 8. Consultas SQL (Queries)
+### Consultas SQL (Queries):
 
 Instrucciones para interactuar con la base de datos.
 Los principales tipos son:
@@ -198,13 +198,13 @@ Los principales tipos son:
   permisos y control de acceso.
   > _Ejemplo:_ `GRANT`, `REVOKE`.
 
-### 9. Índices (Indexes)
+### Índices (Indexes):
 
 Estructuras que **mejoran la velocidad de búsqueda** en una tabla, similar a un índice en un libro.
 
 > _Se recomienda crear índices en columnas que se consulten frecuentemente._
 
-### 10. Joins
+### Joins:
 
 Combinan datos de varias tablas basadas en una relación común:
 
@@ -221,7 +221,7 @@ Combinan datos de varias tablas basadas en una relación común:
 
 Para trabajar de forma eficiente con MySQL, estas son las herramientas clave que deberías conocer:
 
-### 1. MySQL Workbench\*\* \_(Oficial
+### MySQL Workbench (Oficial:
 
 - Herramienta gráfica oficial de MySQL.
 - Ideal para diseñar, administrar y ejecutar consultas visualmente.
@@ -229,7 +229,7 @@ Para trabajar de forma eficiente con MySQL, estas son las herramientas clave que
 
 > 🔗 [Descargar MySQL Workbench](https://dev.mysql.com/downloads/workbench/)
 
-### 2. phpMyAdmin
+### phpMyAdmin:
 
 - Interfaz web para gestionar bases de datos MySQL.
 - Muy usada en entornos de hosting compartido y desarrollo web.
@@ -237,7 +237,7 @@ Para trabajar de forma eficiente con MySQL, estas son las herramientas clave que
 
 > 🔗 [Sitio oficial phpMyAdmin](https://www.phpmyadmin.net/)
 
-### 3. DBeaver
+### DBeaver:
 
 - Cliente universal para bases de datos.
 - Compatible con MySQL y otros motores como PostgreSQL y MongoDB.
@@ -245,7 +245,7 @@ Para trabajar de forma eficiente con MySQL, estas son las herramientas clave que
 
 > 🔗 [Descargar DBeaver](https://dbeaver.io/)
 
-### 4. CLI - MySQL Command Line Client
+### CLI - MySQL Command Line Client:
 
 - Herramienta en terminal para ejecutar comandos SQL directamente.
 - Perfecta para administración avanzada y scripts automatizados.
@@ -256,7 +256,7 @@ Para trabajar de forma eficiente con MySQL, estas son las herramientas clave que
 > mysql -u root -p
 > ```
 
-### 5. VS Code + Extensiones SQL
+### VS Code + Extensiones SQL:
 
 **Usar Visual Studio Code con extensiones de SQL permite:**
 
@@ -269,7 +269,7 @@ Para trabajar de forma eficiente con MySQL, estas son las herramientas clave que
 - _SQLTools_
 - _MySQL Syntax Highlighting_
 
-### 6. Docker
+### Docker:
 
 - Ideal para levantar un **entorno aislado** de MySQL sin instalarlo en tu máquina.
 - Facilita la creación de entornos reproducibles para desarrollo y testing.
@@ -280,29 +280,51 @@ Para trabajar de forma eficiente con MySQL, estas son las herramientas clave que
 > docker run --name mysql-dev -e MYSQL_ROOT_PASSWORD=1234 -p 3306:3306 -d mysql:latest
 > ```
 
-### Resumen de Herramientas
+### Resumen de Herramientas:
 
-| Herramienta       | Tipo             | Uso Principal                                |
-| ----------------- | ---------------- | -------------------------------------------- |
-| MySQL Workbench   | Gráfica Oficial  | Administración y modelado visual             |
-| phpMyAdmin        | Web              | Gestión en entornos web y hosting            |
-| DBeaver           | Escritorio       | Multi-base de datos y visualización avanzada |
-| CLI MySQL         | Terminal         | Administración avanzada y scripting          |
-| VS Code + Plugins | Editor de código | Consultas y edición de scripts SQL           |
-| Docker            | Virtualización   | Entornos de desarrollo aislados              |
+### MySQL Workbench:
+
+- **Tipo:** Gráfica Oficial
+- **Uso Principal:** Administración y modelado visual
+
+### phpMyAdmin:
+
+- **Tipo:** Web
+- **Uso Principal:** Gestión en entornos web y hosting
+
+### DBeaver:
+
+- **Tipo:** Escritorio
+- **Uso Principal:** Multi-base de datos y visualización avanzada
+
+### CLI MySQL:
+
+- **Tipo:** Terminal
+- **Uso Principal:** Administración avanzada y scripting
+
+### VS Code + Plugins:
+
+- **Tipo:** Editor de código
+- **Uso Principal:** Consultas y edición de scripts SQL
+
+### Docker:
+
+- **Tipo:** Virtualización
+- **Uso Principal:** Entornos de desarrollo aislados
+
 
 ## Snippets rápidos
 
 Fragmentos que se utilizan frecuentemente en el desarrollo con MySQL.
 
-### 1. Crear Base de Datos y Usarla
+### Crear Base de Datos y Usarla
 
 ```sql copy
 CREATE DATABASE tienda;
 USE tienda;
 ```
 
-### 2. Crear Tabla con Clave Primaria
+### Crear Tabla con Clave Primaria
 
 ```sql copy
 CREATE TABLE usuarios (
@@ -312,14 +334,14 @@ CREATE TABLE usuarios (
 );
 ```
 
-### 3. Insertar Datos
+### Insertar Datos
 
 ```sql copy
 INSERT INTO usuarios (nombre, email)
 VALUES ('Ana Pérez', 'ana@email.com');
 ```
 
-### 4. Consultar Datos
+### Consultar Datos
 
 ```sql copy
 SELECT * FROM usuarios;              -- Todos los registros
@@ -327,26 +349,26 @@ SELECT nombre, email FROM usuarios;  -- Columnas específicas
 SELECT * FROM usuarios WHERE id = 1;
 ```
 
-### 5. Actualizar Datos
+### Actualizar Datos
 
 ```sql copy
 UPDATE usuarios SET nombre = 'Ana Gómez'
 WHERE id = 1;
 ```
 
-### 6. Eliminar Datos
+### Eliminar Datos
 
 ```sql copy
 DELETE FROM usuarios WHERE id = 1;
 ```
 
-### 7. Crear Índice
+### Crear Índice
 
 ```sql copy
 CREATE INDEX idx_email ON usuarios(email);
 ```
 
-### 8. Relaciones entre Tablas (FK)
+### Relaciones entre Tablas (FK)
 
 ```sql copy
 CREATE TABLE pedidos (
@@ -357,7 +379,7 @@ CREATE TABLE pedidos (
 );
 ```
 
-### 9. Join Básico
+### Join Básico
 
 ```sql copy
 SELECT usuarios.nombre, pedidos.fecha
@@ -365,7 +387,7 @@ FROM usuarios
 INNER JOIN pedidos ON usuarios.id = pedidos.usuario_id;
 ```
 
-### 10. Respaldo y Restauración
+### Respaldo y Restauración
 
 ```bash copy
 mysqldump -u root -p tienda > backup.sql    # Crear respaldo
@@ -376,23 +398,112 @@ mysql -u root -p tienda < backup.sql        # Restaurar respaldo
 
 Resumen de comandos clave con ejemplos **cortos y directos**.
 
-| Comando / Acción           | Ejemplo                                             | Descripción                        |
-| -------------------------- | --------------------------------------------------- | ---------------------------------- |
-| **Crear base de datos**    | `CREATE DATABASE tienda;`                           | Crea una nueva base de datos.      |
-| **Usar base de datos**     | `USE tienda;`                                       | Selecciona la base activa.         |
-| **Crear tabla**            | `CREATE TABLE productos (...);`                     | Define una nueva tabla.            |
-| **Insertar datos**         | `INSERT INTO productos VALUES (...);`               | Agrega un nuevo registro.          |
-| **Consultar datos**        | `SELECT * FROM productos;`                          | Lee datos de una tabla.            |
-| **Filtrar datos**          | `SELECT * FROM productos WHERE stock > 0;`          | Filtra resultados con condición.   |
-| **Actualizar datos**       | `UPDATE productos SET stock = 20 WHERE id=1;`       | Modifica registros existentes.     |
-| **Eliminar datos**         | `DELETE FROM productos WHERE id=1;`                 | Borra registros de la tabla.       |
-| **Crear índice**           | `CREATE INDEX idx_nombre ON productos(nombre);`     | Mejora la búsqueda en una columna. |
-| **Agregar FK**             | `FOREIGN KEY (usuario_id) REFERENCES usuarios(id);` | Crea relación entre tablas.        |
-| **Join**                   | `SELECT ... FROM A INNER JOIN B ON ...;`            | Une datos de varias tablas.        |
-| **Eliminar tabla**         | `DROP TABLE productos;`                             | Borra una tabla completa.          |
-| **Eliminar base de datos** | `DROP DATABASE tienda;`                             | Borra la base de datos.            |
+### 1. Crear base de datos
 
-### 🚀 Mini Cheat Sheet Visual
+```sql copy
+CREATE DATABASE tienda;
+```
+
+> Crea una nueva base de datos.
+
+### 2. Usar base de datos
+
+```sql copy
+USE tienda;
+```
+
+> Selecciona la base activa.
+
+### 3. Crear tabla
+
+```sql copy
+CREATE TABLE productos (...);
+```
+
+> Define una nueva tabla.
+
+### 4. Insertar datos
+
+```sql copy
+INSERT INTO productos VALUES (...);
+```
+
+> Agrega un nuevo registro.
+
+### 5. Consultar datos
+
+```sql copy
+SELECT * FROM productos;
+```
+
+> Lee datos de una tabla.
+
+### 6. Filtrar datos
+
+```sql copy
+SELECT * FROM productos WHERE stock > 0;
+```
+
+> Filtra resultados con condición.
+
+### 7. Actualizar datos
+
+```sql copy
+UPDATE productos SET stock = 20 WHERE id=1;
+```
+
+> Modifica registros existentes.
+
+### 8. Eliminar datos
+
+```sql copy
+DELETE FROM productos WHERE id=1;
+```
+
+> Borra registros de la tabla.
+
+### 9. Crear índice
+
+```sql copy
+CREATE INDEX idx_nombre ON productos(nombre);
+```
+
+> Mejora la búsqueda en una columna.
+
+### 10. Agregar FK
+
+```sql copy
+FOREIGN KEY (usuario_id) REFERENCES usuarios(id);
+```
+
+> Crea relación entre tablas.
+
+### 11. Join
+
+```sql copy
+SELECT ... FROM A INNER JOIN B ON ...;
+```
+
+> Une datos de varias tablas.
+
+### 12. Eliminar tabla
+
+```sql copy
+DROP TABLE productos;
+```
+
+> Borra una tabla completa.
+
+### 13. Eliminar base de datos
+
+```sql copy
+DROP DATABASE tienda;
+```
+
+> Borra la base de datos.
+
+
+### 1. 🚀 Mini Cheat Sheet Visual
 
 ```sql copy
 -- Base de datos
@@ -428,7 +539,7 @@ SELECT * FROM A INNER JOIN B ON A.id = B.a_id;        -- Joins
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. Diferencia entre DELETE, TRUNCATE y DROP**
 
@@ -530,7 +641,7 @@ INNER JOIN pedidos p ON u.id = p.usuario_id;
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. Índices en MySQL**
 
@@ -600,7 +711,7 @@ Proceso para **organizar datos** y evitar redundancia.
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. Subconsulta correlacionada vs subconsulta normal**
 

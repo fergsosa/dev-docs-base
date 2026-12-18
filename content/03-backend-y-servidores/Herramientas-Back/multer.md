@@ -12,7 +12,7 @@ A diferencia de otros middlewares como `body-parser`, que solo parsean datos JSO
 
 > Funciona en conjunto con **Express.js**, integrándose fácilmente en rutas de API.
 
-## 1. ¿Para qué se usa?
+## ¿Para qué se usa?
 
 Se usa principalmente para **subida de archivos** al servidor: imágenes, documentos, videos, etc.
 
@@ -28,7 +28,7 @@ Se usa principalmente para **subida de archivos** al servidor: imágenes, docume
 - **Nombre de archivo** y **estructura de carpetas**.
 - **Filtros de tipo de archivo** y tamaño máximo.
 
-## 2. ¿Qué puedo construir con Multer?
+## ¿Qué puedo construir con Multer?
 
 - **Sistemas de gestión de archivos**:\
   subir, renombrar, validar y almacenar archivos.
@@ -39,7 +39,7 @@ Se usa principalmente para **subida de archivos** al servidor: imágenes, docume
 - **Integraciones con servicios en la nube**\
   para almacenamiento de archivos.
 
-## 3. ¿Cuándo es más conveniente usarlo?
+## ¿Cuándo es más conveniente usarlo?
 
 **Úsalo cuando:**
 
@@ -100,35 +100,35 @@ const storage = multer.diskStorage({
 
 Antes de trabajar con **Multer**, es importante conocer algunos conceptos clave que te ayudarán a entender su funcionamiento e integración:
 
-### 1. Express.js:
+### Express.js:
 
 Framework de Node.js que permite crear aplicaciones y APIs de manera sencilla. Multer funciona como un middleware dentro de Express.
 
-### 2. Middleware:
+### Middleware:
 
 Funciones que se ejecutan entre la petición (request) y la respuesta (response) en Express. Multer es uno de estos middlewares.
 
-### 3. multipart/form-data:
+### multipart/form-data:
 
 Tipo de codificación usado en formularios HTML para enviar archivos al servidor.
 
-### 4. Request y Response (req/res):
+### Request y Response (req/res):
 
 Objetos de Express que representan la petición del cliente y la respuesta del servidor.
 
-### 5. Almacenamiento (Storage Engine):
+### Almacenamiento (Storage Engine):
 
 Configuración en Multer que define dónde y cómo se guardan los archivos subidos.
 
-### 6. Validación de archivos:
+### Validación de archivos:
 
 Revisión de tipo MIME, tamaño y extensión antes de aceptar la subida.
 
-### 7. Errores de subida:
+### Errores de subida:
 
 Manejo de excepciones cuando un archivo excede los límites o no cumple con las reglas definidas.
 
-### 8. Integración con servicios externos:
+### Integración con servicios externos:
 
 Como Amazon S3, Cloudinary o Firebase, cuando no se quiere almacenar en el servidor.
 
@@ -176,14 +176,14 @@ Si se requiere asociar los archivos subidos con registros en bases de datos Mong
 
 Fragmentos de código prácticos que suelen usarse con Multer:
 
-### 1. Configuración básica de Multer
+### Configuración básica de Multer
 
 ```javascript copy
 const multer = require("multer");
 const upload = multer({ dest: "uploads/" });
 ```
 
-### 2. Subir un solo archivo
+### Subir un solo archivo
 
 ```javascript copy
 app.post("/upload", upload.single("archivo"), (req, res) => {
@@ -191,7 +191,7 @@ app.post("/upload", upload.single("archivo"), (req, res) => {
 });
 ```
 
-### 3. Subir múltiples archivos (mismo campo)
+### Subir múltiples archivos (mismo campo)
 
 ```javascript copy
 app.post("/uploads", upload.array("imagenes", 5), (req, res) => {
@@ -199,7 +199,7 @@ app.post("/uploads", upload.array("imagenes", 5), (req, res) => {
 });
 ```
 
-### 4. Subir múltiples campos
+### Subir múltiples campos
 
 ```javascript copy
 app.post(
@@ -214,7 +214,7 @@ app.post(
 );
 ```
 
-### 5. Almacenamiento personalizado con nombres únicos
+### Almacenamiento personalizado con nombres únicos
 
 ```javascript copy
 const storage = multer.diskStorage({
@@ -226,31 +226,31 @@ const uploadCustom = multer({ storage });
 
 ## Comandos
 
-### Configuración básica (destino directo en carpeta):
+### 1. Configuración básica (destino directo en carpeta)
 
 ```javascript copy
 const upload = multer({ dest: "uploads/" });
 ```
 
-### Subida de un solo archivo:
+### 2. Subida de un solo archivo
 
 ```javascript copy
 upload.single("campoDelArchivo");
 ```
 
-### Subida de varios archivos (mismo campo):
+### 3. Subida de varios archivos (mismo campo)
 
 ```javascript copy
 upload.array("campo", maxCantidad);
 ```
 
-### Subida de varios campos diferentes:
+### 4. Subida de varios campos diferentes
 
 ```javascript copy
 upload.fields([{ name: "campo1" }, { name: "campo2" }]);
 ```
 
-### Almacenamiento en disco con configuración personalizada:
+### 5. Almacenamiento en disco con configuración personalizada
 
 ```javascript copy
 const storage = multer.diskStorage({
@@ -260,7 +260,7 @@ const storage = multer.diskStorage({
 const upload = multer({ storage });
 ```
 
-### Validación de tipo de archivo (ejemplo: solo imágenes):
+### 6. Validación de tipo de archivo (ejemplo: solo imágenes)
 
 ```javascript copy
 const upload = multer({
@@ -272,7 +272,7 @@ const upload = multer({
 });
 ```
 
-### Límite de tamaño máximo (ejemplo: 2MB):
+### 7. Límite de tamaño máximo (ejemplo: 2MB)
 
 ```javascript copy
 const upload = multer({
@@ -283,7 +283,7 @@ const upload = multer({
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. ¿Qué es Multer y para qué se utiliza en Node.js?**
 
@@ -321,7 +321,9 @@ limits: {
 } // 2MB
 ```
 
-### 🟡 Intermedio
+---
+
+### 🟡 INTERMEDIO
 
 **6. ¿Qué es `diskStorage` y cómo se configura?**
 
@@ -360,7 +362,9 @@ upload.fields([
 ]);
 ```
 
-### 🔴 Avanzado
+---
+
+### 🔴 AVANZADO
 
 **10. ¿Se puede renombrar archivos automáticamente en Multer? ¿Cómo?**
 

@@ -196,7 +196,7 @@ Para optimizar imágenes y reducir el tamaño de los archivos del sitio.
 
 ## Snippets rápidos
 
-### 1. Crear un layout base (Nunjucks)
+### Crear un layout base (Nunjucks)
 
 ```html copy
 <!-- _includes/layout.njk -->
@@ -212,7 +212,7 @@ Para optimizar imágenes y reducir el tamaño de los archivos del sitio.
 </html>
 ```
 
-### 2. Página usando layout y front matter
+### Página usando layout y front matter
 
 ```markdown copy
 ---
@@ -225,7 +225,7 @@ layout: layout.njk
 Este es un ejemplo de contenido en Eleventy.
 ```
 
-### 3. Crear colección de posts
+### Crear colección de posts
 
 ```javascript copy
 // .eleventy.js
@@ -236,7 +236,7 @@ module.exports = function (eleventyConfig) {
 };
 ```
 
-### 4. Insertar un include
+### Insertar un include
 
 ```html copy
 {% include "header.njk" %}
@@ -244,7 +244,7 @@ module.exports = function (eleventyConfig) {
 {% include "footer.njk" %}
 ```
 
-### 5. Usar un filtro personalizado
+### Usar un filtro personalizado
 
 ```javascript copy
 eleventyConfig.addFilter("upper", function (value) {
@@ -311,7 +311,7 @@ netlify deploy --prod
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. ¿Qué es Eleventy y en qué se diferencia de otros generadores de sitios estáticos?**
 
@@ -402,7 +402,7 @@ src/_data/site.json
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. ¿Cómo se crean y usan collections en Eleventy? Da un ejemplo práctico de uso.**
 
@@ -535,7 +535,7 @@ module.exports = function (eleventyConfig) {
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. Explica cómo implementar paginación en Eleventy y proporciona un ejemplo de estructura de archivos necesaria.**
 

@@ -18,7 +18,7 @@ Se basa en tres principios clave:
 
 A diferencia de otros sistemas de manejo de estado como **Context API** o librerías reactivas, Redux se centra en la **previsibilidad, trazabilidad y escalabilidad** del flujo de datos.
 
-## 1. ¿Para qué se usa?
+## ¿Para qué se usa?
 
 **Redux se usa para:**
 
@@ -36,7 +36,7 @@ A diferencia de otros sistemas de manejo de estado como **Context API** o librer
 - Aplicaciones con muchos componentes que necesitan acceder al mismo estado.
 - Casos donde el estado cambia con frecuencia y debe ser **consistente y predecible**.
 
-## 2. ¿Qué puedo construir con Redux?
+## ¿Qué puedo construir con Redux?
 
 Con Redux se pueden construir:
 
@@ -49,7 +49,7 @@ Con Redux se pueden construir:
 - **Sistemas en tiempo real**\
   como chats o paneles colaborativos, siempre que se combine con middlewares adecuados.
 
-## 3. ¿Cuándo es más conveniente usarlo?
+## ¿Cuándo es más conveniente usarlo?
 
 Es recomendable usar Redux cuando:
 
@@ -108,45 +108,45 @@ Frente a otras opciones más simples como **useState** o **Context API**, Redux 
 
 Antes de trabajar con Redux es importante comprender algunos conceptos y fundamentos que lo acompañan:
 
-### Estado (State)
+### Estado (State):
 
 Es el objeto que representa los datos de la aplicación en un momento dado. Redux centraliza este estado en un único store.
 
-### Acciones (Actions)
+### Acciones (Actions):
 
 Son objetos simples que describen un evento o intención de cambio en el estado.
 
 > **Ejemplo:** `{ type: "INCREMENT" }`
 
-### Reducers
+### Reducers:
 
 Son funciones puras que reciben el estado actual y una acción, y devuelven un nuevo estado.
 
 > **Ejemplo:** `(state, action) => newState`
 
-### Store
+### Store:
 
 Es el contenedor central del estado de la aplicación. Se encarga de almacenar el estado y de notificar a los componentes cuando este cambia.
 
-### Dispatch
+### Dispatch:
 
 Método que permite enviar acciones al store para que sean procesadas por los reducers.
 
-### Suscripción (Subscribe)
+### Suscripción (Subscribe):
 
 Permite a los componentes escuchar los cambios en el estado y actualizarse en consecuencia.
 
-### Inmutabilidad
+### Inmutabilidad:
 
 El estado nunca se modifica directamente; siempre se crea un nuevo estado.
 
-### Middleware
+### Middleware:
 
 Funciones que interceptan las acciones antes de llegar al reducer, útiles para manejar lógica asíncrona o efectos secundarios.
 
 > **Ejemplo:** `redux-thunk`, `redux-saga`.
 
-### Redux Toolkit (RTK)
+### Redux Toolkit (RTK):
 
 Una capa oficial de abstracción sobre Redux que simplifica la creación de stores, reducers y acciones con menos código repetitivo.
 
@@ -154,38 +154,38 @@ Una capa oficial de abstracción sobre Redux que simplifica la creación de stor
 
 Estas son las herramientas más utilizadas y recomendadas para trabajar eficientemente con Redux:
 
-### Redux Toolkit (RTK)
+### Redux Toolkit (RTK):
 
 - Simplifica la configuración del store.
 - Incluye utilidades como `createSlice`, `createAsyncThunk` y `configureStore`.
 - Evita la repetición de código.
 
-### Redux DevTools
+### Redux DevTools:
 
 - Extensión para navegadores que permite inspeccionar el estado, el historial de acciones y depurar de forma visual.
 - Muy útil para **time-travel debugging** (viajar en el tiempo entre estados).
 
-### React-Redux
+### React-Redux:
 
 - Librería oficial que conecta Redux con React.
 - Proporciona hooks como `useSelector` y `useDispatch` para interactuar con el store de manera sencilla.
 
-### Redux Thunk
+### Redux Thunk:
 
 - Middleware que permite manejar acciones asíncronas, como llamadas a APIs.
 - Ejemplo típico: despachar una acción al iniciar una petición y otra al recibir la respuesta.
 
-### Redux Saga
+### Redux Saga:
 
 - Middleware avanzado basado en funciones generadoras.
 - Ideal para manejar flujos asíncronos complejos.
 
-### Reselect
+### Reselect:
 
 - Biblioteca para crear _selectores memoizados_.
 - Optimiza el acceso a porciones del estado evitando cálculos innecesarios.
 
-### Immer (incluido en RTK)
+### Immer (incluido en RTK):
 
 - Permite trabajar con estado inmutable de forma más sencilla.
 - Internamente aplica inmutabilidad, aunque el código parezca mutar el estado.
@@ -290,14 +290,14 @@ const dispatch = useDispatch();
 
 ## Comandos
 
-### Crear store
+### 1. Crear store
 
 ```javascript copy
 import { configureStore } from "@reduxjs/toolkit";
 const store = configureStore({ reducer: rootReducer });
 ```
 
-### Definir slice
+### 2. Definir slice
 
 ```javascript copy
 import { createSlice } from "@reduxjs/toolkit";
@@ -312,25 +312,25 @@ const todoSlice = createSlice({
 });
 ```
 
-### Obtener estado
+### 3. Obtener estado
 
 ```javascript copy
 const todos = useSelector((state) => state.todos);
 ```
 
-### Despachar acción
+### 4. Despachar acción
 
 ```javascript copy
 dispatch(addTodo("Aprender Redux"));
 ```
 
-### Suscribirse a cambios del store (JS puro)
+### 5. Suscribirse a cambios del store (JS puro)
 
 ```javascript copy
 store.subscribe(() => console.log(store.getState()));
 ```
 
-### Acciones asíncronas con Thunk
+### 6. Acciones asíncronas con Thunk
 
 ```javascript copy
 export const fetchData = () => async (dispatch) => {
@@ -340,7 +340,7 @@ export const fetchData = () => async (dispatch) => {
 };
 ```
 
-### Combinación de reducers
+### 7. Combinación de reducers
 
 ```javascript copy
 import { combineReducers } from "@reduxjs/toolkit";
@@ -350,7 +350,7 @@ const rootReducer = combineReducers({
 });
 ```
 
-### Acceder al estado global
+### 8. Acceder al estado global
 
 ```javascript copy
 console.log(store.getState());
@@ -358,7 +358,7 @@ console.log(store.getState());
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. ¿Qué es Redux y cuáles son sus principios fundamentales?**
 
@@ -403,7 +403,7 @@ Es el contenedor central del estado de la aplicación. Se crea usando `createSto
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. ¿Cómo se despacha una acción en Redux?**
 
@@ -439,7 +439,7 @@ export const fetchData = () => async (dispatch) => {
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. ¿Qué es la inmutabilidad en Redux y cómo se asegura?**
 

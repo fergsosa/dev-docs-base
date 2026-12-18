@@ -120,7 +120,7 @@ Para trabajar eficientemente con MongoDB, sigue estas recomendaciones:
 
 Antes de trabajar con MongoDB, es importante entender los siguientes conceptos:
 
-### 1. Documentos
+### Documentos:
 
 - Unidad básica de datos en MongoDB.
 - Se almacenan en formato **BSON** (Binary JSON).
@@ -134,17 +134,17 @@ Antes de trabajar con MongoDB, es importante entender los siguientes conceptos:
 }
 ```
 
-### 2. Colecciones
+### Colecciones:
 
 - Conjunto de documentos relacionados, equivalente a una tabla en SQL.
 - Ejemplo: una colección llamada `usuarios` que contiene varios documentos con información de usuarios.
 
-### 3. Base de datos
+### Base de datos:
 
 - Contenedor de colecciones.
 - Cada aplicación puede tener una o varias bases de datos según la necesidad.
 
-### 4. BSON
+### BSON:
 
 - Formato binario basado en JSON.
 - Permite almacenar tipos de datos más complejos, como:
@@ -153,7 +153,7 @@ Antes de trabajar con MongoDB, es importante entender los siguientes conceptos:
   - `Binary`
   - `Decimal128`
 
-### 5. ObjectId
+### ObjectId:
 
 - Identificador único para cada documento.
 - Se genera automáticamente al insertar un documento.
@@ -166,18 +166,28 @@ Antes de trabajar con MongoDB, es importante entender los siguientes conceptos:
 }
 ```
 
-### 6. CRUD
+### CRUD:
 
 Operaciones esenciales que se realizan en una base de datos:
 
-| operación    | acción                 |
-| ------------ | ---------------------- |
-| **C**_reate_ | Crear documentos.      |
-| **R**_ead_   | Leer datos.            |
-| **U**_pdate_ | Actualizar documentos. |
-| **D**_elete_ | Eliminar documentos.   |
+### **C**_reate_:
 
-### 7. Índices
+- **acción:** Crear documentos.
+
+### **R**_ead_:
+
+- **acción:** Leer datos.
+
+### **U**_pdate_:
+
+- **acción:** Actualizar documentos.
+
+### **D**_elete_:
+
+- **acción:** Eliminar documentos.
+
+
+### Índices:
 
 - Mejoran la **velocidad de búsqueda** y consultas.
 - Sin índices, MongoDB recorre toda la colección (**full scan**).
@@ -188,7 +198,7 @@ Operaciones esenciales que se realizan en una base de datos:
 db.usuarios.createIndex({ email: 1 });
 ```
 
-### 8. Agregaciones (`Aggregation Pipeline`)
+### Agregaciones (`Aggregation Pipeline`):
 
 - Herramienta poderosa para **procesar y transformar datos**.
 - Funciona en etapas (`stages`) como un flujo de trabajo.
@@ -201,12 +211,12 @@ db.usuarios.aggregate([
 ]);
 ```
 
-### 9. Replica Set
+### Replica Set:
 
 - Grupo de servidores MongoDB que mantienen copias sincronizadas de los datos.
 - Brinda **alta disponibilidad** y **resiliencia**.
 
-### 10. Sharding
+### Sharding:
 
 - Técnica de **escalamiento horizontal**.
 - Distribuye datos en múltiples servidores para manejar grandes volúmenes.
@@ -215,7 +225,7 @@ db.usuarios.aggregate([
 
 Para trabajar con MongoDB de forma eficiente, estas son las herramientas más importantes:
 
-### 1. MongoDB Compass
+### MongoDB Compass:
 
 - Interfaz gráfica oficial de MongoDB.
 - Permite **visualizar datos, crear índices y ejecutar consultas** sin usar la terminal.
@@ -223,7 +233,7 @@ Para trabajar con MongoDB de forma eficiente, estas son las herramientas más im
 
 > Descarga: [https://www.mongodb.com/products/compass](https://www.mongodb.com/products/compass)
 
-### 2. MongoDB Atlas
+### MongoDB Atlas:
 
 Plataforma en la nube para gestionar bases de datos MongoDB.
 
@@ -237,7 +247,7 @@ Plataforma en la nube para gestionar bases de datos MongoDB.
 > Uso recomendado: hosting de bases de datos para producción y pruebas.
 > Registro gratuito: [https://www.mongodb.com/cloud/atlas](https://www.mongodb.com/cloud/atlas)
 
-### 3. Extensión MongoDB for VS Code
+### Extensión MongoDB for VS Code:
 
 - Permite **conectarse a bases de datos** directamente desde Visual Studio Code.
 - Ejecuta consultas y explora colecciones sin salir del editor.
@@ -245,7 +255,7 @@ Plataforma en la nube para gestionar bases de datos MongoDB.
 > Instalar desde el Marketplace de VS Code:
 > `MongoDB for VS Code`
 
-### 4. Mongoose (ODM para Node.js)
+### Mongoose (ODM para Node.js):
 
 Librería para interactuar con MongoDB en proyectos de **Node.js**.
 
@@ -259,14 +269,14 @@ Librería para interactuar con MongoDB en proyectos de **Node.js**.
 npm install mongoose
 ```
 
-### 5. Robo 3T (alternativa a Compass)
+### Robo 3T (alternativa a Compass):
 
 - Cliente liviano para administrar bases de datos MongoDB.
 - Ideal para usuarios que buscan una herramienta **rápida y minimalista**.
 
 > Descarga: [https://robomongo.org/](https://robomongo.org/)
 
-### 6. Node.js + Express
+### Node.js + Express:
 
 MongoDB se integra perfectamente con **Node.js** y **Express** para construir APIs y aplicaciones backend modernas.
 
@@ -276,7 +286,7 @@ MongoDB se integra perfectamente con **Node.js** y **Express** para construir AP
 npm install mongodb
 ```
 
-### 7. Docker
+### Docker:
 
 - Permite levantar un contenedor de MongoDB en segundos para desarrollo o pruebas.
 
@@ -284,7 +294,7 @@ npm install mongodb
 docker run -d -p 27017:27017 --name my-mongo mongo
 ```
 
-### 8. Mongosh
+### Mongosh:
 
 - Shell interactivo para trabajar con MongoDB desde la terminal.
 - Reemplazo moderno del clásico `mongo shell`.
@@ -293,23 +303,49 @@ docker run -d -p 27017:27017 --name my-mongo mongo
 
 ---
 
-### 📌 Resumen rápido de herramientas
+### 📌 Resumen rápido de herramientas:
 
-| Herramienta           | Uso principal                       | Tipo           |
-| --------------------- | ----------------------------------- | -------------- |
-| **MongoDB Compass**   | Visualización y gestión de datos    | GUI            |
-| **MongoDB Atlas**     | Base de datos en la nube            | Cloud Service  |
-| **Mongoose**          | ODM para Node.js                    | Librería       |
-| **VS Code Extension** | Conectar MongoDB desde el editor    | Extensión      |
-| **Robo 3T**           | Cliente ligero de MongoDB           | GUI            |
-| **Docker**            | MongoDB en contenedor               | Virtualización |
-| **Mongosh**           | Interacción con MongoDB en terminal | CLI            |
+### MongoDB Compass:
+
+- **Uso principal:** Visualización y gestión de datos
+- **Tipo:** GUI
+
+### MongoDB Atlas:
+
+- **Uso principal:** Base de datos en la nube
+- **Tipo:** Cloud Service
+
+### Mongoose:
+
+- **Uso principal:** ODM para Node.js
+- **Tipo:** Librería
+
+### VS Code Extension:
+
+- **Uso principal:** Conectar MongoDB desde el editor
+- **Tipo:** Extensión
+
+### Robo 3T:
+
+- **Uso principal:** Cliente ligero de MongoDB
+- **Tipo:** GUI
+
+### Docker:
+
+- **Uso principal:** MongoDB en contenedor
+- **Tipo:** Virtualización
+
+### Mongosh:
+
+- **Uso principal:** Interacción con MongoDB en terminal
+- **Tipo:** CLI
+
 
 ## Snippets rápidos
 
 Fragmentos de código para tareas comunes en **Node.js** con MongoDB.
 
-### 1. Conexión básica con Mongoose
+### Conexión básica con Mongoose
 
 ```js copy
 import mongoose from "mongoose";
@@ -320,7 +356,7 @@ mongoose
   .catch((err) => console.error("Error de conexión", err));
 ```
 
-### 2. Definir un modelo
+### Definir un modelo
 
 ```js copy
 const usuarioSchema = new mongoose.Schema({
@@ -332,7 +368,7 @@ const usuarioSchema = new mongoose.Schema({
 const Usuario = mongoose.model("Usuario", usuarioSchema);
 ```
 
-### 3. Crear un documento
+### Crear un documento
 
 ```js copy
 const nuevoUsuario = new Usuario({
@@ -343,26 +379,26 @@ const nuevoUsuario = new Usuario({
 await nuevoUsuario.save();
 ```
 
-### 4. Consultar documentos
+### Consultar documentos
 
 ```js copy
 const usuarios = await Usuario.find(); // Todos los usuarios
 const ana = await Usuario.findOne({ nombre: "Ana" }); // Un usuario específico
 ```
 
-### 5. Actualizar un documento
+### Actualizar un documento
 
 ```js copy
 await Usuario.updateOne({ nombre: "Ana" }, { edad: 26 });
 ```
 
-### 6. Eliminar un documento
+### Eliminar un documento
 
 ```js copy
 await Usuario.deleteOne({ nombre: "Ana" });
 ```
 
-### 7. Conexión nativa sin Mongoose
+### Conexión nativa sin Mongoose
 
 ```js copy
 import { MongoClient } from "mongodb";
@@ -477,24 +513,72 @@ Importar colección:
 mongoimport --db mi_base --collection usuarios --file usuarios.json
 ```
 
-### 📌 Resumen rápido de comandos
+📌 Resumen rápido de comandos:
 
-| Acción             | Comando                                       |
-| ------------------ | --------------------------------------------- |
-| Ver bases de datos | `show dbs`                                    |
-| Usar base de datos | `use mi_base`                                 |
-| Ver colecciones    | `show collections`                            |
-| Insertar           | `db.usuarios.insertOne({nombre: "Ana"})`      |
-| Consultar          | `db.usuarios.find({edad: {$gt: 25}})`         |
-| Actualizar         | `db.usuarios.updateOne({...}, {$set: {...}})` |
-| Eliminar           | `db.usuarios.deleteOne({...})`                |
-| Crear índice       | `db.usuarios.createIndex({email: 1})`         |
-| Contar documentos  | `db.usuarios.countDocuments()`                |
-| Agregar datos      | `db.usuarios.aggregate([...])`                |
+### 13. Ver bases de datos
+
+```javascript copy
+show dbs
+```
+
+### 14. Usar base de datos
+
+```javascript copy
+use mi_base
+```
+
+### 15. Ver colecciones
+
+```javascript copy
+show collections
+```
+
+### 16. Insertar
+
+```javascript copy
+db.usuarios.insertOne({nombre: "Ana"})
+```
+
+### 17. Consultar
+
+```javascript copy
+db.usuarios.find({edad: {$gt: 25}})
+```
+
+### 18. Actualizar
+
+```javascript copy
+db.usuarios.updateOne({...}, {$set: {...}})
+```
+
+### 19. Eliminar
+
+```javascript copy
+db.usuarios.deleteOne({...})
+```
+
+### 20. Crear índice
+
+```javascript copy
+db.usuarios.createIndex({email: 1})
+```
+
+### 21. Contar documentos
+
+```javascript copy
+db.usuarios.countDocuments()
+```
+
+### 22. Agregar datos
+
+```javascript copy
+db.usuarios.aggregate([...])
+```
+
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. Estructura principal: Documentos y Colecciones**
 
@@ -567,7 +651,7 @@ db.usuarios.createIndex({ email: 1 });
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. Tipos de índices y casos de uso**
 
@@ -581,7 +665,7 @@ db.usuarios.createIndex({ email: 1 });
 
 **7. Documentos embebidos vs Referencias**
 
-**Embebidos (Embedded):\*\***
+**Embebidos (Embedded):**
 
 - Toda la información está en el mismo documento.
 - Más rápido para lecturas frecuentes.
@@ -599,7 +683,7 @@ db.usuarios.createIndex({ email: 1 });
 }
 ```
 
-**Referencias (Referencing):\*\***
+**Referencias (Referencing):**
 
 - Documentos separados que se relacionan mediante un `ObjectId`.
 - Útil cuando los datos cambian con frecuencia o se comparten entre colecciones.
@@ -654,7 +738,7 @@ Grupo de servidores que mantienen **copias sincronizadas** de los datos.
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. Join entre colecciones con $lookup**
 

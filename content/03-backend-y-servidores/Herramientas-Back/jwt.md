@@ -2,7 +2,7 @@
 
 ![jsonwebtoken](../img/portada/jsonwebtoken.avif)
 
-## ¿Qué es jsonwebtoken??
+## ¿Qué es jsonwebtoken?
 
 **jsonwebtoken (JWT)** es una librería que implementa el estándar [JSON Web Token](https://jwt.io/).
 Un JWT es un **formato de token seguro, compacto y auto-contenido**, que permite transmitir información entre partes de forma confiable.
@@ -16,7 +16,7 @@ Un JWT es un **formato de token seguro, compacto y auto-contenido**, que permite
 - **Está estandarizado y ampliamente adoptado**\
   a diferencia de soluciones personalizadas.
 
-## 1. ¿Para qué se usa??
+## ¿Para qué se usa?
 
 Se usa principalmente para **autenticación y autorización**.
 
@@ -29,7 +29,7 @@ Se usa principalmente para **autenticación y autorización**.
 - **Microservicios:**\
   intercambio de credenciales confiables entre servicios distribuidos.
 
-## 2. ¿Qué puedo construir con jsonwebtoken??
+## ¿Qué puedo construir con jsonwebtoken?
 
 Con JWT puedes construir:
 
@@ -44,7 +44,7 @@ Con JWT puedes construir:
 - **Sistemas sin estado (stateless)**\
   en servidores, lo que mejora la escalabilidad.
 
-## 3. ¿Cuándo es más conveniente usarlo??
+## ¿Cuándo es más conveniente usarlo?
 
 Es conveniente usar JWT cuando:
 
@@ -291,7 +291,7 @@ const token = jwt.sign({ role: "admin" }, "mi_secreto", {
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. ¿Qué es un JSON Web Token (JWT)?**
 
@@ -330,7 +330,7 @@ const token = jwt.sign({ userId: 1 }, "mi_secreto", { expiresIn: "1h" });
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. ¿Cuál es la diferencia entre algoritmos de firma simétrica y asimétrica en JWT?**
 
@@ -366,7 +366,7 @@ Es la duración de validez del token. Importante porque:
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. ¿Qué ventajas ofrece JWT frente a las sesiones tradicionales en servidor?**
 

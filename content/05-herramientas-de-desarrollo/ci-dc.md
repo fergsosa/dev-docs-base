@@ -88,38 +88,38 @@ Al usar CI-DC se recomienda:
 
 Antes o junto al uso de CI-DC es importante conocer algunos conceptos clave:
 
-### 1. Programación interactiva:
+### Programación interactiva:
 
 capacidad de ejecutar fragmentos de código de manera inmediata, sin necesidad de compilación completa.
 
-### 2. Colaboración en tiempo real:
+### Colaboración en tiempo real:
 
 varios usuarios pueden trabajar sobre el mismo entorno compartido.
 
-### 3. Entorno de ejecución aislado:
+### Entorno de ejecución aislado:
 
 cada sesión puede correr en un sandbox que evita conflictos externos.
 
-### 4. Versionado de código:
+### Versionado de código:
 
 llevar control de los cambios, incluso en entornos interactivos.
 
-### 5. Documentación viva:
+### Documentación viva:
 
 combinar explicaciones con código ejecutable dentro del mismo documento.
 
-### 6. Patrones de diseño básicos:
+### Patrones de diseño básicos:
 
 aplicar buenas prácticas como separación de responsabilidades o modularidad.
 
 ## Herramientas recomendadas
 
-### 1. Jupyter Notebook / JupyterLab
+### Jupyter Notebook / JupyterLab:
 
 - Ideal para ejecutar código interactivo con bloques de texto y visualizaciones.
 - Muy usado en ciencia de datos, aprendizaje y prototipado.
 
-### 2. Google Colab
+### Google Colab:
 
 - Entorno gratuito y en la nube para ejecutar código colaborativo.
 - Permite compartir, comentar y trabajar en proyectos de forma remota.
@@ -158,7 +158,7 @@ for n in numeros:
 
 ## Comandos
 
-### Impresión de salida:
+### 1. Impresión de salida
 
 ```javascript copy
 console.log("Texto");
@@ -168,7 +168,7 @@ console.log("Texto");
 print("Texto")
 ```
 
-### Declaración de variables:
+### 2. Declaración de variables
 
 ```javascript copy
 let x = 10; // Variable mutable
@@ -179,7 +179,7 @@ const y = 20; // Constante
 x = 10  # Python no distingue entre let/const
 ```
 
-### Estructuras de control:
+### 3. Estructuras de control
 
 ```javascript copy
 if (x > 5) {
@@ -192,7 +192,7 @@ if x > 5:
     print("Mayor que 5")
 ```
 
-### Bucles básicos:
+### 4. Bucles básicos
 
 ```javascript copy
 for (let i = 0; i < 5; i++) {
@@ -205,7 +205,7 @@ for i in range(5):
     print(i)
 ```
 
-### Funciones rápidas:
+### 5. Funciones rápidas
 
 ```javascript copy
 const cuadrado = (n) => n * n;
@@ -217,27 +217,27 @@ cuadrado = lambda n: n * n
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
-### 1. ¿Qué significa CI-DC en programación?
+**1. ¿Qué significa CI-DC en programación?**
 
 CI-DC significa _Computación Interactiva – Desarrollo Colaborativo_. Es un enfoque donde se combina la ejecución inmediata de código con la posibilidad de trabajar de manera colaborativa en tiempo real.
 
 ---
 
-### 2. ¿Cuál es la principal diferencia entre CI-DC y un IDE tradicional?
+**2. ¿Cuál es la principal diferencia entre CI-DC y un IDE tradicional?**
 
 En un IDE tradicional el ciclo suele ser escribir–compilar–ejecutar, mientras que en CI-DC la ejecución es interactiva y se prioriza la colaboración simultánea y la retroalimentación instantánea.
 
 ---
 
-### 3. ¿Qué ventajas ofrece CI-DC en el ámbito educativo?
+**3. ¿Qué ventajas ofrece CI-DC en el ámbito educativo?**
 
 Permite a estudiantes y docentes ejecutar código de forma inmediata, visualizar resultados en tiempo real y colaborar en ejercicios prácticos dentro de un mismo entorno.
 
 ---
 
-### 4. ¿Cuáles son los usos más comunes de CI-DC?
+**4. ¿Cuáles son los usos más comunes de CI-DC?**
 
 - Prototipado rápido.
 - Experimentos en ciencia de datos o IA.
@@ -246,7 +246,7 @@ Permite a estudiantes y docentes ejecutar código de forma inmediata, visualizar
 
 ---
 
-### 5. ¿Qué limitaciones puede presentar CI-DC?
+**5. ¿Qué limitaciones puede presentar CI-DC?**
 
 - Menos adecuado para proyectos grandes.
 - Limitaciones en herramientas avanzadas de despliegue.
@@ -254,15 +254,15 @@ Permite a estudiantes y docentes ejecutar código de forma inmediata, visualizar
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
-### 6. ¿Cómo maneja CI-DC el versionado de código?
+**6. ¿Cómo maneja CI-DC el versionado de código?**
 
 Generalmente se integra con sistemas de control de versiones como **Git**, aunque muchos entornos CI-DC también guardan automáticamente versiones intermedias de los bloques ejecutados.
 
 ---
 
-### 7. ¿Qué estructuras de datos básicas se usan en CI-DC?
+**7. ¿Qué estructuras de datos básicas se usan en CI-DC?**
 
 Depende del lenguaje base, pero típicamente:
 
@@ -273,13 +273,13 @@ Depende del lenguaje base, pero típicamente:
 
 ---
 
-### 8. ¿Cómo se ejecuta un bloque de código en un entorno CI-DC?
+**8. ¿Cómo se ejecuta un bloque de código en un entorno CI-DC?**
 
 Se selecciona la celda o fragmento de código y se ejecuta con un comando directo (ej. `Shift + Enter` en Jupyter o Colab), obteniendo resultados inmediatos.
 
 ---
 
-### 9. ¿Qué buenas prácticas recomiendas al escribir código en CI-DC?
+**9. ¿Qué buenas prácticas recomiendas al escribir código en CI-DC?**
 
 - Mantener funciones pequeñas y claras.
 - Documentar cada bloque con comentarios.
@@ -288,27 +288,27 @@ Se selecciona la celda o fragmento de código y se ejecuta con un comando direct
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
-### 10. ¿Cómo CI-DC facilita la colaboración remota?
+**10. ¿Cómo CI-DC facilita la colaboración remota?**
 
 Permite que varios desarrolladores trabajen en un mismo documento/código en tiempo real, con control de cambios y posibilidad de comentar o editar simultáneamente.
 
 ---
 
-### 11. ¿Qué patrón de diseño suele ser útil en proyectos CI-DC?
+**11. ¿Qué patrón de diseño suele ser útil en proyectos CI-DC?**
 
 El patrón **Separación de Responsabilidades (SRP)**, ya que evita que un solo bloque de código tenga múltiples funciones, facilitando la comprensión en entornos colaborativos.
 
 ---
 
-### 12. ¿Cómo se gestionan dependencias en CI-DC?
+**12. ¿Cómo se gestionan dependencias en CI-DC?**
 
 Usando gestores de paquetes integrados (ej. `pip` en Python o `npm` en JavaScript). Algunos entornos permiten instalar paquetes directamente desde celdas de código.
 
 ---
 
-### 13. ¿Qué comando básico usarías para imprimir un valor en CI-DC?
+**13. ¿Qué comando básico usarías para imprimir un valor en CI-DC?**
 
 En **JavaScript:**
 
@@ -324,7 +324,7 @@ print("Hola CI-DC")
 
 ---
 
-### 14. ¿Qué casos de uso reales demuestran el valor de CI-DC?
+**14. ¿Qué casos de uso reales demuestran el valor de CI-DC?**
 
 - Google Colab para entrenamiento de modelos de Machine Learning.
 - Jupyter Notebooks para análisis de datos.
@@ -332,7 +332,7 @@ print("Hola CI-DC")
 
 ---
 
-### 15. ¿Qué riesgos de seguridad existen en CI-DC?
+**15. ¿Qué riesgos de seguridad existen en CI-DC?**
 
 - Ejecución de código malicioso en entornos compartidos.
 - Exposición de datos sensibles en documentos colaborativos.

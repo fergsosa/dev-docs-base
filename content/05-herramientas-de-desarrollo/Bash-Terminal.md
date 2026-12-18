@@ -273,27 +273,100 @@ bash script.sh
 
 ## Comandos
 
-| Comando   | Función               | Ejemplo                        |
-| --------- | --------------------- | ------------------------------ |
-| `cd`      | Cambiar de directorio | `cd /home/user/proyecto`       |
-| `pwd`     | Mostrar ruta actual   | `pwd`                          |
-| `ls`      | Listar archivos       | `ls -la`                       |
-| `mkdir`   | Crear directorio      | `mkdir nueva_carpeta`          |
-| `rm`      | Eliminar archivos     | `rm archivo.txt`               |
-| `cp`      | Copiar archivos       | `cp origen.txt destino.txt`    |
-| `mv`      | Mover o renombrar     | `mv viejo.txt nuevo.txt`       |
-| `touch`   | Crear archivo vacío   | `touch archivo.txt`            |
-| `cat`     | Mostrar contenido     | `cat archivo.txt`              |
-| `echo`    | Mostrar texto         | `echo "Hola mundo"`            |
-| `grep`    | Buscar texto          | `grep "error" archivo.log`     |
-| `chmod`   | Cambiar permisos      | `chmod +x script.sh`           |
-| `chown`   | Cambiar propietario   | `chown user:grupo archivo.txt` |
-| `history` | Ver historial         | `history`                      |
-| `alias`   | Crear atajos          | `alias ll='ls -la'`            |
+### 1. cd
+
+```bash copy
+cd /home/user/proyecto  # Cambiar de directorio
+```
+
+### 2. pwd
+
+```bash copy
+pwd  # Mostrar ruta actual
+```
+
+### 3. ls
+
+```bash copy
+ls -la  # Listar archivos
+```
+
+### 4. mkdir
+
+```bash copy
+mkdir nueva_carpeta  # Crear directorio
+```
+
+### 5. rm
+
+```bash copy
+rm archivo.txt  # Eliminar archivos
+```
+
+### 6. cp
+
+```bash copy
+cp origen.txt destino.txt  # Copiar archivos
+```
+
+### 7. mv
+
+```bash copy
+mv viejo.txt nuevo.txt  # Mover o renombrar
+```
+
+### 8. touch
+
+```bash copy
+touch archivo.txt  # Crear archivo vacío
+```
+
+### 9. cat
+
+```bash copy
+cat archivo.txt  # Mostrar contenido
+```
+
+### 10. echo
+
+```bash copy
+echo "Hola mundo"  # Mostrar texto
+```
+
+### 11. grep
+
+```bash copy
+grep "error" archivo.log  # Buscar texto
+```
+
+### 12. chmod
+
+```bash copy
+chmod +x script.sh  # Cambiar permisos
+```
+
+### 13. chown
+
+```bash copy
+chown user:grupo archivo.txt  # Cambiar propietario
+```
+
+### 14. history
+
+```bash copy
+history  # Ver historial
+```
+
+### 15. alias
+
+```bash copy
+alias ll='ls -la'  # Crear atajos
+```
+
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. Comandos esenciales**
 
@@ -325,10 +398,10 @@ cd /home/usuario/documentos  # Absoluta
 -rw-r--r-- 1 user grupo 1234 sep 22 archivo.txt
 ```
 
-- \***\*`-`:\*\*** tipo de archivo (`-` archivo, `d` directorio)
-- \***\*`rw-`:\*\*** permisos del propietario (lectura y escritura)
-- \***\*`r--`:\*\*** permisos del grupo (solo lectura)
-- \***\*`r--`:\*\*** permisos de otros (solo lectura)
+- **`-`:** tipo de archivo (`-` archivo, `d` directorio)
+- **`rw-`:** permisos del propietario (lectura y escritura)
+- **`r--`:** permisos del grupo (solo lectura)
+- **`r--`:** permisos de otros (solo lectura)
 - Cambiar permisos para que solo el propietario pueda leer y escribir:
 
 ```bash copy
@@ -362,7 +435,7 @@ export PATH=$PATH:/home/user/mis_comandos
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. Combinación de comandos**
 
@@ -432,7 +505,7 @@ grep "ERROR" log.txt | sed 's/ERROR/ALERTA/g'
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. Scripting básico**
 

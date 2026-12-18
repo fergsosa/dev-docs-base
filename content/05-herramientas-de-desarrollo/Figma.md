@@ -10,7 +10,7 @@ Figma es una herramienta muy conocida en el mundo del diseño y desarrollo de in
 - A diferencia de otros programas como **Sketch** (exclusivo de macOS) o **Adobe XD** (requiere instalación y licencia), Figma es **multiplataforma, colaborativo en tiempo real y gratuito en su versión básica**.
 - Su **fortaleza principal** es la colaboración: varios usuarios pueden trabajar en el mismo archivo sin necesidad de sincronización manual.
 
-## 2. ¿Para qué se usa?
+## ¿Para qué se usa?
 
 - **Diseño de interfaces (UI/UX)** para aplicaciones web y móviles.
 - **Creación de prototipos interactivos** que simulan la navegación real de una app.
@@ -18,7 +18,7 @@ Figma es una herramienta muy conocida en el mundo del diseño y desarrollo de in
 - **Comunicación entre diseñadores y programadores**, evitando malentendidos.
 - Contextos más comunes: equipos de desarrollo ágil, startups, proyectos colaborativos y productos digitales con constante iteración.
 
-## 3. ¿Qué puedo construir con Figma?
+## ¿Qué puedo construir con Figma?
 
 - **Wireframes**:\
   bocetos estructurales de interfaces.
@@ -153,7 +153,7 @@ Herramienta de Figma para trabajo colaborativo en brainstorming, mapas de flujo 
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. ¿Qué es Figma y en qué se diferencia de otras herramientas de diseño como Sketch o Adobe XD?**
 
@@ -180,7 +180,7 @@ Auto Layout es un sistema que organiza elementos automáticamente, similar a **f
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. ¿Cómo se estructura un Design System en Figma y qué beneficios ofrece a los programadores?**
 
@@ -208,7 +208,7 @@ Dev Mode permite a los programadores ver propiedades como **medidas, colores, ti
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. ¿Cómo utilizarías la API de Figma para automatizar la sincronización de estilos o componentes?**
 

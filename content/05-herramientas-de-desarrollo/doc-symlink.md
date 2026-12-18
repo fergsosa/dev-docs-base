@@ -1,6 +1,6 @@
 # Symlink (Enlaces simbólicos en Windows)
 
-## 1. ¿Qué es?
+## ¿Qué es?
 
 Un **Symlink (enlace simbólico)** permite acceder a un archivo o carpeta desde diferentes ubicaciones sin duplicar su contenido.
 

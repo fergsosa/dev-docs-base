@@ -156,55 +156,55 @@ Antes de trabajar con bases de datos, es importante conocer ciertos conceptos qu
 | **Backup**                        | Copia de seguridad de los datos para prevenir pérdidas.                                    |
 | **Motor de Base de Datos (DBMS)** | Software que gestiona la base de datos, como MySQL, PostgreSQL o MongoDB.                  | -->
 
-### Dato
+### Dato:
 
 Unidad mínima de información almacenada en la base de datos.
 
-### Registro (Row)
+### Registro (Row):
 
 Conjunto de datos relacionados que representan una entidad, como un usuario o un producto.
 
-### Tabla (Table)
+### Tabla (Table):
 
 Estructura que organiza registros en filas y columnas (modelo relacional).
 
-### Campo (Column)
+### Campo (Column):
 
 Atributo o propiedad de una tabla, como `nombre`, `precio` o `email`.
 
-### Clave primaria (PK)
+### Clave primaria (PK):
 
 Identificador único para cada registro en una tabla.
 
-### Clave foránea (FK)
+### Clave foránea (FK):
 
 Campo que establece una relación entre dos tablas.
 
-### Relación
+### Relación:
 
 Conexión lógica entre tablas para vincular datos.
 
-### Query (Consulta)
+### Query (Consulta):
 
 Instrucción para recuperar, insertar, actualizar o eliminar datos.
 
-### Transacción
+### Transacción:
 
 Conjunto de operaciones que se ejecutan como una unidad, asegurando integridad de datos.
 
-### Normalización
+### Normalización:
 
 Proceso de organizar datos para evitar duplicidad y mejorar la consistencia.
 
-### Índice (Index)
+### Índice (Index):
 
 Estructura que acelera la búsqueda y consulta de información.
 
-### Backup
+### Backup:
 
 Copia de seguridad de los datos para prevenir pérdidas.
 
-### Motor de Base de Datos (DBMS
+### Motor de Base de Datos (DBMS):
 
 Software que gestiona la base de datos, como MySQL, PostgreSQL o MongoDB.
 
@@ -212,17 +212,26 @@ Software que gestiona la base de datos, como MySQL, PostgreSQL o MongoDB.
 
 Estas son herramientas fundamentales para **desarrollar, administrar y optimizar** bases de datos. Se dividen según su uso:
 
-### 1. Motores de Base de Datos (DBMS)
+### Motores de Base de Datos (DBMS):
 
 Son el corazón de la base de datos. Cada uno tiene características únicas.
 
-| **Tipo**                  | **Ejemplos**               | **Uso principal**                             |
-| ------------------------- | -------------------------- | --------------------------------------------- |
-| **SQL (Relacional)**      | MySQL, PostgreSQL, MariaDB | Datos estructurados y relaciones complejas    |
-| **NoSQL (No Relacional)** | MongoDB, Redis, Cassandra  | Datos flexibles, documentos, alto rendimiento |
-| **En memoria**            | Redis, Memcached           | Caché y datos temporales de rápido acceso     |
+### SQL (Relacional):
 
-### 2. Clientes y Consolas
+- **Ejemplos:** MySQL, PostgreSQL, MariaDB
+- **Uso principal:** Datos estructurados y relaciones complejas
+
+### NoSQL (No Relacional):
+
+- **Ejemplos:** MongoDB, Redis, Cassandra
+- **Uso principal:** Datos flexibles, documentos, alto rendimiento
+
+### En memoria:
+
+- **Ejemplos:** Redis, Memcached
+- **Uso principal:** Caché y datos temporales de rápido acceso
+
+### Clientes y Consolas:
 
 Para interactuar directamente con la base de datos:
 
@@ -239,7 +248,7 @@ Para interactuar directamente con la base de datos:
 - **Terminal / CLI:**\
   Ideal para administración rápida y scripting.
 
-### 3. Herramientas de Monitoreo y Optimización
+### Herramientas de Monitoreo y Optimización:
 
 Sirven para **analizar el rendimiento** y mantener la base de datos en buen estado.
 
@@ -252,7 +261,7 @@ Sirven para **analizar el rendimiento** y mantener la base de datos en buen esta
 - **Elastic Stack (ELK:)**\
   Análisis y visualización de logs.
 
-### 4. Gestión de Migraciones y Modelado
+### Gestión de Migraciones y Modelado:
 
 Facilitan el control de cambios en la estructura de la base de datos:
 
@@ -267,7 +276,7 @@ Facilitan el control de cambios en la estructura de la base de datos:
 - **ERD Tools:**\
   Herramientas para diagramar bases de datos (dbdiagram.io, Draw.io).
 
-### 5. Backup y Recuperación
+### Backup y Recuperación:
 
 Herramientas para copias de seguridad y restauración:
 
@@ -280,7 +289,7 @@ Herramientas para copias de seguridad y restauración:
 - **Duplicati:**\
   Backups programados y cifrados.
 
-### 6. Extensiones y Plugins para VSCode
+### Extensiones y Plugins para VSCode:
 
 Facilitan la integración del desarrollo con la base de datos:
 
@@ -297,7 +306,7 @@ Facilitan la integración del desarrollo con la base de datos:
 
 Fragmentos de código que se usan con frecuencia en proyectos de bases de datos:
 
-### 1. Conexión a MySQL (Node.js con `mysql2`)
+### Conexión a MySQL (Node.js con `mysql2`)
 
 ```js copy
 import mysql from "mysql2/promise";
@@ -312,7 +321,7 @@ const db = await mysql.createConnection({
 console.log("Conectado a la base de datos");
 ```
 
-### 2. Conexión a MongoDB (Node.js con `mongoose`)
+### Conexión a MongoDB (Node.js con `mongoose`)
 
 ```js copy
 import mongoose from "mongoose";
@@ -323,7 +332,7 @@ mongoose
   .catch((err) => console.error("Error de conexión", err));
 ```
 
-### 3. Crear Modelo con Mongoose
+### Crear Modelo con Mongoose
 
 ```js copy
 const Usuario = mongoose.model("Usuario", {
@@ -333,20 +342,20 @@ const Usuario = mongoose.model("Usuario", {
 });
 ```
 
-### 4. Insertar Registro SQL
+### Insertar Registro SQL
 
 ```sql copy
 INSERT INTO usuarios (nombre, email)
 VALUES ('Ana López', 'ana@example.com');
 ```
 
-### 5. Consulta Básica con Filtro SQL
+### Consulta Básica con Filtro SQL
 
 ```sql copy
 SELECT nombre, email FROM usuarios WHERE activo = 1;
 ```
 
-### 6. Búsqueda de Documento en MongoDB
+### Búsqueda de Documento en MongoDB
 
 ```js copy
 const usuario = await Usuario.findOne({ email: "ana@example.com" });
@@ -357,7 +366,7 @@ console.log(usuario);
 
 Lista de comandos clave resumidos con ejemplos cortos.
 
-### Gestión de Bases de Datos
+### 1. Gestión de Bases de Datos
 
 ```sql copy
 CREATE DATABASE mi_base;   -- Crear base de datos
@@ -366,7 +375,7 @@ USE mi_base;               -- Seleccionar base de datos
 DROP DATABASE mi_base;     -- Eliminar base de datos
 ```
 
-### Tablas
+### 2. Tablas
 
 ```sql copy
 CREATE TABLE productos (  -- Crear tabla
@@ -380,7 +389,7 @@ DESCRIBE productos;        -- Ver estructura de la tabla
 DROP TABLE productos;      -- Eliminar tabla
 ```
 
-### CRUD Básico (Create, Read, Update, Delete)
+### 3. CRUD Básico (Create, Read, Update, Delete)
 
 ```sql copy
 -- Crear
@@ -397,7 +406,7 @@ UPDATE productos SET precio = 45.00 WHERE id = 1;
 DELETE FROM productos WHERE id = 1;
 ```
 
-### Relaciones y Claves
+### 4. Relaciones y Claves
 
 ```sql copy
 ALTER TABLE pedidos
@@ -407,7 +416,7 @@ CREATE INDEX idx_precio ON productos(precio);            -- Crear índice
 DROP INDEX idx_precio ON productos;                      -- Eliminar índice
 ```
 
-### Transacciones
+### 5. Transacciones
 
 ```sql copy
 START TRANSACTION;
@@ -417,7 +426,7 @@ COMMIT;   -- Confirmar cambios
 ROLLBACK; -- Deshacer cambios
 ```
 
-### Backup y Restauración
+### 6. Backup y Restauración
 
 ```bash copy
 ## Exportar base de datos MySQL
@@ -441,9 +450,9 @@ db.users.deleteOne({nombre: "Ana"})  # Eliminar
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
-### 1. Conceptos fundamentales
+**1. Conceptos fundamentales**
 
 **Diferencia entre base de datos relacional y no relacional:**
 
@@ -463,7 +472,7 @@ db.users.deleteOne({nombre: "Ana"})  # Eliminar
 > SQL → Datos estructurados y relaciones complejas.
 > NoSQL → Datos flexibles y escalabilidad horizontal.
 
-### 2. Normalización
+**2. Normalización**
 
 La **normalización** es el proceso de **organizar datos** para minimizar la redundancia y mejorar la integridad.
 
@@ -485,7 +494,7 @@ La **normalización** es el proceso de **organizar datos** para minimizar la red
 > **Importancia:**
 > Reduce redundancia, evita inconsistencias y mejora el rendimiento.
 
-### 3. Tipos de relaciones
+**3. Tipos de relaciones**
 
 **Uno a uno (1:1):**
 
@@ -515,7 +524,7 @@ clientes.id = pedidos.cliente_id
 estudiante_curso (estudiante_id, curso_id)
 ```
 
-### 4. Tipos de datos (CHAR vs VARCHAR)
+**4. Tipos de datos (CHAR vs VARCHAR)**
 
 **CHAR(n):**
 
@@ -532,7 +541,7 @@ estudiante_curso (estudiante_id, curso_id)
 > **Regla general:**\
 >  Usa `CHAR` para valores de longitud fija y `VARCHAR` para texto variable.
 
-### 5. Consultas simples
+**5. Consultas simples**
 
 **Consulta SQL:**
 
@@ -545,9 +554,9 @@ ORDER BY nombre ASC;
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
-### 6. Índices
+**6. Índices**
 
 Un **índice** es una estructura que **acelera la búsqueda de datos** en una tabla, similar a un índice en un libro.
 
@@ -563,7 +572,7 @@ Un **índice** es una estructura que **acelera la búsqueda de datos** en una ta
 > **Consejo:**
 > Usa índices en columnas que se consulten frecuentemente, pero no abuses de ellos.
 
-### 7. Transacciones y Propiedades ACID
+**7. Transacciones y Propiedades ACID**
 
 Las **transacciones** son conjuntos de operaciones que se ejecutan como una sola unidad lógica.
 
@@ -585,7 +594,7 @@ Las **transacciones** son conjuntos de operaciones que se ejecutan como una sola
   2. Acreditar $100 en la cuenta B.
   3. Si falla alguna operación, se **revierte todo**.
 
-### 8. Joins
+**8. Joins**
 
 **Diferencias:**
 
@@ -606,7 +615,7 @@ FROM pedidos p
 LEFT JOIN clientes c ON p.cliente_id = c.id;
 ```
 
-### 9. Consultas anidadas
+**9. Consultas anidadas**
 
 **Empleados con salario superior al promedio:**
 
@@ -616,7 +625,7 @@ FROM empleados
 WHERE salario > (SELECT AVG(salario) FROM empleados);
 ```
 
-### 10. Modelado (Sistema de vuelos)
+**10. Modelado (Sistema de vuelos)**
 
 Criterios a considerar:
 
@@ -636,9 +645,9 @@ Criterios a considerar:
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
-### 11. Optimización de rendimiento
+**11. Optimización de rendimiento**
 
 Pasos para diagnosticar un reporte lento:
 
@@ -649,7 +658,7 @@ Pasos para diagnosticar un reporte lento:
 5. **Optimizar joins** y subconsultas.
 6. Considerar **caché** o materialización de vistas.
 
-### 12. Sharding vs Replicación
+**12. Sharding vs Replicación**
 
 **Sharding:**
 
@@ -663,7 +672,7 @@ Pasos para diagnosticar un reporte lento:
 - Mejora **disponibilidad y tolerancia a fallos**.
 - _Ejemplo:_ Tener un servidor principal y varios de solo lectura.
 
-### 13. Integridad referencial
+**13. Integridad referencial**
 
 Garantiza que las relaciones entre tablas sean **coherentes**.
 
@@ -684,7 +693,7 @@ CREATE TABLE pedidos (
 
 > Así, no se puede crear un pedido con un cliente inexistente.
 
-### 14. Gestión de concurrencia
+**14. Gestión de concurrencia**
 
 **Problemas comunes:**
 
@@ -702,7 +711,7 @@ CREATE TABLE pedidos (
 - **Optimistic Locking:**\
   Se asume que no habrá conflictos y se validan antes de confirmar.
 
-### 15. Migraciones y versiones
+**15. Migraciones y versiones**
 
 Buenas prácticas para manejar cambios en producción:
 

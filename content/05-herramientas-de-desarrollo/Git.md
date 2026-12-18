@@ -177,7 +177,7 @@ Archivo que define qué elementos no deben ser rastreados por Git, como dependen
 
 Existen diversas herramientas que facilitan el uso de Git y mejoran la productividad, tanto en entornos gráficos como en línea de comandos:
 
-### Plataformas en la nube
+### Plataformas en la nube:
 
 - **GitHub:**
   La plataforma más popular para alojar repositorios y colaborar en proyectos open source y privados.
@@ -186,7 +186,7 @@ Existen diversas herramientas que facilitan el uso de Git y mejoran la productiv
 - **Bitbucket:**
   Integración nativa con herramientas de Atlassian como Jira y Trello.
 
-### Clientes de escritorio
+### Clientes de escritorio:
 
 - **GitHub Desktop:**\
   Interfaz sencilla y amigable para principiantes que trabajan con GitHub.
@@ -195,7 +195,7 @@ Existen diversas herramientas que facilitan el uso de Git y mejoran la productiv
 - **GitKraken:**\
   Interfaz potente y visual, enfocada en equipos que manejan proyectos complejos.
 
-### CLI y terminal
+### CLI y terminal:
 
 - **Git CLI:**
   El cliente oficial de línea de comandos, fundamental para tareas avanzadas y automatización.
@@ -204,7 +204,7 @@ Existen diversas herramientas que facilitan el uso de Git y mejoran la productiv
 - **Git Bash (Windows):**
   Proporciona una terminal similar a Linux para trabajar con Git en sistemas Windows.
 
-### Complementos para editores y entornos de desarrollo (IDE)
+### Complementos para editores y entornos de desarrollo (IDE):
 
 **Visual Studio Code:**
 
@@ -217,7 +217,7 @@ Existen diversas herramientas que facilitan el uso de Git y mejoran la productiv
 
 Integración de Git nativa con soporte visual y herramientas avanzadas.
 
-### Herramientas de integración y automatización
+### Herramientas de integración y automatización:
 
 - **GitHub Actions:**\
   Automatización de flujos como pruebas, despliegues y validaciones.
@@ -391,7 +391,7 @@ git lg
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. Qué es Git y en qué se diferencia de otros sistemas de control de versiones como SVN o Mercurial?**
 
@@ -446,7 +446,7 @@ git checkout commit_id -- nombre_del_archivo
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. Explica la diferencia entre git merge y git rebase. ¿En qué situaciones usarías uno u otro?**
 
@@ -507,7 +507,7 @@ git checkout nombre_de_rama
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. ¿Cuál es la diferencia entre un branch local y uno remoto? ¿Cómo sincronizarías un branch local que está desactualizado respecto al remoto?**
 

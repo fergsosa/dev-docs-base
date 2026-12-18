@@ -133,7 +133,7 @@ Evitar llamadas innecesarias cuando el usuario cambia de vista o componente.
 
 Para trabajar de manera **eficiente y profesional** con Axios, estas son herramientas y recursos clave:
 
-### 1. `axios.create()`:
+### `axios.create()`:
 
 Permite crear una instancia personalizada con configuraciones predeterminadas como `baseURL` o `headers`.
 
@@ -145,7 +145,7 @@ const api = axios.create({
 });
 ```
 
-### 2. Interceptors (Interceptors de Axios):
+### Interceptors (Interceptors de Axios):
 
 Middleware para modificar peticiones o respuestas antes de que lleguen al código principal. Útil para **tokens de autenticación**, logging o manejo centralizado de errores.
 
@@ -156,11 +156,11 @@ api.interceptors.request.use((config) => {
 });
 ```
 
-### 3. CancelToken / AbortController:
+### CancelToken / AbortController:
 
 Mecanismo para **cancelar solicitudes** en curso, muy útil en aplicaciones con búsquedas en vivo o componentes que se desmontan.
 
-### 4. Configuración Global (`defaults`):
+### Configuración Global (`defaults`):
 
 Definir headers, baseURL y timeouts de forma global para no repetir en cada llamada.
 
@@ -169,17 +169,17 @@ axios.defaults.baseURL = "https://api.global.com";
 axios.defaults.headers.common["Authorization"] = "Bearer globalToken";
 ```
 
-### 5. Manejo de errores con `try/catch` y `error.response`:
+### Manejo de errores con `try/catch` y `error.response`:
 
 Permite capturar respuestas erróneas y actuar según el estado devuelto.
 
-### 6. Integración con frameworks modernos:
+### Integración con frameworks modernos:
 
 - React: consumo de APIs en hooks (`useEffect`) o contextos globales.
 - Vue: uso dentro de `services` o Vuex.
 - Node.js: llamadas a servicios externos desde el backend.
 
-### 7. Documentación oficial:
+### Documentación oficial:
 
 [https://axios-http.com](https://axios-http.com)
  Recurso clave para aprender funciones avanzadas, configuraciones y casos de uso.
@@ -277,7 +277,7 @@ try {
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. ¿Qué es Axios y para qué se utiliza?**
 
@@ -321,7 +321,7 @@ Devuelve un **objeto de respuesta** con varias propiedades:
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. ¿Qué son los interceptores en Axios?**
 
@@ -366,7 +366,7 @@ axios.get("/users", { params: { page: 2, limit: 10 } });
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. ¿Cómo cancelar una petición en Axios?**
 

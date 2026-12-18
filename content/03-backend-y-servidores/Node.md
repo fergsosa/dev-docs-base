@@ -134,7 +134,7 @@ Modelo en el que no administras servidores, sino que el proveedor (ej: AWS Lambd
 
 Es un estilo donde una aplicación grande se divide en pequeños servicios independientes, cada uno con su propia lógica y base de datos, que se comunican entre sí (generalmente vía APIs).
 
-### Lenguaje y fundamentos
+### Lenguaje y fundamentos:
 
 - **JavaScript (JS):**\
   Lenguaje principal usado en Node.js.
@@ -145,7 +145,7 @@ Es un estilo donde una aplicación grande se divide en pequeños servicios indep
 - **Event Loop:**\
   Ciclo interno de Node.js que gestiona tareas de entrada/salida de forma no bloqueante.
 
-### Módulos y dependencias
+### Módulos y dependencias:
 
 - **CommonJS (`require`):**\
   Sistema de módulos clásico en Node.js.
@@ -156,7 +156,7 @@ Es un estilo donde una aplicación grande se divide en pequeños servicios indep
 - **package.json:**\
   Archivo que describe el proyecto y sus dependencias.
 
-### Servidor y red
+### Servidor y red:
 
 - **HTTP/HTTPS:**\
   Protocolo base para construir APIs y servidores web.
@@ -165,7 +165,7 @@ Es un estilo donde una aplicación grande se divide en pequeños servicios indep
 - **Express.js:**\
   Framework minimalista para manejar rutas y middleware.
 
-### Bases de datos
+### Bases de datos:
 
 - **SQL:**\
   Lenguaje para bases relacionales (MySQL, PostgreSQL).
@@ -174,7 +174,7 @@ Es un estilo donde una aplicación grande se divide en pequeños servicios indep
 - **ORM/ODM:**\
   Abstracciones para trabajar con bases de datos (`Sequelize`, `Mongoose`).
 
-### Pruebas y calidad
+### Pruebas y calidad:
 
 - **Jest / Mocha:**\
   Frameworks para pruebas unitarias y de integración.
@@ -185,7 +185,7 @@ Es un estilo donde una aplicación grande se divide en pequeños servicios indep
 
 ## Herramientas recomendadas
 
-### 1. Frameworks para aplicaciones web
+### Frameworks para aplicaciones web:
 
 - **Express.js**
   - Framework minimalista y flexible para construir APIs y aplicaciones web.
@@ -200,14 +200,14 @@ Es un estilo donde una aplicación grande se divide en pequeños servicios indep
   - Framework minimalista creado por los mismos autores de Express.
   - Enfocado en la modernidad y uso de `async/await`.
 
-### 2. Frameworks para tiempo real
+### Frameworks para tiempo real:
 
 - **Socket.io**\
   Para comunicación bidireccional en tiempo real (chat, notificaciones, juegos).
 - **ws**\
   Implementación más ligera de WebSockets.
 
-### 3. Bases de datos y ORM/ODM
+### Bases de datos y ORM/ODM:
 
 - **Mongoose**\
   ODM para MongoDB, facilita la validación y modelado de datos.
@@ -217,7 +217,7 @@ Es un estilo donde una aplicación grande se divide en pequeños servicios indep
   ORM moderno y tipado, ideal para TypeScript.\
   Manejo sencillo de migraciones y consultas complejas.
 
-### 4. Testing y calidad
+### Testing y calidad:
 
 - **Jest**\
   Framework de testing completo para unit y integration tests.
@@ -228,7 +228,7 @@ Es un estilo donde una aplicación grande se divide en pequeños servicios indep
 - **Vitest**\
   Alternativa rápida para proyectos modernos con TypeScript.
 
-### 5. Utilidades y herramientas de desarrollo
+### Utilidades y herramientas de desarrollo:
 
 - **Nodemon**\
   Reinicia automáticamente la app cuando detecta cambios en el código.
@@ -245,7 +245,7 @@ Es un estilo donde una aplicación grande se divide en pequeños servicios indep
 - **Swagger / OpenAPI**\
   Documentación interactiva para APIs REST.
 
-### 6. Seguridad y autenticación
+### Seguridad y autenticación:
 
 - **Helmet**\
   Protección de cabeceras HTTP.
@@ -313,7 +313,7 @@ mongoose
 
 ## Comandos
 
-### Control de versiones de Node
+### 1. Control de versiones de Node
 
 ```bash copy
 nvm                           # controlador de version de Node.js
@@ -324,7 +324,7 @@ nvm uninstall <v nroVersion>  # instala la version elegida
 nvm alias default node        # usa la ultima version instalada
 ```
 
-### Comandos Básicos
+### 2. Comandos Básicos
 
 ```bash copy
 node nomArch            # Ejecuta archivos JavaScript con Node.js.
@@ -334,7 +334,7 @@ node .<comando>         # es la consola en Node.js
 comandos                # [ break, clear, editor, exit, help, load, sav ]
 ```
 
-### Comandos de NPM (Node Package Manager)
+### 3. Comandos de NPM (Node Package Manager)
 
 ```bash copy
 npm init                            # Crea un nuevo archivo package.json interactivo en el directorio actual.
@@ -350,19 +350,19 @@ npm update <package>                # Actualiza todos los paquetes a sus version
 npm cache clean --forc              # Limpia la caché de npm.
 ```
 
-### Paquete server
+### 4. Paquete server
 
 ```bash copy
 npm -i --g serve   # Es como live-server para Node.js
 ```
 
-### Comandos de NPX
+### 5. Comandos de NPX
 
 ```bash copy
 npx <command>   # Ejecuta comandos npm sin necesidad de instalarlos globalmente.
 ```
 
-### Comandos de Control de Versiones
+### 6. Comandos de Control de Versiones
 
 ```bash copy
 nvm install 14.17.0   # instalar la versión n°
@@ -371,7 +371,7 @@ nvm use 14.17.0       # usar la versión n°
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. Explica qué es Node.js y describe cómo maneja las operaciones de entrada y salida de manera no bloqueante.**
 
@@ -482,7 +482,9 @@ Permite que Node.js maneje múltiples operaciones concurrentes sin usar múltipl
   console.log(path.join(__dirname, "archivo.txt"));
   ```
 
-### 🟡 Intermedio
+---
+
+### 🟡 INTERMEDIO
 
 **6. Describe el patrón de diseño EventEmitter.**
 
@@ -584,7 +586,9 @@ const validarNombre = (req, res, next) => {
 app.post("/usuarios", validarNombre, (req, res) => res.send("Usuario creado"));
 ```
 
-### 🔴 Avanzado
+---
+
+### 🔴 AVANZADO
 
 **11. Gestión de memoria y fugas en Node.js.**
 

@@ -15,7 +15,7 @@
 - Tiene una **curva de aprendizaje baja** debido a su sintaxis simple.
 - Una comunidad **amplia y activa**, con gran cantidad de paquetes compatibles.
 
-## 2. ¿Para qué se usa?
+## ¿Para qué se usa?
 
 Express se utiliza principalmente para desarrollar aplicaciones que requieren un **backend basado en JavaScript**.
 Algunos contextos donde se aplica mejor:
@@ -26,7 +26,7 @@ Algunos contextos donde se aplica mejor:
 - **Microservicios** debido a su modularidad y bajo peso.
 - Prototipos rápidos gracias a su facilidad de configuración.
 
-## 3. ¿Qué puedo construir con Express?
+## ¿Qué puedo construir con Express?
 
 Con Express puedes desarrollar una amplia variedad de soluciones, como:
 
@@ -118,7 +118,7 @@ Para escribir buen código en Express, considera lo siguiente:
 
 Antes de profundizar en Express, es importante tener claros algunos conceptos que suelen estar vinculados a su uso. Estos conceptos forman la base para entender cómo funciona y cómo integrarlo con otras tecnologías.
 
-**Node.js**
+### Node.js:
 
 - **_Definición:_** Entorno de ejecución de JavaScript en el servidor.
 - Express está construido sobre Node.js, por lo que conocer cómo funcionan los módulos, el Event Loop y `npm` es fundamental.
@@ -129,21 +129,34 @@ Antes de profundizar en Express, es importante tener claros algunos conceptos qu
 npm init -y
 ```
 
-**HTTP y sus métodos**
+### HTTP y sus métodos:
 
 Express se basa en el protocolo **HTTP** para enviar y recibir información.
 
-**Métodos más comunes:**
+Métodos más comunes:
 
-| método   | acción                   |
-| -------- | ------------------------ |
-| `GET`    | Obtener datos.           |
-| `POST`   | Enviar o crear datos.    |
-| `PUT`    | Actualizar datos.        |
-| `PATCH`  | Actualizar parcialmente. |
-| `DELETE` | Eliminar datos.          |
+### `GET`:
 
-**Middleware**
+- **acción:** Obtener datos.
+
+### `POST`:
+
+- **acción:** Enviar o crear datos.
+
+### `PUT`:
+
+- **acción:** Actualizar datos.
+
+### `PATCH`:
+
+- **acción:** Actualizar parcialmente.
+
+### `DELETE`:
+
+- **acción:** Eliminar datos.
+
+
+### Middleware:
 
 Funciones que se ejecutan **entre la solicitud del cliente y la respuesta del servidor**.\
 **Usos comunes**: autenticación, validación de datos, manejo de errores y logs.
@@ -157,7 +170,7 @@ app.use((req, res, next) => {
 });
 ```
 
-**Enrutamiento**
+### Enrutamiento:
 
 Proceso de definir **endpoints o rutas** que responden a solicitudes específicas.
 
@@ -169,7 +182,7 @@ app.get("/usuarios", (req, res) => {
 });
 ```
 
-**JSON**
+### JSON:
 
 - Formato estándar para enviar y recibir datos.
 - Express permite procesar JSON fácilmente:
@@ -177,7 +190,7 @@ app.get("/usuarios", (req, res) => {
   app.use(express.json());
   ```
 
-**Variables de Entorno (.env)**
+### Variables de Entorno (.env):
 
 Archivo donde se guardan configuraciones sensibles como credenciales, claves de API y puertos.
 
@@ -196,7 +209,7 @@ dotenv.config();
 console.log(process.env.PORT);
 ```
 
-**REST y RESTful**
+### REST y RESTful:
 
 - **REST:**\
   Arquitectura para diseñar APIs.
@@ -205,7 +218,7 @@ console.log(process.env.PORT);
 - **_Beneficios_:**\
   simplicidad y organización, estándar ampliamente usado.
 
-**Bases de datos**
+### Bases de datos:
 
 Express no incluye una base de datos integrada, pero se suele usar con:
 
@@ -231,7 +244,7 @@ mongoose
 
 Estas herramientas facilitan el desarrollo, pruebas y despliegue de aplicaciones con Express:
 
-**Node.js y npm**
+### Node.js y npm:
 
 - Node.js es el entorno que ejecuta Express.
 - npm gestiona dependencias y librerías.
@@ -244,7 +257,7 @@ npm install       # Instalar dependencias
 npm run dev       # Correr script en modo desarrollo
 ```
 
-**Nodemon**
+### Nodemon:
 
 Reinicia automáticamente el servidor cuando detecta cambios.
 
@@ -253,12 +266,12 @@ npm install nodemon --save-dev    # Instalación:
 npx nodemon index.js              # Uso:
 ```
 
-**Postman o Insomnia**
+### Postman o Insomnia:
 
 - Herramientas para **probar APIs** de manera visual.
 - Permiten enviar solicitudes HTTP, probar rutas y gestionar colecciones.
 
-**dotenv**
+### dotenv:
 
 Manejo de **variables de entorno**.
 
@@ -266,7 +279,7 @@ Manejo de **variables de entorno**.
 npm install dotenv     #Instalación
 ```
 
-**Morgan**
+### Morgan:
 
 Middleware para registrar información sobre solicitudes.
 
@@ -279,7 +292,7 @@ import morgan from "morgan";
 app.use(morgan("dev"));
 ```
 
-**Helmet**
+### Helmet:
 
 Mejora la **seguridad** agregando cabeceras HTTP.
 
@@ -292,7 +305,7 @@ import helmet from "helmet";
 app.use(helmet());
 ```
 
-**Cors**
+### Cors:
 
 Controla quién puede acceder a la API desde otros dominios.
 
@@ -305,12 +318,12 @@ import cors from "cors";
 app.use(cors());
 ```
 
-**Swagger (Documentación de APIs)**
+### Swagger (Documentación de APIs):
 
 - Herramienta para **documentar y visualizar APIs**.
 - Facilita pruebas y entendimiento de endpoints.
 
-**Git y GitHub**
+### Git y GitHub:
 
 - Control de versiones y colaboración.
 
@@ -323,14 +336,14 @@ git commit -m "Primer commit"
 git push origin main
 ```
 
-**Vercel / Render / Railway**
+### Vercel / Render / Railway:
 
 - Plataformas para **desplegar aplicaciones Express** en la nube.
 - Beneficios: fácil integración con GitHub, escalabilidad automática y configuración mínima.
 
 ## Snippets rápidos
 
-**Servidor básico:**
+### Servidor básico
 
 ```javascript copy
 import express from "express";
@@ -339,13 +352,13 @@ app.get("/", (req, res) => res.send("¡Hola!"));
 app.listen(3000, () => console.log("Servidor corriendo"));
 ```
 
-**Middleware de JSON:**
+### Middleware de JSON
 
 ```javascript copy
 app.use(express.json());
 ```
 
-**Middleware personalizado:**
+### Middleware personalizado
 
 ```javascript copy
 app.use((req, res, next) => {
@@ -354,7 +367,7 @@ app.use((req, res, next) => {
 });
 ```
 
-**Ruta GET con parámetro:**
+### Ruta GET con parámetro
 
 ```javascript copy
 app.get("/usuario/:id", (req, res) => {
@@ -362,7 +375,7 @@ app.get("/usuario/:id", (req, res) => {
 });
 ```
 
-**Ruta POST para recibir datos:**
+### Ruta POST para recibir datos
 
 ```javascript copy
 app.post("/usuario", (req, res) => {
@@ -370,7 +383,7 @@ app.post("/usuario", (req, res) => {
 });
 ```
 
-**Error handler middleware:**
+### Error handler middleware
 
 ```javascript copy
 app.use((err, req, res, next) => {
@@ -379,21 +392,21 @@ app.use((err, req, res, next) => {
 });
 ```
 
-**Uso de CORS:**
+### Uso de CORS
 
 ```javascript copy
 import cors from "cors";
 app.use(cors());
 ```
 
-**Logger con Morgan:**
+### Logger con Morgan
 
 ```javascript copy
 import morgan from "morgan";
 app.use(morgan("dev"));
 ```
 
-**Variables de entorno:**
+### Variables de entorno
 
 ```javascript copy
 import dotenv from "dotenv";
@@ -403,31 +416,31 @@ console.log(process.env.PORT);
 
 ## Comandos
 
-**Instalar Express:**
+### 1. Instalar Express
 
 ```bash copy
 npm install express
 ```
 
-**Ejecutar servidor Node:**
+### 2. Ejecutar servidor Node
 
 ```bash copy
 node index.js
 ```
 
-**Ejecutar con nodemon (reinicio automático):**
+### 3. Ejecutar con nodemon (reinicio automático)
 
 ```bash copy
 npx nodemon index.js
 ```
 
-**Agregar middleware JSON:**
+### 4. Agregar middleware JSON
 
 ```javascript copy
 app.use(express.json());
 ```
 
-**Definir rutas básicas:**
+### 5. Definir rutas básicas
 
 ```javascript copy
 app.get("/ruta", (req, res) => res.send("GET"));
@@ -436,31 +449,31 @@ app.put("/ruta", (req, res) => res.send("PUT"));
 app.delete("/ruta", (req, res) => res.send("DELETE"));
 ```
 
-**Obtener parámetros de ruta:**
+### 6. Obtener parámetros de ruta
 
 ```javascript copy
 req.params.id;
 ```
 
-**Obtener datos del body:**
+### 7. Obtener datos del body
 
 ```javascript copy
 req.body;
 ```
 
-**Enviar JSON como respuesta:**
+### 8. Enviar JSON como respuesta
 
 ```javascript copy
 res.json({ mensaje: "Hola" });
 ```
 
-**Enviar estado HTTP:**
+### 9. Enviar estado HTTP
 
 ```javascript copy
 res.status(404).send("No encontrado");
 ```
 
-**Registrar middleware personalizado:**
+### 10. Registrar middleware personalizado
 
 ```javascript copy
 app.use((req, res, next) => {
@@ -468,19 +481,19 @@ app.use((req, res, next) => {
 });
 ```
 
-**Importar módulos (ESM):**
+### 11. Importar módulos (ESM)
 
 ```javascript copy
 import express from "express";
 ```
 
-**Importar módulos (CommonJS):**
+### 12. Importar módulos (CommonJS)
 
 ```javascript copy
 const express = require("express");
 ```
 
-**Escuchar puerto del servidor:**
+### 13. Escuchar puerto del servidor
 
 ```javascript copy
 app.listen(3000, () => console.log("Servidor corriendo"));
@@ -488,7 +501,7 @@ app.listen(3000, () => console.log("Servidor corriendo"));
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. ¿Qué es Express.js y en qué se diferencia de usar directamente el módulo HTTP nativo?**
 
@@ -568,7 +581,7 @@ app.get("/search", (req, res) => {
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **8. Estructura de proyecto con Express**
 
@@ -656,7 +669,7 @@ app.get("/private", authMiddleware, (req, res) => {
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **15. Optimización para 10,000 peticiones concurrentes**
 

@@ -14,7 +14,7 @@ Esto significa que todo código JavaScript válido también es válido en TypeSc
 - **Mejor autocompletado** y **detección temprana de errores** en editores como VSCode.
 - Soporte para **características modernas** de ECMAScript antes de que estén disponibles en todos los navegadores.
 
-## 2. ¿Para qué se usa?
+## ¿Para qué se usa?
 
 TypeScript se utiliza principalmente para **desarrollo a gran escala** donde la **mantenibilidad** y la **calidad del código** son esenciales.
 
@@ -25,7 +25,7 @@ TypeScript se utiliza principalmente para **desarrollo a gran escala** donde la 
 - Librerías o **SDKs** que serán usadas por otros desarrolladores.
 - Sistemas con **equipos grandes** que requieren un código estandarizado y predecible.
 
-## 3. ¿Qué puedo construir con TypeScript?
+## ¿Qué puedo construir con TypeScript?
 
 Con TypeScript puedes desarrollar prácticamente **todo lo que se puede hacer con JavaScript**, pero con mayor robustez y escalabilidad:
 
@@ -35,7 +35,7 @@ Con TypeScript puedes desarrollar prácticamente **todo lo que se puede hacer co
 - **Librerías y herramientas** para la comunidad.
 - **Automatizaciones y scripts** con mejor control de errores.
 
-## 4. ¿Cuándo es más conveniente usarlo?
+## ¿Cuándo es más conveniente usarlo?
 
 TypeScript es especialmente útil en situaciones donde:
 
@@ -94,7 +94,7 @@ TypeScript es especialmente útil en situaciones donde:
 
 Antes de comenzar a trabajar con TypeScript, es importante comprender algunos conceptos clave que te ayudarán a sacarle el máximo provecho al lenguaje.
 
-### 1. JavaScript
+### JavaScript:
 
 TypeScript es un **superset de JavaScript**, por lo que debes conocer:
 
@@ -106,7 +106,7 @@ TypeScript es un **superset de JavaScript**, por lo que debes conocer:
 
 > ⚠️ _Sin una base sólida de JavaScript, aprender TypeScript será más complicado._
 
-### 2. Tipado Estático
+### Tipado Estático:
 
 El **tipado estático** es la base de TypeScript.
 Permite definir y **validar el tipo de datos** en tiempo de desarrollo.
@@ -124,7 +124,7 @@ edad = "veinticinco"; // ❌ Error: no se puede asignar string a number
 - Mejor autocompletado y documentación.
 - Código más legible y seguro.
 
-### 3. Interfaces y Tipos
+### Interfaces y Tipos:
 
 Permiten **definir la forma de objetos** y estructurar mejor el código.
 
@@ -144,7 +144,7 @@ const user: Usuario = {
 };
 ```
 
-### 4. Orientación a Objetos (POO)
+### Orientación a Objetos (POO):
 
 TypeScript tiene soporte completo para POO:
 
@@ -174,7 +174,7 @@ const miPerro = new Perro("Firulais");
 miPerro.hacerSonido();
 ```
 
-### 5. Compilación y Transpilación
+### Compilación y Transpilación:
 
 TypeScript **no se ejecuta directamente** en el navegador o Node.js.
 Debe **compilarse a JavaScript** mediante el comando:
@@ -191,7 +191,7 @@ Esto genera un archivo `.js` listo para ejecutarse.
 - `.ts` (código fuente en TypeScript).
 - `.js` (código compilado en JavaScript).
 
-### 6. Módulos y Namespaces
+### Módulos y Namespaces:
 
 Para organizar el código en archivos separados y reutilizables:
 
@@ -211,7 +211,7 @@ console.log(saludar("Fernando"));
 
 Estas herramientas te ayudarán a trabajar de manera más eficiente y profesional con TypeScript.
 
-### 1. Node.js + NPM
+### Node.js + NPM:
 
 Permite ejecutar y gestionar proyectos de TypeScript.
 
@@ -222,7 +222,7 @@ Permite ejecutar y gestionar proyectos de TypeScript.
   npm -v
   ```
 
-### 2. TypeScript Compiler (tsc)
+### TypeScript Compiler (tsc):
 
 El compilador oficial de TypeScript.
 
@@ -233,7 +233,7 @@ tsc index.ts                # Compilar un archivo
 tsc --init                  # Inicializar proyecto con `tsconfig.json`
 ```
 
-### 3. Visual Studio Code (VSCode)
+### Visual Studio Code (VSCode):
 
 El editor más popular para trabajar con TypeScript.
 
@@ -248,7 +248,7 @@ Extensiones recomendadas:
 - **Error Lens**\
   Destaca errores directamente en el editor.
 
-### 4. ts-node
+### ts-node:
 
 Permite ejecutar archivos TypeScript directamente **sin compilar manualmente**.
 
@@ -257,7 +257,7 @@ npm install -g ts-node    # Instalación
 ts-node app.ts            # Uso
 ```
 
-### 5. ESLint + Prettier
+### ESLint + Prettier:
 
 Mantienen el código limpio y legible.
 
@@ -269,7 +269,7 @@ npm install eslint prettier -D
 
 Configura un archivo `.eslintrc.json` y `.prettierrc`.
 
-### 6. Git + GitHub
+### Git + GitHub:
 
 Para control de versiones y colaboración.
 
@@ -282,7 +282,7 @@ git commit -m "Primer commit"
 git push origin main
 ```
 
-### 7. Frameworks y Librerías compatibles
+### Frameworks y Librerías compatibles:
 
 - **React con TypeScript**\
   Interfaces y props tipadas.
@@ -298,7 +298,7 @@ git push origin main
 Fragmentos de código que se usan **frecuentemente** al trabajar con TypeScript.
 Ideales para copiar y pegar en proyectos.
 
-### 1. Declaración de variables con tipos
+### Declaración de variables con tipos
 
 ```typescript copy
 let nombre: string = "Fernando";
@@ -306,7 +306,7 @@ let edad: number = 30;
 let activo: boolean = true;
 ```
 
-### 2. Función con tipado en parámetros y retorno
+### Función con tipado en parámetros y retorno
 
 ```typescript copy
 function sumar(a: number, b: number): number {
@@ -314,7 +314,7 @@ function sumar(a: number, b: number): number {
 }
 ```
 
-### 3. Interface básica para un objeto
+### Interface básica para un objeto
 
 ```typescript copy
 interface Usuario {
@@ -330,7 +330,7 @@ const user: Usuario = {
 };
 ```
 
-### 4. Clase con constructor y método
+### Clase con constructor y método
 
 ```typescript copy
 class Persona {
@@ -348,7 +348,7 @@ const persona = new Persona("Carlos", 28);
 persona.saludar();
 ```
 
-### 5. Uso de `enum`
+### Uso de `enum`
 
 ```typescript copy
 enum EstadoPedido {
@@ -360,7 +360,7 @@ enum EstadoPedido {
 let estado: EstadoPedido = EstadoPedido.Pendiente;
 ```
 
-### 6. Tipos genéricos
+### Tipos genéricos
 
 ```typescript copy
 function identidad<T>(valor: T): T {
@@ -371,7 +371,7 @@ console.log(identidad<string>("Hola"));
 console.log(identidad<number>(123));
 ```
 
-### 7. Promesa tipada
+### Promesa tipada
 
 ```typescript copy
 function obtenerDatos(): Promise<string> {
@@ -381,7 +381,7 @@ function obtenerDatos(): Promise<string> {
 }
 ```
 
-### 8. Import y export
+### Import y export
 
 ```typescript copy
 // archivo operaciones.ts
@@ -530,7 +530,7 @@ npx nodemon --exec ts-node src/index.ts
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. ¿Qué es TypeScript y en qué se diferencia de JavaScript?**
 
@@ -618,7 +618,7 @@ const total = calcularTotal({ precio: 10, cantidad: 2 }); // 20
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. Generics y ejemplo práctico**
 
@@ -720,7 +720,7 @@ Se usan en casos como representar **pares clave-valor** o datos estructurados.
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. Decorators y tipos**
 

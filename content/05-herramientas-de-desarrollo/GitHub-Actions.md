@@ -8,7 +8,7 @@
 
 **A diferencia de otras herramientas** de CI/CD como Jenkins, GitLab CI o CircleCI, GitHub Actions está completamente integrada con el ecosistema de GitHub, eliminando la necesidad de configuraciones externas y ofreciendo un entorno inmediato para ejecutar procesos directamente sobre el código fuente.
 
-## 1. ¿Para qué se usa?
+## ¿Para qué se usa?
 
 Se usa principalmente para **automatizar procesos de desarrollo**:
 
@@ -21,7 +21,7 @@ Se usa principalmente para **automatizar procesos de desarrollo**:
 
 > Funciona mejor en **repositorios alojados en GitHub** donde se busca **automatizar tareas repetitivas** sin depender de infraestructura externa.
 
-## 2. ¿Qué puedo construir con GitHub Actions?
+## ¿Qué puedo construir con GitHub Actions?
 
 Con GitHub Actions puedes crear:
 
@@ -36,7 +36,7 @@ Con GitHub Actions puedes crear:
 
 > Los flujos se definen en archivos `.yml` dentro de `.github/workflows/`, lo que permite versionarlos junto al código.
 
-## 3. ¿Cuándo es más conveniente usarlo?
+## ¿Cuándo es más conveniente usarlo?
 
 Usar GitHub Actions es más conveniente cuando:
 
@@ -143,43 +143,43 @@ técnica que permite ejecutar el mismo job en múltiples combinaciones de versio
 
 Estas herramientas y servicios complementan o mejoran el desarrollo, depuración y mantenimiento de workflows:
 
-### VSCode
+### VSCode:
 
 Editor ideal para trabajar con archivos YAML y repositorios GitHub.
 
-### act
+### act:
 
 Ejecuta workflows de GitHub Actions localmente, útil para probar sin hacer push.
 
-### GitHub CLI (`gh`)
+### GitHub CLI (`gh`):
 
 Permite interactuar con GitHub desde la terminal (crear workflows, revisar logs, etc.).
 
-### GitHub Marketplace
+### GitHub Marketplace:
 
 Repositorio oficial de acciones reutilizables listas para integrar.
 
-### GitHub Secrets
+### GitHub Secrets:
 
 Sistema integrado para gestionar variables sensibles de forma segura.
 
-### Actions Dashboard
+### Actions Dashboard:
 
 Interfaz visual en GitHub para ver ejecuciones, logs y errores de workflows.
 
-### Docker
+### Docker:
 
 Base de muchas acciones que requieren entornos personalizados o dependencias específicas.
 
-### YAML Linter
+### YAML Linter:
 
 Extensiones o herramientas (como _YAML Validator_) que ayudan a validar la sintaxis de los archivos `.yml`.
 
-### GitHub REST y GraphQL API
+### GitHub REST y GraphQL API:
 
 Para extender la automatización e integrar GitHub Actions con otros sistemas.
 
-### GitHub Environments
+### GitHub Environments:
 
 Permiten gestionar despliegues controlados por entorno (staging, producción, etc.).
 
@@ -445,7 +445,7 @@ jobs:
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. ¿Qué es GitHub Actions y cuál es su propósito principal?**
 
@@ -472,7 +472,7 @@ Un **job** es un conjunto de pasos que se ejecutan en un mismo entorno (runner).
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. ¿Qué es un runner y qué tipos existen?**
 
@@ -511,7 +511,7 @@ Ejemplo:
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. ¿Qué es una estrategia de matriz (`matrix strategy`) y para qué sirve?**
 

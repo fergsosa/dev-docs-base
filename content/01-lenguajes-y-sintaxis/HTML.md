@@ -88,35 +88,35 @@ Con HTML puedes construir:
 
 Para trabajar con HTML de manera efectiva, es importante conocer algunos conceptos relacionados que te ayudarán a entender cómo se integra en el desarrollo web.
 
-### 1. CSS (Cascading Style Sheets)
+### CSS (Cascading Style Sheets):
 
 CSS se utiliza para **dar estilo y diseño visual** a las páginas creadas con HTML.
 Mientras que HTML define la **estructura**, CSS se encarga de cómo se **ve** el contenido.
 
 > Ejemplo: cambiar colores, fuentes, tamaños, distribución en pantalla, etc.
 
-### 2. JavaScript
+### JavaScript:
 
 JavaScript es el lenguaje que agrega **interactividad y lógica** a la web.
 Con HTML defines la estructura, con CSS el diseño, y con JS haces que la página **reaccione a eventos** como clics, formularios o animaciones.
 
 > Ejemplo: validación de formularios, menús dinámicos, sliders.
 
-### 3. DOM (Document Object Model)
+### DOM (Document Object Model):
 
 El **DOM** es la representación estructurada de tu documento HTML en memoria.
 Permite que JavaScript **acceda y modifique** elementos HTML en tiempo real.
 
 > Ejemplo: cambiar el texto de un `<p>` o mostrar un popup al presionar un botón.
 
-### 4. SEO (Search Engine Optimization)
+### SEO (Search Engine Optimization):
 
 El SEO consiste en optimizar el contenido HTML para que **motores de búsqueda** como Google puedan indexarlo correctamente.
 Esto incluye el uso de **etiquetas semánticas**, meta descripciones y títulos jerárquicos.
 
 > Ejemplo: usar `<article>` para contenido principal, `<h1>` para el título principal y `<meta>` para información descriptiva.
 
-### 5. Accesibilidad Web (A11Y)
+### Accesibilidad Web (A11Y):
 
 La accesibilidad busca que **todas las personas**, incluyendo quienes tienen discapacidades, puedan navegar e interactuar con tu contenido.
 
@@ -127,7 +127,7 @@ La accesibilidad busca que **todas las personas**, incluyendo quienes tienen dis
 - Navegación con teclado.
 - Contrastes adecuados de color.
 
-### 6. Etiquetas Semánticas
+### Etiquetas Semánticas:
 
 Son etiquetas que **describen el significado** de su contenido, mejorando la legibilidad y accesibilidad.
 
@@ -142,7 +142,7 @@ Ejemplos:
 
 Estas herramientas te ayudarán a escribir, probar y optimizar tu código HTML de manera más eficiente:
 
-### 1. Editores de código
+### Editores de código:
 
 - **Visual Studio Code (VSCode):**\
   popular, extensible y con soporte para HTML, CSS y JS.
@@ -157,24 +157,24 @@ Estas herramientas te ayudarán a escribir, probar y optimizar tu código HTML d
 - _Prettier_ para formateo automático.
 - _Live Server_ para ver cambios en tiempo real.
 
-### 2. Validadores y herramientas de calidad
+### Validadores y herramientas de calidad:
 
 - [W3C Validator](https://validator.w3.org/): Validación de HTML según los estándares.
 - [WebAIM](https://webaim.org/): Análisis de accesibilidad.
 - [Lighthouse](https://developers.google.com/web/tools/lighthouse): Auditoría de SEO, rendimiento y accesibilidad.
 
-### 3. Recursos gráficos y multimedia
+### Recursos gráficos y multimedia:
 
 - [Unsplash](https://unsplash.com/): Imágenes libres de uso.
 - [Pexels](https://pexels.com/): Videos e imágenes gratuitas.
 - [TinyPNG](https://tinypng.com/): Compresión de imágenes sin perder calidad.
 
-### 4. Herramientas para prototipado
+### Herramientas para prototipado:
 
 - [Figma](https://figma.com/): Diseño visual y prototipos de interfaces.
 - [Canva](https://canva.com/): Creación rápida de diseños simples.
 
-### 5. Herramientas de desarrollo en el navegador
+### Herramientas de desarrollo en el navegador:
 
 Todos los navegadores modernos (Chrome, Edge, Firefox) incluyen **DevTools**, útiles para:
 
@@ -184,7 +184,7 @@ Todos los navegadores modernos (Chrome, Edge, Firefox) incluyen **DevTools**, ú
 
 > Atajo común en navegadores: `F12` o `Ctrl + Shift + I`.
 
-### 6. Frameworks y librerías para HTML
+### Frameworks y librerías para HTML:
 
 Si quieres optimizar tu flujo de trabajo con HTML, puedes usar herramientas que te den componentes listos o plantillas:
 
@@ -199,13 +199,13 @@ Si quieres optimizar tu flujo de trabajo con HTML, puedes usar herramientas que 
 
 ## Conceptos Claves
 
-### 1. Diferencia entre `<div>` y `<span>`
+**1. Diferencia entre `<div>` y `<span>`**
 
 - **`<div>`**: Es un elemento de **bloque**, ocupa todo el ancho disponible y comienza en una nueva línea.
 - **`<span>`**: Es un elemento **en línea**, solo ocupa el espacio de
   su contenido y no fuerza un salto de línea.
 
-### 2. Modelo de caja (Box Model)
+**2. Modelo de caja (Box Model)**
 
 Todo elemento en HTML se representa como una caja compuesta por:
 
@@ -214,7 +214,7 @@ Todo elemento en HTML se representa como una caja compuesta por:
 - **Border**: El borde alrededor del padding.
 - **Margin**: Espacio externo que separa el elemento de otros.
 
-### 3. Función de `<!DOCTYPE html>`
+**3. Función de `<!DOCTYPE html>`**
 
 Indica al navegador qué **versión de HTML** se está utilizando.\
 En HTML5 se usa simplemente:
@@ -226,7 +226,7 @@ En HTML5 se usa simplemente:
 Esto asegura que el navegador interprete el documento en **modo
 estándar**, evitando errores de compatibilidad.
 
-### 4. Semántica en HTML5
+**4. Semántica en HTML5**
 
 La **semántica** significa usar etiquetas que describan el significado
 del contenido.\
@@ -234,12 +234,12 @@ Esto mejora la **accesibilidad**, **SEO** y la comprensión del código.
 
 > **Ejemplos:** `<header>`, `<nav>`, `<article>`, `<section>`, `<footer>`, `<main>`, `<aside>`.
 
-### 5. Diferencia entre `id` y `class`
+**5. Diferencia entre `id` y `class`**
 
 - **`id`**: es un identificador único, que no se repite.
 - **`class`**: Agrupa elementos con estilos o comportamientos compartidos.
 
-### 6. Insertar una imagen con `<img>`
+**6. Insertar una imagen con `<img>`**
 
 Etiqueta básica:
 
@@ -252,7 +252,7 @@ Etiqueta básica:
 - **`src:`** Ruta de la imagen.
 - **`alt:`** Texto alternativo (importante para accesibilidad y SEO).
 
-### 7. Uso de `<meta>` y `charset`
+**7. Uso de `<meta>` y `charset`**
 
 - **`<meta>`** define metadatos sobre el documento, como descripción,
   palabras clave o configuración.\
@@ -265,7 +265,7 @@ Etiqueta básica:
 
 > Esto evita problemas con caracteres especiales como tildes o eñes.
 
-### 8. Estructura de una tabla en HTML
+**8. Estructura de una tabla en HTML**
 
 **Principales etiquetas:**
 
@@ -302,7 +302,7 @@ Etiqueta básica:
 |  `<th>`   | Celda de encabezado. |
 |  `<td>`   | Celda normal         |
 
-### 9. Propósito de `<script>`
+**9. Propósito de `<script>`**
 
 Se utiliza para **agregar JavaScript** a la página.
 
@@ -314,7 +314,7 @@ Se utiliza para **agregar JavaScript** a la página.
 <script src="app.js" defer></script>
 ```
 
-### 10. Diferencia entre `<b>` y `<strong>`, `<i>` y `<em>`
+**10. Diferencia entre `<b>` y `<strong>`, `<i>` y `<em>`**
 
 - **`<b>` y `<i>`:**
   - Solo efectos visuales (**negrita** y _cursiva_).
@@ -326,13 +326,13 @@ Se utiliza para **agregar JavaScript** a la página.
 <strong>Texto importante semánticamente</strong>
 ```
 
-### 11. Atributos globales
+**11. Atributos globales**
 
 Pueden aplicarse a **cualquier etiqueta HTML**.
 
 > **Ejemplos:** - `id` - `class` - `style` - `title` - `hidden` - `lang`
 
-### 12. Diferencia entre `localStorage` y `sessionStorage`
+**12. Diferencia entre `localStorage` y `sessionStorage`**
 
 Ambos almacenan datos en el navegador.
 
@@ -342,7 +342,7 @@ Ambos almacenan datos en el navegador.
 | Tamaño aprox.  | 5-10 MB                      | 5-10 MB                      |
 | Uso común      | Guardar preferencias, tokens | Datos temporales             |
 
-### 13. Validación de formularios en HTML5
+**13. Validación de formularios en HTML5**
 
 HTML5 incluye atributos que validan datos sin JavaScript:
 
@@ -359,7 +359,7 @@ HTML5 incluye atributos que validan datos sin JavaScript:
 | `min`, `max` | Para números y fechas.             |
 | `type`       | `email`, `number`, `url`, etc      |
 
-### 14. Iframe y riesgos
+**14. Iframe y riesgos**
 
 Un **iframe** inserta contenido externo dentro de una página.
 

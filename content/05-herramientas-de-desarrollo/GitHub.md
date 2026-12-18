@@ -18,7 +18,7 @@ Está construida sobre **Git**, un sistema de control de versiones distribuido, 
 - GitHub vs **GitLab**: GitLab tiene más herramientas integradas (DevOps completo), mientras que GitHub destaca por su comunidad y ecosistema.
 - GitHub vs **Bitbucket**: Bitbucket se integra mejor con el ecosistema Atlassian (Jira, Trello), GitHub es más universal y popular.
 
-## 2. ¿Para qué se usa?
+## ¿Para qué se usa?
 
 **Usos principales:**
 
@@ -35,7 +35,7 @@ Está construida sobre **Git**, un sistema de control de versiones distribuido, 
 - Empresas que requieren trazabilidad y control de cambios.
 - Estudiantes y desarrolladores que buscan aprender y compartir código.
 
-## 3. ¿Qué puedo construir con GitHub?
+## ¿Qué puedo construir con GitHub?
 
 Con GitHub puedes crear y gestionar prácticamente cualquier tipo de proyecto:
 
@@ -109,13 +109,13 @@ Con GitHub puedes crear y gestionar prácticamente cualquier tipo de proyecto:
 
 Antes de usar GitHub de forma efectiva, es importante conocer algunos conceptos clave que se relacionan directamente con la plataforma y su funcionamiento.
 
-### 1. Git
+### Git:
 
 Sistema de **control de versiones distribuido** que permite registrar cambios en el código, trabajar de forma colaborativa y mantener un historial completo de modificaciones.
 
 > _Git es la base sobre la que se construye GitHub._
 
-### 2. Repositorio (Repo)
+### Repositorio (Repo):
 
 Espacio donde se almacena el proyecto, incluyendo:
 
@@ -126,7 +126,7 @@ Espacio donde se almacena el proyecto, incluyendo:
 
 Puede ser **público** (visible para todos) o **privado** (acceso restringido).
 
-### 3. Commit
+### Commit:
 
 Registro puntual de cambios realizados en el proyecto.
 
@@ -136,7 +136,7 @@ Registro puntual de cambios realizados en el proyecto.
 > Ejemplo de mensaje de commit:
 > `feat: agregar formulario de registro`
 
-### 4. Branch (Rama)
+### Branch (Rama):
 
 Versión paralela del proyecto que permite trabajar en nuevas funciones o correcciones sin afectar la rama principal.
 
@@ -147,27 +147,27 @@ Versión paralela del proyecto que permite trabajar en nuevas funciones o correc
 - `feature/nombre`: Nuevas funcionalidades.
 - `hotfix/nombre`: Correcciones urgentes.
 
-### 5. Pull Request (PR)
+### Pull Request (PR):
 
 Solicitud para fusionar cambios de una rama en otra, generalmente revisada por otros miembros del equipo antes de aprobarla.
 
 - Permite **revisar código**, **discutir cambios** y **mantener calidad**.
 
-### 6. Issue
+### Issue:
 
 Herramienta para **registrar tareas, bugs o mejoras** dentro de un proyecto.
 
 - Puede asignarse a usuarios específicos.
 - Facilita la organización y seguimiento de problemas.
 
-### 7. Fork
+### Fork:
 
 Copia de un repositorio en tu propia cuenta para:
 
 - Probar cambios sin afectar el original.
 - Contribuir a proyectos open source.
 
-### 8. Merge
+### Merge:
 
 Proceso de **fusionar cambios** de una rama a otra.
 
@@ -177,7 +177,7 @@ Proceso de **fusionar cambios** de una rama a otra.
 - **Squash and merge:** combina varios commits en uno solo.
 - **Rebase and merge:** integra cambios de forma lineal.
 
-### 9. Markdown
+### Markdown:
 
 Lenguaje de marcado ligero usado en GitHub para:
 
@@ -185,7 +185,7 @@ Lenguaje de marcado ligero usado en GitHub para:
 - Issues y Pull Requests.
 - Wikis y páginas web.
 
-### 10. GitHub Actions
+### GitHub Actions:
 
 Sistema de **automatización** para ejecutar flujos de trabajo como:
 
@@ -193,11 +193,11 @@ Sistema de **automatización** para ejecutar flujos de trabajo como:
 - Despliegues a producción.
 - Análisis de calidad de código.
 
-### 11. GitHub Pages
+### GitHub Pages:
 
 Servicio gratuito de GitHub para **publicar sitios web estáticos** directamente desde un repositorio.
 
-### 12. Licencias
+### Licencias:
 
 Definen cómo otros pueden usar, modificar y distribuir tu código.
 
@@ -210,7 +210,7 @@ Ejemplo:
 
 Para trabajar eficientemente con GitHub, estas herramientas y configuraciones son altamente recomendadas:
 
-### 1. Git CLI (Command Line Interface)
+### Git CLI (Command Line Interface):
 
 Instalar Git en tu computadora para ejecutar comandos básicos:
 
@@ -226,7 +226,7 @@ git pull        # Obtener cambios de GitHub.
 
 ---
 
-### 2. Visual Studio Code (VSCode)
+### Visual Studio Code (VSCode):
 
 Editor de código altamente compatible con GitHub.
 
@@ -241,7 +241,7 @@ Extensiones recomendadas:
 
 ---
 
-### 3. GitHub Desktop
+### GitHub Desktop:
 
 Aplicación gráfica oficial de GitHub para usuarios que prefieren una interfaz visual en lugar de usar comandos.
 
@@ -249,7 +249,7 @@ Aplicación gráfica oficial de GitHub para usuarios que prefieren una interfaz 
 
 ---
 
-### 4. SSH Keys
+### SSH Keys:
 
 Clave segura para autenticarte con GitHub sin tener que escribir usuario y contraseña cada vez que interactúas con un repositorio.
 
@@ -262,7 +262,7 @@ Pasos básicos:
 2. Agregar la clave pública a GitHub.
 3. Configurar Git para usar SSH.
 
-### 5. GitHub CLI (gh)
+### GitHub CLI (gh):
 
 Herramienta oficial de línea de comandos para gestionar GitHub directamente desde la terminal.
 
@@ -277,7 +277,7 @@ gh pr merge               # Fusionar pull request
 
 > Instalación: https://cli.github.com/
 
-### 6. Integraciones y Automatización
+### Integraciones y Automatización:
 
 - **GitHub Actions:**\
   Automatización de pruebas y despliegues.
@@ -286,14 +286,14 @@ gh pr merge               # Fusionar pull request
 - **Bots y Webhooks:**\
   Automatización de tareas personalizadas.
 
-### 7. Navegadores y Extensiones Web
+### Navegadores y Extensiones Web:
 
 - **Octotree:**\
   Visualización estructurada de repositorios en GitHub.
 - **Refined GitHub:**\
   Mejoras visuales y funcionales en la interfaz.
 
-### 8. Documentación y Wikis
+### Documentación y Wikis:
 
 - **README.md:**\
   Documentación principal.
@@ -416,7 +416,7 @@ Breve resumen de los cambios realizados.
 
 Estos son los **comandos principales de Git y GitHub**, con ejemplos claros y directos.
 
-### Configuración inicial
+### 1. Configuración inicial
 
 ```bash copy
 git config --global user.name "Tu Nombre"       # Configurar nombre de usuario
@@ -424,14 +424,14 @@ git config --global user.email "tu@email.com"   # Configurar email
 git config --list                               # Ver configuración actual
 ```
 
-### Creación y clonación de repositorios
+### 2. Creación y clonación de repositorios
 
 ```bash copy
 git init                                         # Inicializar repositorio en carpeta actual
 git clone https://github.com/usuario/repo.git    # Clonar repositorio remoto
 ```
 
-### Ciclo básico de trabajo
+### 3. Ciclo básico de trabajo
 
 ```bash copy
 git status                            # Ver estado de archivos
@@ -442,7 +442,7 @@ git push origin main                  # Subir cambios a GitHub
 git pull origin main                  # Descargar cambios desde GitHub
 ```
 
-### Ramas (Branch)
+### 4. Ramas (Branch)
 
 ```bash copy
 git branch                          # Listar ramas
@@ -453,7 +453,7 @@ git merge nueva-rama                # Fusionar una rama a la actual
 git branch -d rama-obsoleta         # Eliminar rama local
 ```
 
-### Historial y commits
+### 5. Historial y commits
 
 ```bash copy
 git log                      # Ver historial completo
@@ -462,7 +462,7 @@ git diff                     # Ver cambios no confirmados
 git show commit_id           # Ver detalles de un commit específico
 ```
 
-### Revertir y deshacer cambios
+### 6. Revertir y deshacer cambios
 
 ```bash copy
 git reset archivo.js                   # Quitar archivo del staging
@@ -470,7 +470,7 @@ git checkout -- archivo.js             # Deshacer cambios no guardados
 git reset --hard HEAD~1                # Deshacer último commit y cambios
 ```
 
-### Trabajar con remotos
+### 7. Trabajar con remotos
 
 ```bash copy
 git remote -v                          # Ver repositorios remotos
@@ -478,7 +478,7 @@ git remote add origin URL_REPO         # Vincular repositorio remoto
 git push -u origin main                # Subir cambios y establecer remoto por defecto
 ```
 
-### Pull Requests (CLI de GitHub)
+### 8. Pull Requests (CLI de GitHub)
 
 Si tienes instalada la [GitHub CLI](https://cli.github.com/):
 
@@ -490,7 +490,7 @@ gh pr list                              # Listar Pull Requests
 gh pr merge                             # Fusionar Pull Request
 ```
 
-### GitHub Pages
+### 9. GitHub Pages
 
 Publicar un sitio web desde una rama:
 
@@ -507,7 +507,7 @@ git push -u origin main                 # Subir cambios
 
 ## Conceptos Claves
 
-### 🟢 Básico
+### 🟢 BÁSICO
 
 **1. ¿Cuál es la diferencia fundamental entre Git y GitHub?**
 
@@ -572,7 +572,7 @@ dist/
 
 ---
 
-### 🟡 Intermedio
+### 🟡 INTERMEDIO
 
 **6. Explica el concepto de "rebase" en Git y cómo se diferencia de git merge. ¿Cuándo sería apropiado usar rebase?**
 
@@ -644,7 +644,7 @@ release         # Preparación previa a producción.
 
 ---
 
-### 🔴 Avanzado
+### 🔴 AVANZADO
 
 **11. Describe cómo se puede proteger una rama principal (por ejemplo main o master) usando políticas de GitHub.**
 
