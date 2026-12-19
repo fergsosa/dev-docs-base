@@ -185,6 +185,12 @@ body {
     text-wrap: nowrap;
     white-space: nowrap;
 
+    a {
+      display: block;
+      color: inherit;
+      text-decoration: none;
+    }
+
     @media (min-width: 1023px) {
       font-size: var(--font-32);
       grid-column: 2;

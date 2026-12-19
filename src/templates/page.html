@@ -22,6 +22,7 @@
     <script type="module" src="{{base}}js/main.js" defer></script>
   </head>
   <body>
+    <div id="top"></div>
     <div class="site-shell">
       <header class="site-header">
         <div class="site-header-inner">
@@ -41,7 +42,7 @@
             </a>
             <span class="site-header-sep" aria-hidden="true"></span>
           </div>
-          <h1 class="site-page-title">{{title}}</h1>
+          <h1 class="site-page-title"><a href="#top" class="site-page-title-link">{{title}}</a></h1>
           <button
             class="site-theme-toggle"
             type="button"
