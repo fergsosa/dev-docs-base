@@ -1,4 +1,4 @@
-# Symlink (Enlaces simbólicos en Windows)
+# Enlaces simbólicos en Windows (Symlink)
 
 ## ¿Qué es?
 

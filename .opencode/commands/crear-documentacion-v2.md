@@ -1,6 +1,5 @@
 ---
 description: Crea documentación técnica siguiendo la estructura y el estilo de las referencias del proyecto
-argument-hint: [herramienta o tecnología] [categoría/ruta de destino]
 ---
 
 ## Reglas generales
@@ -18,16 +17,13 @@ argument-hint: [herramienta o tecnología] [categoría/ruta de destino]
 1. **Identificar el argumento**
    - Determina la herramienta o tecnología, su `slug` y la categoría de destino dentro de `content/`.
    - Si falta la categoría, dedúcela de las referencias; si no es posible, pregunta.
-
 2. **Analizar las referencias**
    - Lee al menos dos documentaciones de la categoría de destino.
    - Anota la numeración de archivos (`NN`), el orden de las secciones, la forma de las viñetas, los emojis y la extensión de cada sección.
    - Si no hay referencias, usa la plantilla del paso 4 e indícalo al final.
-
 3. **Investigar y verificar**
    - Contrasta la información con la documentación oficial.
    - Descarta cualquier dato, comando o ejemplo que no puedas comprobar.
-
 4. **Redactar según la plantilla**
 
    ```markdown
@@ -79,7 +75,11 @@ argument-hint: [herramienta o tecnología] [categoría/ruta de destino]
      - Cierra con un ejemplo en bloque de código.
 
    - **Resumen rápido**
-     - Cuatro bloques con viñetas, con estas etiquetas exactas: `**✅ Fortalezas principales:**`, `**⚠️ Debilidades principales:**`, `**🛠️ Cuándo usarlo:**` y `**🚫 Cuándo evitarlo:**`.
+     - Cuatro bloques con viñetas, con estas etiquetas exactas:
+     - `**✅ Fortalezas principales:**`,
+     - `**⚠️ Debilidades principales:**`,
+     - `**🛠️ Cuándo usarlo:**` y
+     - `**🚫 Cuándo evitarlo:**`.
 
    - **Conceptos Fundamentales**
      - Un H3 por concepto, con una definición breve y viñetas con la forma `**Término:**\` seguido de su descripción en la línea siguiente (barra invertida al final de la línea del término).
@@ -98,7 +98,7 @@ argument-hint: [herramienta o tecnología] [categoría/ruta de destino]
      - Si el tema no tiene comandos, sustitúyela por la sección equivalente (API, configuración o atajos).
 
    - **Conceptos Claves**
-     - Tres niveles como H3: `### 🟢 Básico`, `### 🟡 Intermedio` y `### 🔴 Avanzado`.
+     - Tres niveles como H3: `### 🟢 BÁSICO`, `### 🟡 INTERMEDIO` y `### 🔴 AVANZADO`.
      - Cinco preguntas por nivel, con numeración continua del 1 al 15, en la forma `**N. ¿Pregunta?**`, y la respuesta en un párrafo debajo.
      - Separa los niveles con `---`.
 

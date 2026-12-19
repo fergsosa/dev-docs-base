@@ -59,16 +59,7 @@ en GitHub Pages.
 │  └─ search-index.json          # Índice de títulos para el buscador, generado por el build
 ├─ specs/                        # Especificaciones de etapas aprobadas
 │  ├─ 001-init-proyecto.md
-│  ├─ 002-generador-estatico.md
-│  ├─ 003-organizacion-contenido.md
-│  ├─ 004-categorias-automaticas.md
-│  ├─ 005-layout-visual.md
-│  ├─ 006-navegacion-jerarquica.md
-│  ├─ 007-limpieza-contenido-md.md
-│  ├─ 008-sidebar-minimalista.md
-│  ├─ 009-iconos-lucide.md
 │  ├─ 010-buscador-documentos.md
-│  ├─ 025-favicons-sitio.md
 │  └─ 026-subsecciones-navegacion.md
 ├─ MEMORY.md                     # Estado de la feature activa
 ├─ package.json

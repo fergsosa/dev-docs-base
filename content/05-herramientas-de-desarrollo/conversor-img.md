@@ -1,4 +1,4 @@
-# ImageMagick
+# Conversor de imagen (ImageMagick)
 
 ![ImageMagick](../img/portada/imagemagick.avif)
 

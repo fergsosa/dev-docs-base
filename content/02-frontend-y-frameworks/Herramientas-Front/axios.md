@@ -99,7 +99,7 @@ Antes o junto a Axios es recomendable conocer algunos **conceptos clave** que te
 ### HTTP y sus métodos:
 
 `GET`, `POST`, `PUT`, `PATCH`, `DELETE`.
- _Axios simplifica su uso, pero es importante entender qué hace cada uno._
+_Axios simplifica su uso, pero es importante entender qué hace cada uno._
 
 ### Promesas y `async/await`:
 
@@ -182,7 +182,7 @@ Permite capturar respuestas erróneas y actuar según el estado devuelto.
 ### Documentación oficial:
 
 [https://axios-http.com](https://axios-http.com)
- Recurso clave para aprender funciones avanzadas, configuraciones y casos de uso.
+Recurso clave para aprender funciones avanzadas, configuraciones y casos de uso.
 
 ## Comandos
 
