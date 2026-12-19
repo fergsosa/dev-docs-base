@@ -42,7 +42,7 @@ en GitHub Pages.
 │  ├─ css/
 │  │  ├─ base-styles.css         # Tokens, reset y estilos globales
 │  │  └─ styles.css              # Layout, navegación, contenido e índice
-│  ├─ font/                       # Tipografías (Cascadia Code e Inter) → dist/font/
+│  ├─ font/                       # WOFF2 publicados y TTF de origen → dist/font/
 │  ├─ img/                       # Iconos y portadas que se copian a dist/img/
 │  ├─ js/
 │  │  ├─ main.js                 # Punto de entrada
@@ -120,6 +120,9 @@ en GitHub Pages.
 - CSS: seguir la skill `my-css` y leer `references/reglas.md` antes de escribir estilos.
   Como excepción verificada, `page.html` enlaza `base-styles.css` y `styles.css` por
   separado (sin `@import`) y los `@font-face` prueban `local()` antes que `url()`.
+- Fuentes: Inter se publica en WOFF2 y `page.html` precarga sus dos caras. Se mantiene
+  `@font-face` "Inter Fallback" con métricas ajustadas; los TTF de `src/font/` son solo
+  la fuente de conversión. `serve.js` responde `.woff2` como `font/woff2`.
 - JavaScript: seguir la skill `my-js-v2`; aplicar la sección **7. DOM** de
   `references/reglas.md` a toda interacción:
   - Nodos del DOM guardados una vez al inicio de cada función, con prefijo `$`.
