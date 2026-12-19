@@ -175,6 +175,7 @@ body {
     min-width: 0;
     overflow: hidden;
     font-family: var(--font-second);
+    color: var(--color-text);
     font-size: var(--font-18);
     font-weight: 600;
     letter-spacing: normal;
