@@ -3,9 +3,10 @@
 Feature: ninguna
 Etapa: -
 Próximo: -
-Última spec: specs/030-h1-ancla-top.md
+Última spec: specs/031-optimizar-carga.md
 
 ## Pendientes
 
-- [x] Revisar en navegador las páginas con tablas convertidas y los separadores de «Conceptos Claves» (028)
-- [x] Verificar en navegador que el clic en el h1 hace scroll a `#top` (debajo del header sticky) y que el título mantiene truncado/flex (030)
+- [ ] Probar en navegador: tema, acordeones, buscador, índice y copiar código; confirmar que no se pide `favicon.ico` y que Inter se usa desde `local()` si está instalada (031)
+- [ ] Decidir la conversión de Inter a WOFF2 (requiere herramienta fuera del stack) y medir su ganancia real (031)
+- [ ] Limpiar assets sin uso (`no-img-*`, `tipescript.avif`) y corregir la referencia rota a `imagemagick.avif` en `conversor-img.md` (031)

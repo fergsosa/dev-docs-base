@@ -4,7 +4,6 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>doc {{title}}</title>
-    <link rel="icon" href="{{base}}favicon.ico" sizes="32x32" />
     <link rel="icon" href="{{base}}favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="{{base}}apple-touch-icon.png" />
     <link rel="manifest" href="{{base}}site.webmanifest" />
@@ -18,20 +17,7 @@
           storedTheme ?? (prefersDark ? "dark" : "light");
       })();
     </script>
-    <link
-      rel="preload"
-      href="{{base}}font/Inter_18pt-SemiBold.ttf"
-      as="font"
-      type="font/ttf"
-      crossorigin
-    />
-    <link
-      rel="preload"
-      href="{{base}}font/Inter_18pt-Regular.ttf"
-      as="font"
-      type="font/ttf"
-      crossorigin
-    />
+    <link rel="stylesheet" href="{{base}}css/base-styles.css" />
     <link rel="stylesheet" href="{{base}}css/styles.css" />
     <script type="module" src="{{base}}js/main.js" defer></script>
   </head>

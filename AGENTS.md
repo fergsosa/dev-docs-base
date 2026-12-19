@@ -118,6 +118,8 @@ en GitHub Pages.
 - JavaScript solo para interactividad (buscador, índice de la página, tema); el contenido se
   renderiza en el build y solo `search-index.json` se descarga con `fetch`.
 - CSS: seguir la skill `my-css` y leer `references/reglas.md` antes de escribir estilos.
+  Como excepción verificada, `page.html` enlaza `base-styles.css` y `styles.css` por
+  separado (sin `@import`) y los `@font-face` prueban `local()` antes que `url()`.
 - JavaScript: seguir la skill `my-js-v2`; aplicar la sección **7. DOM** de
   `references/reglas.md` a toda interacción:
   - Nodos del DOM guardados una vez al inicio de cada función, con prefijo `$`.

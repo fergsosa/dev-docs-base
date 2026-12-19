@@ -2,8 +2,8 @@
 @font-face {
   font-family: "Cascadia Code";
   src:
-    url("../font/CascadiaCode.woff2") format("woff2"),
-    local("Cascadia Code");
+    local("Cascadia Code"),
+    url("../font/CascadiaCode.woff2") format("woff2");
   font-weight: 200 700;
   font-display: swap;
 }
@@ -11,8 +11,8 @@
 @font-face {
   font-family: Inter;
   src:
-    url("../font/Inter_18pt-Regular.ttf") format("truetype"),
-    local("Inter");
+    local("Inter"),
+    url("../font/Inter_18pt-Regular.ttf") format("truetype");
   font-weight: 400;
   font-display: fallback;
 }
@@ -20,8 +20,8 @@
 @font-face {
   font-family: Inter;
   src:
-    url("../font/Inter_18pt-SemiBold.ttf") format("truetype"),
-    local("Inter SemiBold");
+    local("Inter SemiBold"),
+    url("../font/Inter_18pt-SemiBold.ttf") format("truetype");
   font-weight: 600;
   font-display: fallback;
 }

@@ -29,6 +29,8 @@ const getContentType = (filePath) =>
   MIME_TYPES[path.extname(filePath).toLowerCase()] ??
   "application/octet-stream";
 
+const getEtag = (info) => `W/"${info.size}-${info.mtimeMs}"`;
+
 const resolveFile = async (pathname) => {
   try {
     const decoded = decodeURIComponent(pathname);
@@ -63,8 +65,22 @@ function serve(port = PORT) {
     }
 
     try {
+      const info = await stat(file);
+      const etag = getEtag(info);
+      const headers = {
+        "cache-control": "no-cache",
+        "content-type": getContentType(file),
+        etag,
+      };
+
+      if (request.headers["if-none-match"] === etag) {
+        response.writeHead(304, headers);
+        response.end();
+        return;
+      }
+
       const body = await readFile(file);
-      response.writeHead(200, { "content-type": getContentType(file) });
+      response.writeHead(200, headers);
       response.end(body);
     } catch (error) {
       console.error("serve:", error);
